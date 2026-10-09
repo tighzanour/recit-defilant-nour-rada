@@ -4,7 +4,7 @@ meow
 
 ## 2 animations inspirantes :
 
-- sponge bob
+- sponge bob 2
 -
 
 ## Brainstorm FigJam
