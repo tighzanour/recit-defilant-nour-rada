@@ -1,0 +1,20 @@
+# Premier bloc [2026-10-09]
+
+## 2 animations inspirantes :
+
+-
+-
+
+## Brainstorm FigJam
+
+(lien)
+
+## Accomplissements
+
+## Difficultée
+
+## Apprentissage
+
+## Prochaine étape
+
+## IA
