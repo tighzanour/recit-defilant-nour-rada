@@ -2,12 +2,12 @@
 
 ## 2 animations inspirantes :
 
-- https://www.joshworth.com/dev/pixelspace
-- https://story.internal-displacement.org/the-road-was-long-a-voice-from-ukraine/index.html
+- [pixelspace](9https://www.joshworth.com/dev/pixelspace)
+- [voice from ukraine](https://story.internal-displacement.org/the-road-was-long-a-voice-from-ukraine/index.html)
 
 ## Brainstorm FigJam
 
-(lien)
+[figjam](https://www.figma.com/board/nTFqfUiqsIPuZoVTESW0tV/brainstorming)
 
 ## Accomplissements
 
