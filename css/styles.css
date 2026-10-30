@@ -13,7 +13,8 @@ body {
   overflow-x: hidden;
 }
 
-.hero .chapitre {
+.hero,
+.chapitre {
   position: relative;
   width: 100%;
   min-height: 100vh;
@@ -36,6 +37,60 @@ body {
 
   border-radius: 10px;
   background: #000;
+}
+
+h1,
+h2 {
+  font-size: clamp(28px, 5vw, 56px);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin: 20px 0;
+}
+
+p {
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.7;
+}
+
+.chapitre-numero {
+  display: block;
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+
+.hero-decor,
+.chapiter-decor,
+.chapitre-animation,
+.chapitre-transition {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero-decor,
+.chapiter-decor {
+  z-index: 0;
+}
+
+.chapitre-animation {
+  z-index: 1;
+}
+
+.chapitre-transition {
+  z-index: 3;
+}
+
+.camp-bleu {
+  background: #080d19;
+}
+
+.camp-rouge {
+  background: #190808;
+}
+
+span {
+  font-size: 14px;
+  letter-spacing: 2px;
 }
 
 @media (max-width: 768px) {
