@@ -20,18 +20,25 @@ Notre réçit parle de la guerre, précisemment des similarités chez deux camps
 
 Le récit commence en présentant le point de vue du premier camp, montrant des moments chaleureux et joyeux. Le point culminant est lorsque les personnages principaux des deux camps ennemis se rencontrent et se battent. La fin montre un troisième individu, issu d'un mélange des deux camps.
 
-## 3. Les chapitres (À ajuster)
+## 3. Les chapitres
 
-| #   | Titre               | Ce que le chapitre raconte                                                                                                                                                                  | Animation signature                                                                                | Technique            | Médias                                              | Responsable |
-| --- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------- | --------------------------------------------------- | ----------- |
-| 1   | Un moment de paix   | Dans le camp BLEU, un père partage un repas chaleureux avec sa famille. On découvre leur quotidien et on s'attache aux personnages.                                                         | La caméra descend progressivement vers la maison et révèle la famille à table.                     | CSS au défilement    | Décor de village, maison et personnages en calques  | Nour        |
-| 2   | L'ennemi approche   | Le village BLEU est attaqué par le camp ROUGE. Les habitants paniquent et le personnage principal tente de protéger sa famille.                                                             | Des silhouettes de soldats rouges apparaissent progressivement dans le décor.                      | IntersectionObserver | Décor du village, soldats et fumée                  | Nour        |
-| 3   | Le sacrifice        | Le père BLEU doit abandonner sa famille pour aller se battre. Il promet de revenir et rejoint les combats.                                                                                  | Le personnage s'éloigne de sa maison tandis que celle-ci disparaît derrière lui.                   | CSS au défilement    | Personnage, maison et paysage en calques            | Nour        |
-| 4   | Le héros            | En plein combat, le personnage BLEU vole un tank ennemi et sauve son village. Une explosion élimine des soldats rouges. On célèbre sa victoire.                                             | Le tank avance au défilement, puis tire et déclenche une explosion. Section épinglée.              | GSAP + ScrollTrigger | Tank, champ de bataille et explosion                | Nour        |
-| 5   | De l'autre côté     | Retour dans le passé, cette fois du point de vue ROUGE. On découvre une mère et son fils vivant paisiblement. Le camp considéré comme ennemi possède lui aussi une famille et une histoire. | Le décor du champ de bataille laisse progressivement place à une maison rouge chaleureuse.         | CSS au défilement    | Maison rouge, mère et fils                          | Rada        |
-| 6   | Le devoir           | Le fils ROUGE est appelé à rejoindre l'armée. Sa mère tente de le retenir, mais il doit partir. On comprend qu'il ne souhaite pas nécessairement cette guerre.                              | Le fils s'éloigne progressivement de sa mère vers les soldats qui l'attendent.                     | IntersectionObserver | Personnages, maison et soldats                      | Rada        |
-| 7   | La vérité           | On revit l'explosion du tank BLEU, mais du point de vue ROUGE. On découvre que le soldat tué était le fils qui venait de quitter sa mère. La victoire héroïque devient une tragédie.        | La scène révèle progressivement le visage du soldat mort, permettant de reconnaître le fils rouge. | IntersectionObserver | Champ de bataille, soldat rouge et portrait du fils | Rada        |
-| 8   | Le troisième regard | La caméra s'éloigne du champ de bataille. Sur une montagne, un mystérieux personnage MAUVE observe les deux camps. Son identité et ses intentions restent inconnues.                        | Dézoom progressif révélant le personnage mauve sur la montagne.                                    | GSAP + ScrollTrigger | Paysage en calques, montagne et silhouette mauve    | Rada        |
+| #   | Titre                | Ce que le chapitre raconte                                                                                                                                                                                                                 | Animation signature                                                                  | Technique            | Médias                                                                           | Responsable |
+| --- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | -------------------- | -------------------------------------------------------------------------------- | ----------- |
+| 1   | Un moment de paix    | On découvre le village BLEU et ses habitants. Un père et son enfant partagent un moment affectueux, puis on découvre leur quotidien familial autour d'un repas. Le spectateur s'attache aux personnages.                                   | Zoom progressif vers le village BLEU, passant d'un plan éloigné à un plan rapproché. | CSS au défilement    | Village en pixel art, tentes, neige, père, enfant et famille en calques          | Nour        |
+| 2   | L'ennemi approche    | Le conflit entre les deux camps est présenté. Les personnages ROUGES apparaissent comme une menace pour les BLEUS. Un personnage bleu se retrouve confronté à un ennemi armé.                                                              | Deux calques du décor glissent en directions opposées pour révéler la confrontation. | GSAP + ScrollTrigger | Personnages bleus et rouges, armes, décor de combat en calques                   | Nour        |
+| 3   | Le héros             | Un personnage BLEU affronte et blesse mortellement un adversaire ROUGE. Il poursuit son combat, tandis que le village est en flammes. Les habitants bleus célèbrent leur victoire et le personnage devient un héros à leurs yeux.          | Le personnage bleu lève son arme progressivement pendant le défilement.              | GSAP + ScrollTrigger | Personnages, épée, foule, village en flammes et lune                             | Nour        |
+| 4   | De l'autre côté      | Retour dans le passé, du point de vue ROUGE. On découvre une famille de démons vivant paisiblement. Un enfant doit quitter sa mère pour rejoindre l'armée. Sa mère est bouleversée par son départ.                                         | Zoom lent sur le visage attristé de la mère, accentuant son émotion.                 | CSS au défilement    | Village rouge, famille, mère, enfant et lettre de l'armée                        | Rada        |
+| 5   | Le prix de la guerre | On revient au combat. On découvre un personnage ROUGE grièvement blessé, puis les conséquences de l'affrontement. Une goutte de sang tombe sur une épée. Le personnage BLEU découvre la violence de ses propres actions.                   | Une goutte de sang tombe progressivement du personnage blessé vers l'épée.           | IntersectionObserver | Personnages bleus et rouges, blessure, goutte de sang, épée et champ de bataille | Rada        |
+| 6   | Le troisième regard  | Le champ de bataille est montré après les affrontements. La caméra s'éloigne et révèle un groupe de mystérieux personnages MAUVES qui observe le conflit depuis une montagne. Leur rôle reste inconnu et la scène se termine dans le noir. | Zoom progressif vers les silhouettes MAUVES au loin, avant un fondu au noir.         | GSAP + ScrollTrigger | Champ de bataille, flammes, montagne, silhouettes mauves et décor en calques     | Rada        |
+
+**Vérification :**
+
+- 6 chapitres, 3 par personne.
+- Les trois techniques sont utilisées : CSS au défilement, GSAP + ScrollTrigger et IntersectionObserver.
+- Une animation signature principale par chapitre.
+- Maximum de 2 sections épinglées, si nécessaires.
+- Chaque membre réalise les animations et l'intégration de ses chapitres.
+- Les animations secondaires (neige, apparitions de texte, fondus) servent à accompagner les scènes sans devenir des animations signatures supplémentaires.
 
 **Vérification :**
 
@@ -46,18 +53,18 @@ Le récit commence en présentant le point de vue du premier camp, montrant des 
 
 ## 4. La matrice de responsabilités
 
-| Élément                                             | Responsable | Ce que ça comprend                                                                                     |
-| --------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------ |
-| Chapitres 1, 2, 3 et 4                              | Nour        | Contenu, intégration HTML/CSS et animations du camp BLEU                                               |
-| Chapitres 5, 6, 7 et 8                              | Rada        | Contenu, intégration HTML/CSS et animations du camp ROUGE et de la conclusion                          |
-| Média animable 1 : SVG en calques                   | Nour        | Préparation et animation des décors et personnages du camp BLEU                                        |
-| Média animable 2 : SVG en calques                   | Rada        | Préparation et animation des décors et personnages du camp ROUGE                                       |
-| Composant Vue : barre de progression                | Nour        | Barre indiquant la progression du défilement et le chapitre actuel                                     |
-| _Fetch_ externe et dataviz                          | Rada        | Récupération de données depuis une API externe et création d'une visualisation simple liée à la guerre |
-| Chargement des chapitres (JSON)                     | Nour        | Organisation des données JSON et chargement du contenu des chapitres                                   |
-| Structure commune (HTML, CSS de base, mise en page) | Ensemble    | Structure HTML principale, styles communs, responsive et intégration finale                            |
+| Élément                                             | Responsable | Ce que ça comprend                                                                                           |
+| --------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------ |
+| Chapitres 1, 2 et 3                                 | Nour        | Contenu, intégration HTML/CSS et animations du camp BLEU, du village et des combats                          |
+| Chapitres 4, 5 et 6                                 | Rada        | Contenu, intégration HTML/CSS et animations du camp ROUGE, des conséquences de la guerre et de la conclusion |
+| Média animable 1 : SVG en calques                   | Nour        | Préparation et animation des décors, personnages et éléments du camp BLEU                                    |
+| Média animable 2 : SVG en calques                   | Rada        | Préparation et animation des personnages du camp ROUGE et des décors de la conclusion                        |
+| Composant Vue : barre de progression                | Nour        | Barre indiquant la progression du défilement et le chapitre actuel                                           |
+| _Fetch_ externe et dataviz                          | Rada        | Récupération de données depuis une API externe et création d'une visualisation simple liée à la guerre       |
+| Chargement des chapitres (JSON)                     | Nour        | Organisation des données JSON et chargement du contenu des six chapitres                                     |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble    | Structure HTML principale, styles communs, responsive et intégration finale                                  |
 
-**Répartition :** 4 chapitres par personne, un média animable individuel et des fonctionnalités JavaScript distinctes. La structure commune et les tests finaux seront réalisés ensemble.
+**Répartition :** 3 chapitres par personne, un média animable individuel et des fonctionnalités JavaScript distinctes. La structure commune et les tests finaux seront réalisés ensemble.
 
 ## 5. Le modèle de données
 
@@ -130,4 +137,10 @@ Médias animables choisis :
 
 ## 10. Les risques et le plan B
 
-[2 ou 3 risques, et ce que vous couperez ou simplifierez si le temps manque. Ex. « Si la spritesheet prend trop de temps, on réduit à 8 images. »]
+1. **Animations trop complexes :** Si les animations GSAP ou les transitions prennent trop de temps, nous simplifierons les mouvements avec des fondus (`opacity`) et des déplacements (`transform`) en CSS.
+
+2. **Création des médias trop longue :** Si la préparation des personnages et des décors en calques demande trop de travail, nous réduirons le nombre de calques et privilégierons les images fixes avec quelques éléments animés.
+
+3. **Problèmes d'intégration et de responsive :** Si certaines animations fonctionnent mal sur mobile ou provoquent des conflits entre nos fichiers, nous utiliserons des versions simplifiées des animations et conserverons une mise en page adaptée à tous les écrans.
+
+**Priorité :** Terminer les 6 chapitres et assurer une narration complète et fonctionnelle avant d'ajouter des animations secondaires ou des effets visuels supplémentaires.
