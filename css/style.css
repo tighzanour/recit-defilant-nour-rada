@@ -1,101 +1,11 @@
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: #000;
-  color: #fff;
-  overflow-x: hidden;
-}
-
-.hero,
-.chapitre {
-  position: relative;
-  width: 100%;
-  min-height: 100vh;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  text-align: center;
-  overflow: hidden;
-}
-
-.hero-contenu,
-.chapitre-contenu {
-  position: relative;
-  z-index: 2;
-
-  max-width: 1200px;
-  padding: 0 20px;
-
-  border-radius: 10px;
-  background: #000;
-}
-
-h1,
-h2 {
-  font-size: clamp(28px, 5vw, 56px);
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  margin: 20px 0;
-}
-
-p {
-  font-size: clamp(16px, 2vw, 20px);
-  line-height: 1.7;
-}
-
-.chapitre-numero {
-  display: block;
-  margin-bottom: 20px;
-  opacity: 0.7;
-}
-
-.hero-decor,
-.chapiter-decor,
-.chapitre-animation,
-.chapitre-transition {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-
-.hero-decor,
-.chapiter-decor {
-  z-index: 0;
-}
-
-.chapitre-animation {
-  z-index: 1;
-}
-
-.chapitre-transition {
-  z-index: 3;
-}
-
-.camp-bleu {
-  background: #080d19;
-}
-
-.camp-rouge {
-  background: #190808;
-}
-
-span {
-  font-size: 14px;
-  letter-spacing: 2px;
-}
-
-@media (max-width: 768px) {
-  .hero-contenu,
-  .chapitre-contenu {
-    padding: 0 10px;
-  }
-}
+/* Le CSS commun, puis un fichier par chapitre */
+@import url("commun.css");
+@import url("chapitres/ch-01.css");
+@import url("chapitres/ch-02.css");
+@import url("chapitres/ch-03.css");
+@import url("chapitres/ch-04.css");
+@import url("chapitres/ch-05.css");
+@import url("chapitres/ch-06.css");
+@import url("chapitres/ch-07.css");
+@import url("chapitres/ch-08.css");
+/* ... un @import par chapitre */
