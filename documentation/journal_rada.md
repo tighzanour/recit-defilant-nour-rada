@@ -3,7 +3,7 @@
 ## 2 animations inspirantes :
 
 - Le texte et les images changent de position au fur et à mesure que l'utilisateur avance dans l'histoire.
-- Les couleurs, les images et les éléments graphiques évoluent pendant le défilement.
+- Les couleurs, les images et les éléments graphiques évoluent pendant le défilement. 
 
 ## Brainstorm FigJam
 
