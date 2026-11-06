@@ -64,6 +64,8 @@ Le récit commence en présentant le point de vue du premier camp, montrant des 
 | Chargement des chapitres (JSON)                     | Nour        | Organisation des données JSON et chargement du contenu des six chapitres                                     |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble    | Structure HTML principale, styles communs, responsive et intégration finale                                  |
 
+### Extension GSAP : SplitText, chapitre [numéro] [Prénom] Permettre au texte d'apparaitre de façon fluide.
+
 **Répartition :** 3 chapitres par personne, un média animable individuel et des fonctionnalités JavaScript distinctes. La structure commune et les tests finaux seront réalisés ensemble.
 
 ## 5. Le modèle de données
@@ -144,3 +146,5 @@ Médias animables choisis :
 3. **Problèmes d'intégration et de responsive :** Si certaines animations fonctionnent mal sur mobile ou provoquent des conflits entre nos fichiers, nous utiliserons des versions simplifiées des animations et conserverons une mise en page adaptée à tous les écrans.
 
 **Priorité :** Terminer les 6 chapitres et assurer une narration complète et fonctionnelle avant d'ajouter des animations secondaires ou des effets visuels supplémentaires.
+
+## 11. Les risques et le plan B
