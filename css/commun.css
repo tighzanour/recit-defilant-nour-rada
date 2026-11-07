@@ -24,7 +24,7 @@ body {
   justify-content: center;
 
   text-align: center;
-  overflow: hidden;
+  overflow: clip;
 }
 
 .hero-contenu,

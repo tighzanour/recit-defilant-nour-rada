@@ -1,0 +1,40 @@
+.chapitre--village {
+  min-height: 100vh;
+  overflow: clip;
+}
+
+.village-parallaxe {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+}
+
+.village-parallaxe__calque {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  pointer-events: none;
+}
+
+.village-parallaxe__calque--fond {
+  z-index: 0;
+}
+
+.village-parallaxe__calque--milieu {
+  z-index: 1;
+}
+
+.village-parallaxe__calque--avant {
+  z-index: 2;
+}
+
+.chapitre--village .chapitre-contenu {
+  position: relative;
+  z-index: 3;
+}
