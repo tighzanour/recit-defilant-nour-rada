@@ -146,5 +146,3 @@ Médias animables choisis :
 3. **Problèmes d'intégration et de responsive :** Si certaines animations fonctionnent mal sur mobile ou provoquent des conflits entre nos fichiers, nous utiliserons des versions simplifiées des animations et conserverons une mise en page adaptée à tous les écrans.
 
 **Priorité :** Terminer les 6 chapitres et assurer une narration complète et fonctionnelle avant d'ajouter des animations secondaires ou des effets visuels supplémentaires.
-
-## 11. Les risques et le plan B
