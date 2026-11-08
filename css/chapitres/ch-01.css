@@ -26,6 +26,7 @@
 
 .village-parallaxe__calque--fond {
   z-index: 0;
+  filter: blur(3px);
 }
 
 .village-parallaxe__calque--milieu {
@@ -34,6 +35,7 @@
 
 .village-parallaxe__calque--avant {
   z-index: 2;
+  filter: blur(5px);
 }
 
 .chapitre--village .chapitre-contenu {
