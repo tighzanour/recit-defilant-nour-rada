@@ -5,10 +5,31 @@ export function createMedia() {
 export function animate(section) {
   const titreElement = section.querySelector(".titre");
   const texteElement = section.querySelector(".texte");
-
+  const villageElement = section.querySelector(".village-parallaxe");
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // zoom out (normalement zoom in mais out rend mieux)
+    gsap.fromTo(
+      villageElement,
+      {
+        scale: 1.5,
+      },
+      {
+        scale: 1,
+        ease: "none",
+
+        scrollTrigger: {
+          trigger: section,
+          start: "top bottom",
+          end: "top top",
+          scrub: 1,
+          markers: true,
+        },
+      },
+    );
+
+    // splitext
     const titre = SplitText.create(titreElement, {
       type: "words, chars",
     });
