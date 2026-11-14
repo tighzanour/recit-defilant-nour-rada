@@ -28,8 +28,7 @@ body {
   font-family: "Special Elite", sans-serif;
 }
 
-.hero,
-.chapitre {
+.hero {
   position: relative;
   width: 100%;
   min-height: 100vh;
@@ -40,6 +39,46 @@ body {
 
   text-align: center;
   overflow: clip;
+}
+
+.chapitre {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.scene {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  overflow: clip;
+}
+
+.scene__decor,
+.scene__elements {
+  position: absolute;
+  inset: 0;
+}
+
+.scene__decor {
+  z-index: 0;
+}
+
+.scene__elements {
+  z-index: 1;
+  pointer-events: none;
+}
+
+.scene__contenu {
+  position: relative;
+  z-index: 3;
 }
 
 .hero-contenu,
@@ -56,13 +95,14 @@ body {
 }
 
 h1,
-h2 {
+h2,
+h3 {
   font-size: clamp(28px, 5vw, 56px);
   text-transform: uppercase;
   letter-spacing: 3px;
   margin: 20px 0;
 
-  font-family: "special Elite", sans-serif;
+  font-family: "Special Elite", sans-serif;
 }
 
 p {
