@@ -166,6 +166,32 @@
   }
 }
 
+@supports (animation-timeline: scroll()) {
+  @media (min-width: 769px) and (prefers-reduced-motion: no-preference) {
+    .scene--village-enneige {
+      view-timeline-name: --village-a2;
+    }
+
+    .village-a2-parallaxe__calque--fond {
+      animation: village-a2-fond linear both;
+      animation-timeline: --village-a2;
+      animation-range: entry 0% entry 100%;
+    }
+
+    .village-a2-parallaxe__calque--milieu {
+      animation: village-a2-milieu linear both;
+      animation-timeline: --village-a2;
+      animation-range: entry 0% entry 100%;
+    }
+
+    .village-a2-parallaxe__calque--avant {
+      animation: village-a2-avant linear both;
+      animation-timeline: --village-a2;
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+
 /* B1 */
 @supports (animation-timeline: scroll()) {
   @media (min-width: 769px) and (prefers-reduced-motion: no-preference) {
@@ -207,38 +233,36 @@
   object-position: center;
 }
 
-@keyframes scene-a2-fade-out {
-  from {
-    opacity: 1;
-  }
-
-  to {
-    opacity: 0;
-  }
+.scene--famille-exterieur,
+.scene--moment-familial {
+  position: relative;
+  min-height: 100vh;
+  overflow: clip;
 }
 
-@keyframes scene-b1-fade-in {
-  from {
-    opacity: 0;
-  }
+.scene-fond,
+.neige-transition {
+  position: absolute;
+  inset: 0;
 
-  to {
-    opacity: 1;
-  }
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  pointer-events: none;
 }
 
-@supports (animation-timeline: view()) {
-  @media (min-width: 769px) and (prefers-reduced-motion: no-preference) {
-    #ch01-scene-a2 .scene__decor {
-      animation: scene-a2-fade-out linear both;
-      animation-timeline: view();
-      animation-range: exit 0% exit 100%;
-    }
+.scene-fond {
+  z-index: 0;
+}
 
-    #ch01-scene-b1 .scene__decor {
-      animation: scene-b1-fade-in linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 100%;
-    }
-  }
+.neige-transition {
+  z-index: 2;
+}
+
+.scene-b1__contenu {
+  position: relative;
+  z-index: 3;
 }
