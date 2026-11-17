@@ -1,5 +1,62 @@
-/*A1*/
+/* CHAPITRE 4 — A1 */
 
-.scene__elements {
-    background: cover;
+/* La scène */
+.scene--village-rouge {
+  min-height: 100vh;
+  overflow: clip;
+}
+
+/* Le décor */
+.scene--village-rouge .scene__decor img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Les personnages */
+.scene--village-rouge .scene__elements {
+  z-index: 1;
+}
+
+.personnages-rouge {
+  position: absolute;
+
+  width: 50%;
+  height: auto;
+
+  left: 25%;
+  bottom: -8%;
+
+  transform: none;
+}
+
+/* Animation d'apparition */
+@keyframes apparition-personnages {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation contrôlée par le défilement */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+
+    .scene--village-rouge {
+      view-timeline-name: --scene-rouge;
+    }
+
+    .personnages-rouge {
+      animation: apparition-personnages linear both;
+      animation-timeline: --scene-rouge;
+      animation-range: entry 0% entry 100%;
+    }
+
+  }
 }
