@@ -64,6 +64,8 @@ Le récit commence en présentant le point de vue du premier camp, montrant des 
 | Chargement des chapitres (JSON)                     | Nour        | Organisation des données JSON et chargement du contenu des six chapitres                                     |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble    | Structure HTML principale, styles communs, responsive et intégration finale                                  |
 
+### Extension GSAP : SplitText, chapitre [numéro] [Prénom] Permettre au texte d'apparaitre de façon fluide.
+
 **Répartition :** 3 chapitres par personne, un média animable individuel et des fonctionnalités JavaScript distinctes. La structure commune et les tests finaux seront réalisés ensemble.
 
 ## 5. Le modèle de données

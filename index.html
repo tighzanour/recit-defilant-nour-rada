@@ -3,40 +3,150 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>De l'autre côté</title>
 
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/main.js" defer></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Special+Elite&display=swap");
+    </style>
   </head>
 
   <body>
-    <main>
+    <main id="recit">
       <section id="hero" class="hero">
         <div class="hero-decor"></div>
 
         <div class="hero-contenu">
-          <p>texte</p>
-          <h1>titre</h1>
-          <span>texte</span>
+          <p>j'ai changé les typo à cause des accents</p>
+          <h1>De l'autre côté</h1>
+          <span>Scroll pour lire le récit</span>
         </div>
       </section>
+      <!-- ==================== CHAPITRE 1,2,3 ==================== -->
 
-      <!-- chapitre 1 -->
       <section id="chapitre-1" class="chapitre camp-bleu" data-chapitre="1">
-        <div class="chapiter-decor"></div>
-        <div class="chapitre-animation"></div>
+        <!-- SCÈNE A1 -->
+        <div id="ch01-scene-a1" class="scene chapitre--village scene--panorama-bleu">
+          <div class="scene__decor village-parallaxe" aria-hidden="true">
+            <!-- images : "background panoramique du territoire bleu, montagnes enneigées et village vu de très loin" -->
 
-        <div class="chapitre-contenu">
-          <span class="chapitre-numero">chapitre 1</span>
-          <h2>titre</h2>
-          <p>texte</p>
+            <img class="village-parallaxe__calque village-parallaxe__calque--fond" src="assets/images/ch-01/village-bleu-fond.webp" alt="" />
+
+            <img class="village-parallaxe__calque village-parallaxe__calque--milieu" src="assets/images/ch-01/village-bleu-milieu.webp" alt="" />
+
+            <img class="village-parallaxe__calque village-parallaxe__calque--avant" src="assets/images/ch-01/village-bleu-avant.webp" alt="" />
+          </div>
+
+          <div class="scene__elements">
+            <!--
+              silhouettes sombres
+              oiseaux
+              végétation au premier plan ✅
+            -->
+          </div>
+
+          <div class="scene__contenu chapitre-contenu">
+            <span class="chapitre-numero">Chapitre 1 — A1</span>
+            <h2 class="titre">Titre de la scène A1</h2>
+            <p class="texte">Texte de la scène A1.</p>
+          </div>
         </div>
 
-        <div class="chapitre-transition"></div>
+        <!-- SCÈNE A2 -->
+        <div id="ch01-scene-a2" class="scene scene--village-enneige">
+          <div class="scene__decor village-a2-parallaxe" aria-hidden="true">
+            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--fond" src="assets/images/ch-01/village-bleu-a2-fond.webp" alt="" />
+
+            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--milieu" src="assets/images/ch-01/village-bleu-a2-milieu.webp" alt="" />
+
+            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--avant" src="assets/images/ch-01/village-bleu-a2-avant.webp" alt="" />
+          </div>
+
+          <div class="scene__elements">
+            <!-- images : "flocons de neige animés en boucle" -->
+          </div>
+
+          <div class="scene__contenu chapitre-contenu">
+            <span class="chapitre-numero">Chapitre 1 — A2</span>
+            <h3 class="titre">Titre de la scène A2</h3>
+            <p class="texte">Texte de la scène A2.</p>
+          </div>
+        </div>
+
+        <!-- SCÈNE B1 -->
+        <div id="ch01-scene-b1" class="scene scene--famille-exterieur">
+          <div class="scene__decor" aria-hidden="true">
+            <!-- images : "background enneigé du village bleu et de la forêt" -->
+          </div>
+
+          <div class="scene__elements">
+            <!-- images : "parent bleu, enfant bleu, petit animal et neige qui tombe" -->
+          </div>
+
+          <div class="scene__contenu chapitre-contenu">
+            <span class="chapitre-numero">Chapitre 1 — B1</span>
+            <h3 class="titre">Titre de la scène B1</h3>
+            <p class="texte">Texte de la scène B1.</p>
+          </div>
+        </div>
+
+        <!-- SCÈNE B2 -->
+        <div id="ch01-scene-b2" class="scene scene--moment-familial">
+          <div class="scene__decor" aria-hidden="true">
+            <!-- images : "background du village bleu sous la neige" -->
+          </div>
+
+          <div class="scene__elements">
+            <!-- images : "parent bleu, enfant bleu, petit cœur rouge et flocons de neige" -->
+          </div>
+
+          <div class="scene__contenu chapitre-contenu">
+            <span class="chapitre-numero">Chapitre 1 — B2</span>
+            <h3 class="titre">Titre de la scène B2</h3>
+            <p class="texte">Texte de la scène B2.</p>
+          </div>
+        </div>
+
+        <!-- SCÈNE C1 -->
+        <div id="ch01-scene-c1" class="scene scene--maison-bleue">
+          <div class="scene__decor" aria-hidden="true">
+            <!-- images : "background de la forêt bleue avec une maison ou tente en bois au centre" -->
+          </div>
+
+          <div class="scene__elements">
+            <!-- images : "éléments fixes de la maison, porte, branches et végétation au premier plan" -->
+          </div>
+
+          <div class="scene__contenu chapitre-contenu">
+            <span class="chapitre-numero">Chapitre 1 — C1</span>
+            <h3 class="titre">Titre de la scène C1</h3>
+            <p class="texte">Texte de la scène C1.</p>
+          </div>
+        </div>
+
+        <!-- SCÈNE C2 -->
+        <div id="ch01-scene-c2" class="scene scene--repas-famille-bleue">
+          <div class="scene__decor" aria-hidden="true">
+            <!-- images : "background intérieur chaleureux de la maison bleue avec table et mobilier" -->
+          </div>
+
+          <div class="scene__elements">
+            <!-- images : "famille bleue réunie autour de la table, nourriture et objets de la maison" -->
+          </div>
+
+          <div class="scene__contenu chapitre-contenu">
+            <span class="chapitre-numero">Chapitre 1 — C2</span>
+            <h3 class="titre">Titre de la scène C2</h3>
+            <p class="texte">Texte de la scène C2.</p>
+          </div>
+        </div>
       </section>
-
-      <!-- chapitre 2 -->
-
     </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>
