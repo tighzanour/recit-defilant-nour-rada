@@ -1,12 +1,12 @@
 /* CHAPITRE 4 — A1 */
 
-/* La scène */
+
 .scene--village-rouge {
   min-height: 100vh;
   overflow: clip;
 }
 
-/* Le décor */
+
 .scene--village-rouge .scene__decor img {
   width: 100%;
   height: 100%;
@@ -14,7 +14,7 @@
   object-position: center;
 }
 
-/* Les personnages */
+
 .scene--village-rouge .scene__elements {
   z-index: 1;
 }
@@ -31,7 +31,7 @@
   transform: none;
 }
 
-/* Animation d'apparition */
+
 @keyframes apparition-personnages {
   from {
     opacity: 0;
@@ -44,7 +44,7 @@
   }
 }
 
-/* Animation contrôlée par le défilement */
+
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
 
@@ -84,11 +84,7 @@
 }
 
 
-/* ==================================
-   CHAPITRE 4 — A2
-   ================================== */
-
-/* La scène dure 5 écrans au total */
+/*A2*/
 .scene--attaque-village {
   position: relative;
   display: block;
@@ -99,7 +95,7 @@
   overflow: visible;
 }
 
-/* La scène reste épinglée */
+
 .scene-a2-pin {
   position: sticky;
   top: 0;
@@ -114,7 +110,7 @@
   overflow: clip;
 }
 
-/* DÉCOR */
+
 .scene-a2-pin .scene__decor {
   position: absolute;
   inset: 0;
@@ -131,7 +127,7 @@
   object-position: center;
 }
 
-/* MÈRE */
+
 .scene-a2-pin .scene__mere {
   position: absolute;
 
@@ -151,7 +147,7 @@
   height: auto;
 }
 
-/* ENFANT */
+
 .scene-a2-pin .scene__enfant {
   position: absolute;
 
@@ -171,62 +167,57 @@
   height: auto;
 }
 
-/* TEXTE */
+
 .scene-a2-pin .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
 
-/* ==================================
-   DÉPLACEMENT DE L'ENFANT
-   4 ÉTAPES DE DÉFILEMENT
-   ================================== */
+/* déplacement de l'enfant */
 
 @keyframes enfant-rejoint-mere {
 
-  /* Départ : enfant à droite */
+  
   0% {
     transform: translateX(0) translateY(0);
   }
 
-  /* Premier écran */
+  
   25% {
     transform: translateX(-11.25vw) translateY(-1vh);
   }
 
-  /* Deuxième écran */
+  
   50% {
     transform: translateX(-22.5vw) translateY(0);
   }
 
-  /* Troisième écran */
+  
   75% {
     transform: translateX(-33.75vw) translateY(-1vh);
   }
 
-  /* Quatrième écran : enfant près de sa mère */
+  
   100% {
     transform: translateX(-45vw) translateY(0);
   }
 }
 
 
-/* ==================================
-   ANIMATION CONTRÔLÉE PAR LE SCROLL
-   ================================== */
+/* Animation de scroll */
 
 @supports (animation-timeline: view()) {
 
   @media (prefers-reduced-motion: no-preference) {
 
-    /* Timeline de la scène A2 */
+    
     .scene--attaque-village {
       view-timeline-name: --scene-a2;
       view-timeline-axis: block;
     }
 
-    /* L'enfant suit la timeline */
+    
     .scene--attaque-village .scene__enfant {
       animation: enfant-rejoint-mere linear both;
 
@@ -239,7 +230,7 @@
 }
 
 
-/* ADAPTATION MOBILE */
+/*mobile*/
 @media (max-width: 768px) {
 
   .scene-a2-pin .scene__mere {
@@ -255,19 +246,14 @@
 }
 
 
-/* ==================================
-   CHAPITRE 4 — A3
-   DÉPART DU FILS
-   ================================== */
-
-/* SCÈNE */
+/* A3 */
 .scene--depart-du-fils {
   position: relative;
   min-height: 100vh;
   overflow: clip;
 }
 
-/* DÉCOR */
+
 .scene--depart-du-fils .scene__elements {
   z-index: 0;
 }
@@ -282,7 +268,7 @@
   object-position: center;
 }
 
-/* PETITE FAMILLE */
+
 .scene--depart-du-fils .scene__famille {
   position: absolute;
 
@@ -300,7 +286,7 @@
   height: auto;
 }
 
-/* GUERRIER À L'ÉPÉE */
+
 .scene--depart-du-fils .scene__hero {
   position: absolute;
 
@@ -318,17 +304,14 @@
   height: auto;
 }
 
-/* TEXTE */
+
 .scene--depart-du-fils .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
 
-/* ==================================
-   ANIMATION DU GUERRIER
-   ================================== */
-
+/* animation guerrier */
 @keyframes deplacement-guerrier {
   from {
     transform: translateX(0);
@@ -339,29 +322,26 @@
   }
 }
 
-
-/* ==================================
-   ANIMATIONS CONTRÔLÉES PAR LE SCROLL
-   ================================== */
+/*Animation au scroll*/
 
 @supports (animation-timeline: scroll()) {
 
   @media (prefers-reduced-motion: no-preference) {
 
-    /* Timeline de la scène A3 */
+    
     .scene--depart-du-fils {
       view-timeline-name: --scene-a3;
       view-timeline-axis: block;
     }
 
-    /* Déplacement du guerrier */
+    
     .scene--depart-du-fils .scene__hero {
       animation: deplacement-guerrier linear both;
       animation-timeline: --scene-a3;
       animation-range: cover 0% cover 100%;
     }
 
-    /* Apparition progressive de la famille */
+
     .scene--depart-du-fils .scene__famille {
       animation: apparition-famille linear both;
       animation-timeline: --scene-a3;
@@ -372,9 +352,7 @@
 }
 
 
-/* ==================================
-   ADAPTATION MOBILE
-   ================================== */
+/* Mobile */
 
 @media (max-width: 768px) {
 
@@ -392,15 +370,7 @@
 
 }
 
-/* ==========================================
-   CHAPITRE 4 — A4
-   LE DOUTE DU FILS
-   ========================================== */
-
-
-/* ==========================================
-   1. STRUCTURE DE LA SCÈNE
-   ========================================== */
+/* A4 */
 
 .scene--doute-du-fils {
   position: relative;
@@ -413,10 +383,6 @@
   isolation: isolate;
 }
 
-
-/* ==========================================
-   2. FOND SOMBRE
-   ========================================== */
 
 .scene--doute-du-fils .scene__elements {
   position: absolute;
@@ -440,10 +406,6 @@
   object-position: center;
 }
 
-
-/* ==========================================
-   3. GUERRIER AU PREMIER PLAN
-   ========================================== */
 
 .scene--doute-du-fils .scene__decor {
   position: absolute;
@@ -474,10 +436,6 @@
 }
 
 
-/* ==========================================
-   4. TITRE ET TEXTE
-   ========================================== */
-
 .scene--doute-du-fils .chapitre-contenu {
   position: relative;
 
@@ -486,28 +444,24 @@
 }
 
 
-/* ==========================================
-   5. ANIMATION FADE IN / FADE OUT
-   ========================================== */
 
 @keyframes fade-a4 {
 
-  /* Arrivée de A3 : invisible */
+  
   0% {
     opacity: 0;
   }
 
-  /* Apparition progressive */
+
   20% {
     opacity: 1;
   }
 
-  /* Scène entièrement visible */
   80% {
     opacity: 1;
   }
 
-  /* Départ vers A5 : disparition */
+
   100% {
     opacity: 0;
   }
@@ -515,9 +469,7 @@
 }
 
 
-/* ==========================================
-   6. ANIMATION CONTRÔLÉE PAR LE SCROLL
-   ========================================== */
+
 
 @supports (animation-timeline: view()) {
 
@@ -539,9 +491,6 @@
 }
 
 
-/* ==========================================
-   7. ADAPTATION MOBILE
-   ========================================== */
 
 @media (max-width: 768px) {
 
@@ -553,16 +502,7 @@
 }
 
 
-/* ==========================================
-   CHAPITRE 4 — B1
-   LES ADIEUX
-   ========================================== */
-
-
-/* ==========================================
-   1. STRUCTURE DE LA SCÈNE
-   4 ÉCRANS DE DÉFILEMENT
-   ========================================== */
+/*B1*/
 
 .scene--adieux {
   position: relative;
@@ -575,9 +515,6 @@
 }
 
 
-/* ==========================================
-   2. PIN DE LA SCÈNE
-   ========================================== */
 
 .scene-b1-pin {
   position: sticky;
@@ -591,9 +528,6 @@
 }
 
 
-/* ==========================================
-   3. DÉCOR — MAISON
-   ========================================== */
 
 .scene-b1-pin .scene__decor {
   position: absolute;
@@ -618,9 +552,6 @@
 }
 
 
-/* ==========================================
-   4. MÈRE — RESTE À DROITE
-   ========================================== */
 
 .scene-b1-pin .scene__mere-pleure {
   position: absolute;
@@ -643,11 +574,6 @@
   width: 100%;
   height: auto;
 }
-
-
-/* ==========================================
-   5. FILS — POSITION INITIALE
-   ========================================== */
 
 .scene-b1-pin .scene__fils-quitte {
   position: absolute;
@@ -672,44 +598,35 @@
 }
 
 
-/* ==========================================
-   6. TITRE ET TEXTE
-   ========================================== */
 
 .scene-b1-pin .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-
-/* ==========================================
-   7. ANIMATION DU DÉPART DU FILS
-   4 ÉTAPES
-   ========================================== */
-
 @keyframes fils-quitte-mere {
 
-  /* Départ */
+ 
   0% {
     transform: translateX(0);
   }
 
-  /* Premier écran */
+ 
   25% {
     transform: translateX(-11vw);
   }
 
-  /* Deuxième écran */
+ 
   50% {
     transform: translateX(-22vw);
   }
 
-  /* Troisième écran */
+  
   75% {
     transform: translateX(-33vw);
   }
 
-  /* Quatrième écran : le fils atteint la gauche */
+  
   100% {
     transform: translateX(-44vw);
   }
@@ -717,9 +634,6 @@
 }
 
 
-/* ==========================================
-   8. FADE IN DE LA SCÈNE B1
-   ========================================== */
 
 @keyframes fade-in-b1 {
 
@@ -734,22 +648,19 @@
 }
 
 
-/* ==========================================
-   9. ANIMATIONS CONTRÔLÉES PAR LE SCROLL
-   ========================================== */
 
 @supports (animation-timeline: view()) {
 
   @media (prefers-reduced-motion: no-preference) {
 
-    /* Timeline de B1 */
+    
     .scene--adieux {
       view-timeline-name: --scene-b1;
       view-timeline-axis: block;
     }
 
 
-    /* Apparition progressive de toute la scène */
+    
     .scene-b1-pin {
       animation: fade-in-b1 linear both;
 
@@ -759,7 +670,7 @@
     }
 
 
-    /* Déplacement du fils */
+  
     .scene-b1-pin .scene__fils-quitte {
       animation: fils-quitte-mere linear both;
 
@@ -773,9 +684,6 @@
 }
 
 
-/* ==========================================
-   10. ADAPTATION MOBILE
-   ========================================== */
 
 @media (max-width: 768px) {
 
@@ -791,18 +699,7 @@
 
 }
 
-
-
-/* ==========================================
-   CHAPITRE 4 — B3
-   LA LETTRE DE L'ARMÉE
-   ========================================== */
-
-
-/* ==========================================
-   1. STRUCTURE DE LA SCÈNE
-   4 ÉCRANS DE DÉFILEMENT
-   ========================================== */
+/* B3 */
 
 .scene--lettre-armee {
   position: relative;
@@ -815,10 +712,6 @@
 }
 
 
-/* ==========================================
-   2. PIN DE LA SCÈNE
-   ========================================== */
-
 .scene-b3-pin {
   position: sticky;
   top: 0;
@@ -830,10 +723,6 @@
   isolation: isolate;
 }
 
-
-/* ==========================================
-   3. FOND
-   ========================================== */
 
 .scene-b3-pin .scene__fond {
   position: absolute;
@@ -858,10 +747,6 @@
 }
 
 
-/* ==========================================
-   4. LETTRE — POSITION INITIALE
-   ========================================== */
-
 .scene-b3-pin .scene__lettre {
   position: absolute;
 
@@ -875,7 +760,6 @@
 
   pointer-events: none;
 
-  /* La lettre commence sous l'écran */
   transform: translate(
     -50%,
     calc(-50% + 90vh)
@@ -893,24 +777,16 @@
 }
 
 
-/* ==========================================
-   5. TEXTE
-   ========================================== */
-
 .scene-b3-pin .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
 
-/* ==========================================
-   6. ANIMATION DE LA LETTRE
-   BAS VERS LE HAUT
-   ========================================== */
 
 @keyframes montee-lettre-b3 {
 
-  /* La lettre est sous l'écran */
+
   0% {
     transform: translate(
       -50%,
@@ -918,7 +794,7 @@
     );
   }
 
-  /* La lettre atteint sa position finale */
+  
   100% {
     transform: translate(-50%, -50%);
   }
@@ -926,18 +802,14 @@
 }
 
 
-/* ==========================================
-   7. FADE OUT DE LA SCÈNE
-   ========================================== */
 
 @keyframes fade-out-b3 {
 
-  /* Scène visible */
+ 
   0% {
     opacity: 1;
   }
 
-  /* La scène commence à disparaître */
   100% {
     opacity: 0;
   }
@@ -945,21 +817,17 @@
 }
 
 
-/* ==========================================
-   8. ANIMATIONS CONTRÔLÉES PAR LE SCROLL
-   ========================================== */
 
 @supports (animation-timeline: view()) {
 
   @media (prefers-reduced-motion: no-preference) {
 
-    /* Timeline de B3 */
     .scene--lettre-armee {
       view-timeline-name: --scene-b3;
       view-timeline-axis: block;
     }
 
-    /* La lettre monte pendant les 3 premiers écrans */
+    
     .scene-b3-pin .scene__lettre {
       animation: montee-lettre-b3 linear both;
 
@@ -968,7 +836,6 @@
       animation-range: cover 16.6667% cover 64.6667%;
     }
 
-    /* La scène disparaît pendant le dernier écran */
     .scene-b3-pin {
       animation: fade-out-b3 linear both;
 
@@ -981,10 +848,6 @@
 
 }
 
-
-/* ==========================================
-   9. ADAPTATION MOBILE
-   ========================================== */
 
 @media (max-width: 768px) {
 
