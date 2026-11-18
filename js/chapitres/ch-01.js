@@ -14,6 +14,11 @@ export function animate(section) {
   const neigeB = sceneB.querySelector(".neige-transition");
   const contenuB1 = sceneB.querySelector(".scene-b1__contenu");
 
+  const sceneC = section.querySelector("#ch01-scene-c");
+  const etapeC1 = sceneC.querySelector("#ch01-scene-c1");
+  const etapeC2 = sceneC.querySelector("#ch01-scene-c2");
+  const contenuC2 = etapeC2.querySelector(".scene__contenu");
+
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
@@ -75,5 +80,28 @@ export function animate(section) {
       .to(neigeB, { yPercent: 10, duration: 1, ease: "none" }, 0)
       .from(contenuB1, { autoAlpha: 0, y: 40, duration: 0.35, ease: "none" }, 0.2)
       .to(neigeB, { autoAlpha: 0, duration: 0.5, ease: "none" }, 0.5);
+
+    gsap.set(etapeC2, {
+      position: "absolute",
+      top: 0,
+      left: 0,
+      autoAlpha: 0,
+    });
+
+    const timelineC = gsap.timeline({
+      scrollTrigger: {
+        trigger: sceneC,
+        start: "top top",
+        end: "+=200%",
+        pin: true,
+        scrub: true,
+      },
+    });
+
+    timelineC
+      .to(etapeC2, { autoAlpha: 1, duration: 0.4, ease: "none" }, 0.2)
+      .to(etapeC1, { autoAlpha: 0, duration: 0.1, ease: "none" }, 0.6)
+      .from(contenuC2, { autoAlpha: 0, duration: 0.3, ease: "none" }, 0.65)
+      .to(etapeC2, { autoAlpha: 0, duration: 1, ease: "none" }, 1);
   });
 }
