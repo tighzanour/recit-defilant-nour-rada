@@ -551,3 +551,242 @@
   }
 
 }
+
+
+/* ==========================================
+   CHAPITRE 4 — B1
+   LES ADIEUX
+   ========================================== */
+
+
+/* ==========================================
+   1. STRUCTURE DE LA SCÈNE
+   4 ÉCRANS DE DÉFILEMENT
+   ========================================== */
+
+.scene--adieux {
+  position: relative;
+  display: block;
+
+  height: 500vh;
+  min-height: 500vh;
+
+  overflow: visible;
+}
+
+
+/* ==========================================
+   2. PIN DE LA SCÈNE
+   ========================================== */
+
+.scene-b1-pin {
+  position: sticky;
+  top: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  overflow: clip;
+  isolation: isolate;
+}
+
+
+/* ==========================================
+   3. DÉCOR — MAISON
+   ========================================== */
+
+.scene-b1-pin .scene__decor {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 0;
+
+  pointer-events: none;
+}
+
+.scene-b1-pin .scene__decor img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+
+/* ==========================================
+   4. MÈRE — RESTE À DROITE
+   ========================================== */
+
+.scene-b1-pin .scene__mere-pleure {
+  position: absolute;
+
+  right: 4%;
+  bottom: -8vh;
+
+  width: 40vw;
+  max-width: 510px;
+  min-width: 260px;
+
+  z-index: 2;
+
+  pointer-events: none;
+}
+
+.scene-b1-pin .scene__mere-pleure img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+}
+
+
+/* ==========================================
+   5. FILS — POSITION INITIALE
+   ========================================== */
+
+.scene-b1-pin .scene__fils-quitte {
+  position: absolute;
+
+  left: 27%;
+  bottom: -8vh;
+
+  width: 40vw;
+  max-width: 510px;
+  min-width: 270px;
+
+  z-index: 3;
+
+  pointer-events: none;
+}
+
+.scene-b1-pin .scene__fils-quitte img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+}
+
+
+/* ==========================================
+   6. TITRE ET TEXTE
+   ========================================== */
+
+.scene-b1-pin .chapitre-contenu {
+  position: relative;
+  z-index: 5;
+}
+
+
+/* ==========================================
+   7. ANIMATION DU DÉPART DU FILS
+   4 ÉTAPES
+   ========================================== */
+
+@keyframes fils-quitte-mere {
+
+  /* Départ */
+  0% {
+    transform: translateX(0);
+  }
+
+  /* Premier écran */
+  25% {
+    transform: translateX(-11vw);
+  }
+
+  /* Deuxième écran */
+  50% {
+    transform: translateX(-22vw);
+  }
+
+  /* Troisième écran */
+  75% {
+    transform: translateX(-33vw);
+  }
+
+  /* Quatrième écran : le fils atteint la gauche */
+  100% {
+    transform: translateX(-44vw);
+  }
+
+}
+
+
+/* ==========================================
+   8. FADE IN DE LA SCÈNE B1
+   ========================================== */
+
+@keyframes fade-in-b1 {
+
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+/* ==========================================
+   9. ANIMATIONS CONTRÔLÉES PAR LE SCROLL
+   ========================================== */
+
+@supports (animation-timeline: view()) {
+
+  @media (prefers-reduced-motion: no-preference) {
+
+    /* Timeline de B1 */
+    .scene--adieux {
+      view-timeline-name: --scene-b1;
+      view-timeline-axis: block;
+    }
+
+
+    /* Apparition progressive de toute la scène */
+    .scene-b1-pin {
+      animation: fade-in-b1 linear both;
+
+      animation-timeline: --scene-b1;
+
+      animation-range: cover 0% cover 16.6667%;
+    }
+
+
+    /* Déplacement du fils */
+    .scene-b1-pin .scene__fils-quitte {
+      animation: fils-quitte-mere linear both;
+
+      animation-timeline: --scene-b1;
+
+      animation-range: cover 16.6667% cover 83.3333%;
+    }
+
+  }
+
+}
+
+
+/* ==========================================
+   10. ADAPTATION MOBILE
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  .scene-b1-pin .scene__mere-pleure {
+    right: -5%;
+    width: 55vw;
+  }
+
+  .scene-b1-pin .scene__fils-quitte {
+    left: 20%;
+    width: 50vw;
+  }
+
+}
