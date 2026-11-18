@@ -1,0 +1,73 @@
+#ch03-scene-a,
+#ch03-scene-b {
+  display: block;
+  background: #000;
+}
+
+#ch03-scene-a .scene__etape,
+#ch03-scene-b .scene__etape {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: clip;
+}
+
+#ch03-scene-a1 {
+  justify-content: center;
+}
+
+#ch03-scene-a1 .scene__contenu {
+  margin-bottom: 8vh;
+}
+
+#ch03-scene-a1 .scene-a1__fumee {
+  top: -10%;
+  left: -14%;
+  width: 128%;
+  height: 120%;
+}
+
+#ch03-scene-a2 {
+  z-index: 3;
+  justify-content: flex-start;
+}
+
+#ch03-scene-a2 .scene__contenu {
+  margin: 0 4vw 8vh 12vw;
+  text-align: left;
+}
+
+#ch03-scene-b1,
+#ch03-scene-b2 {
+  justify-content: center;
+}
+
+#ch03-scene-b .scene__contenu {
+  margin-bottom: 8vh;
+}
+
+#ch03-scene-b1 .scene__decor {
+  background: #0a071e;
+  transform-origin: 35% 25%;
+}
+
+#ch03-scene-b1 .scene-b1__cadre {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  min-width: 177.78vh;
+  min-height: 56.25vw;
+  transform: translate(-50%, -50%);
+}
+
+#ch03-scene-b1 .scene-b1__lune {
+  clip-path: inset(3.4% 90.1% 87.6% 5.1%);
+}
+
+#ch03-scene-b2 {
+  z-index: 3;
+}
