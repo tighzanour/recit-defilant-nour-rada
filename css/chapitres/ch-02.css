@@ -1,0 +1,71 @@
+#ch02-scene-a,
+#ch02-scene-b {
+  display: block;
+  background: #000;
+}
+
+#ch02-scene-a .scene__etape,
+#ch02-scene-b .scene__etape {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
+
+#ch02-scene-a1 {
+  align-items: flex-end;
+  justify-content: center;
+}
+
+#ch02-scene-a1 .scene__contenu {
+  margin-bottom: 8vh;
+}
+
+#ch02-scene-a2 {
+  z-index: 3;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+
+#ch02-scene-a2 .scene__contenu {
+  margin: 8vh 4vw 0;
+  text-align: right;
+}
+
+#ch02-scene-b1 {
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+#ch02-scene-b1 .scene__contenu {
+  margin: 0 4vw 8vh;
+  text-align: left;
+}
+
+#ch02-scene-b2 {
+  z-index: 3;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+#ch02-scene-b2 .scene__decor {
+  background: #05050d;
+}
+
+#ch02-scene-b2 .scene__contenu {
+  margin: 0 4vw 8vh;
+  text-align: right;
+}
+
+.scene-b2__nappe {
+  left: -9%;
+  width: 118%;
+}
+
+.scene-b2__nappe--haut {
+  clip-path: inset(0 0 59% 0);
+}
+
+.scene-b2__nappe--bas {
+  clip-path: inset(41% 0 0 0);
+}
