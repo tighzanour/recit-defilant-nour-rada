@@ -790,3 +790,206 @@
   }
 
 }
+
+
+
+/* ==========================================
+   CHAPITRE 4 — B3
+   LA LETTRE DE L'ARMÉE
+   ========================================== */
+
+
+/* ==========================================
+   1. STRUCTURE DE LA SCÈNE
+   4 ÉCRANS DE DÉFILEMENT
+   ========================================== */
+
+.scene--lettre-armee {
+  position: relative;
+  display: block;
+
+  height: 500vh;
+  min-height: 500vh;
+
+  overflow: visible;
+}
+
+
+/* ==========================================
+   2. PIN DE LA SCÈNE
+   ========================================== */
+
+.scene-b3-pin {
+  position: sticky;
+  top: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  overflow: clip;
+  isolation: isolate;
+}
+
+
+/* ==========================================
+   3. FOND
+   ========================================== */
+
+.scene-b3-pin .scene__fond {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 0;
+
+  pointer-events: none;
+}
+
+.scene-b3-pin .scene__fond img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+
+/* ==========================================
+   4. LETTRE — POSITION INITIALE
+   ========================================== */
+
+.scene-b3-pin .scene__lettre {
+  position: absolute;
+
+  top: 58%;
+  left: 50%;
+
+  width: min(85vh, 70vw);
+  aspect-ratio: 1 / 1;
+
+  z-index: 2;
+
+  pointer-events: none;
+
+  /* La lettre commence sous l'écran */
+  transform: translate(
+    -50%,
+    calc(-50% + 90vh)
+  );
+}
+
+.scene-b3-pin .scene__lettre img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  object-position: center;
+}
+
+
+/* ==========================================
+   5. TEXTE
+   ========================================== */
+
+.scene-b3-pin .chapitre-contenu {
+  position: relative;
+  z-index: 5;
+}
+
+
+/* ==========================================
+   6. ANIMATION DE LA LETTRE
+   BAS VERS LE HAUT
+   ========================================== */
+
+@keyframes montee-lettre-b3 {
+
+  /* La lettre est sous l'écran */
+  0% {
+    transform: translate(
+      -50%,
+      calc(-50% + 90vh)
+    );
+  }
+
+  /* La lettre atteint sa position finale */
+  100% {
+    transform: translate(-50%, -50%);
+  }
+
+}
+
+
+/* ==========================================
+   7. FADE OUT DE LA SCÈNE
+   ========================================== */
+
+@keyframes fade-out-b3 {
+
+  /* Scène visible */
+  0% {
+    opacity: 1;
+  }
+
+  /* La scène commence à disparaître */
+  100% {
+    opacity: 0;
+  }
+
+}
+
+
+/* ==========================================
+   8. ANIMATIONS CONTRÔLÉES PAR LE SCROLL
+   ========================================== */
+
+@supports (animation-timeline: view()) {
+
+  @media (prefers-reduced-motion: no-preference) {
+
+    /* Timeline de B3 */
+    .scene--lettre-armee {
+      view-timeline-name: --scene-b3;
+      view-timeline-axis: block;
+    }
+
+    /* La lettre monte pendant les 3 premiers écrans */
+    .scene-b3-pin .scene__lettre {
+      animation: montee-lettre-b3 linear both;
+
+      animation-timeline: --scene-b3;
+
+      animation-range: cover 16.6667% cover 64.6667%;
+    }
+
+    /* La scène disparaît pendant le dernier écran */
+    .scene-b3-pin {
+      animation: fade-out-b3 linear both;
+
+      animation-timeline: --scene-b3;
+
+      animation-range: cover 66.6667% cover 83.3333%;
+    }
+
+  }
+
+}
+
+
+/* ==========================================
+   9. ADAPTATION MOBILE
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  .scene-b3-pin .scene__lettre {
+    width: 85vw;
+  }
+
+}
