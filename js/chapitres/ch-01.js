@@ -3,156 +3,77 @@ export function createMedia() {
 }
 
 export function animate(section) {
-  const titreElement = section.querySelector(".titre");
-  const texteElement = section.querySelector(".texte");
-  const villageElement = section.querySelector(".village-parallaxe");
+  const sceneA = section.querySelector("#ch01-scene-a");
+  const etapeA1 = sceneA.querySelector("#ch01-scene-a1");
+  const etapeA2 = sceneA.querySelector("#ch01-scene-a2");
+  const fondA1 = etapeA1.querySelector(".scene-fond");
+  const contenuA1 = etapeA1.querySelector(".scene__contenu");
+  const neigeA2 = etapeA2.querySelector(".neige-transition");
+
+  const sceneB = section.querySelector("#ch01-scene-b");
+  const neigeB = sceneB.querySelector(".neige-transition");
+  const contenuB1 = sceneB.querySelector(".scene-b1__contenu");
+
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    // zoom out (normalement zoom in mais out rend mieux)
-    gsap.fromTo(
-      villageElement,
-      {
-        scale: 1.5,
-      },
-      {
-        scale: 1,
-        ease: "none",
+    gsap.set(etapeA2, {
+      position: "absolute",
+      top: 0,
+      left: 0,
+      autoAlpha: 0,
+    });
 
-        scrollTrigger: {
-          trigger: section,
-          start: "top bottom",
-          end: "top top",
-          scrub: 1,
-          markers: true,
-        },
-      },
-    );
-
-    // splitext
-    const titre = SplitText.create(titreElement, {
+    const titreA1 = SplitText.create(contenuA1.querySelector(".titre"), {
       type: "words, chars",
     });
 
-    const texte = SplitText.create(texteElement, {
+    const texteA1 = SplitText.create(contenuA1.querySelector(".texte"), {
       type: "lines",
       mask: "lines",
     });
 
-    const tl = gsap.timeline({
+    const timelineA = gsap.timeline({
       scrollTrigger: {
-        trigger: section,
-        start: "top 70%",
-        toggleActions: "play none none reverse",
-        markers: true,
-      },
-    });
-
-    tl.from(titre.chars, {
-      y: 40,
-      opacity: 0,
-      stagger: 0.04,
-      duration: 0.5,
-    }).from(texte.lines, {
-      yPercent: 100,
-      stagger: 0.2,
-      duration: 0.6,
-    });
-
-    animerTransitionNeige();
-  });
-}
-
-function animerTransitionNeige() {
-  const sceneA2 = document.querySelector("#ch01-scene-a2");
-  const sceneB1 = document.querySelector("#ch01-scene-b1");
-  const sceneB2 = document.querySelector("#ch01-scene-b2");
-
-  const neigeA2 = sceneA2?.querySelector(".neige-transition--a2");
-  const neigeB1 = sceneB1?.querySelector(".neige-transition--b1");
-  const neigeB2 = sceneB2?.querySelector(".neige-transition--b2");
-  const contenuB1 = sceneB1?.querySelector(".scene-b1__contenu");
-
-  if (sceneA2 && neigeA2) {
-    gsap.fromTo(
-      neigeA2,
-      {
-        opacity: 0,
-        yPercent: -10,
-      },
-      {
-        opacity: 1,
-        yPercent: 10,
-        ease: "none",
-        scrollTrigger: {
-          trigger: sceneA2,
-          start: "top bottom",
-          end: "bottom top",
-          scrub: 1,
-        },
-      },
-    );
-  }
-
-  if (sceneB1 && neigeB1 && contenuB1) {
-    const timelineB1 = gsap.timeline({
-      scrollTrigger: {
-        trigger: sceneB1,
+        trigger: sceneA,
         start: "top top",
-        end: "+=150%",
-        scrub: 1,
+        end: "+=100%",
         pin: true,
+        scrub: true,
       },
     });
 
-    timelineB1
-      .fromTo(
-        neigeB1,
-        {
-          opacity: 1,
-          yPercent: -10,
-        },
-        {
-          opacity: 1,
-          yPercent: 10,
-          duration: 1,
-          ease: "none",
-        },
-      )
-      .fromTo(
-        contenuB1,
-        {
-          opacity: 0,
-          y: 40,
-        },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 0.6,
-          ease: "power2.out",
-        },
-        0.35,
-      );
-  }
-
-  if (sceneB2 && neigeB2) {
-    gsap.fromTo(
-      neigeB2,
-      {
-        opacity: 1,
-        yPercent: -10,
-      },
-      {
+    timelineA
+      .from(fondA1, { scale: 1.12, duration: 0.55, ease: "none" }, 0)
+      .from(titreA1.chars, {
+        y: 40,
         opacity: 0,
-        yPercent: 10,
+        stagger: 0.01,
+        duration: 0.15,
         ease: "none",
-        scrollTrigger: {
-          trigger: sceneB2,
-          start: "top bottom",
-          end: "bottom top",
-          scrub: 1,
-        },
+      }, 0)
+      .from(texteA1.lines, { yPercent: 100, duration: 0.18, ease: "none" }, 0.25)
+      .to(contenuA1, { autoAlpha: 0, duration: 0.15, ease: "none" }, 0.45)
+      .to(etapeA2, { autoAlpha: 1, duration: 0.4, ease: "none" }, 0.55)
+      .fromTo(neigeA2,
+        { opacity: 0, yPercent: -10 },
+        { opacity: 1, yPercent: 0, duration: 0.35, ease: "none" },
+        0.65,
+      );
+
+    const timelineB = gsap.timeline({
+      scrollTrigger: {
+        trigger: sceneB,
+        start: "top top",
+        end: "+=100%",
+        pin: true,
+        scrub: true,
       },
-    );
-  }
+    });
+
+    timelineB
+      .to(neigeB, { yPercent: 10, duration: 1, ease: "none" }, 0)
+      .from(contenuB1, { autoAlpha: 0, y: 40, duration: 0.35, ease: "none" }, 0.2)
+      .to(neigeB, { autoAlpha: 0, duration: 0.5, ease: "none" }, 0.5);
+  });
 }

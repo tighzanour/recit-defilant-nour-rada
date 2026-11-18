@@ -23,114 +23,133 @@
           <span>Scroll pour lire le récit</span>
         </div>
       </section>
-      <!-- ==================== CHAPITRE 1,2,3 ==================== -->
 
       <section id="chapitre-1" class="chapitre camp-bleu" data-chapitre="1">
-        <!-- SCÈNE A1 -->
-        <div id="ch01-scene-a1" class="scene chapitre--village scene--panorama-bleu">
-          <div class="scene__decor village-parallaxe" aria-hidden="true">
-            <!-- images : "background panoramique du territoire bleu, montagnes enneigées et village vu de très loin" -->
+        <div id="ch01-scene-a" class="scene">
+          <div id="ch01-scene-a1" class="scene__etape scene--panorama-bleu">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/a1.webp" width="1920" height="1080" alt="" />
+            </div>
 
-            <img class="village-parallaxe__calque village-parallaxe__calque--fond" src="assets/images/ch-01/village-bleu-fond.webp" alt="" />
-
-            <img class="village-parallaxe__calque village-parallaxe__calque--milieu" src="assets/images/ch-01/village-bleu-milieu.webp" alt="" />
-
-            <img class="village-parallaxe__calque village-parallaxe__calque--avant" src="assets/images/ch-01/village-bleu-avant.webp" alt="" />
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — A1</span>
+              <h2 class="titre">Titre de la scène A1</h2>
+              <p class="texte">Texte de la scène A1.</p>
+            </div>
           </div>
 
-          <div class="scene__elements">
-            <!--
-              silhouettes sombres
-              oiseaux
-              végétation au premier plan ✅
-            -->
-          </div>
+          <div id="ch01-scene-a2" class="scene__etape scene--village-enneige">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/a2.webp" width="1920" height="1080" alt="" />
+              <img class="neige-transition neige-transition--a2" src="assets/images/ch-01/b2-neige.webp" width="1920" height="1080" alt="" />
+            </div>
 
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — A1</span>
-            <h2 class="titre">Titre de la scène A1</h2>
-            <p class="texte">Texte de la scène A1.</p>
-          </div>
-        </div>
-
-        <!-- SCÈNE A2 -->
-        <div id="ch01-scene-a2" class="scene scene--village-enneige">
-          <div class="scene__decor village-a2-parallaxe" aria-hidden="true">
-            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--fond" src="assets/images/ch-01/village-bleu-a2-fond.webp" alt="" />
-
-            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--milieu" src="assets/images/ch-01/village-bleu-a2-milieu.webp" alt="" />
-
-            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--avant" src="assets/images/ch-01/village-bleu-a2-avant.webp" alt="" />
-
-            <img class="neige-transition neige-transition--a2" src="assets/images/ch-01/b2-neige.webp" width="1920" height="1080" alt="" />
-          </div>
-
-          <div class="scene__elements">
-            <!-- images : "flocons de neige animés en boucle" -->
-          </div>
-
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — A2</span>
-            <h3 class="titre">Titre de la scène A2</h3>
-            <p class="texte">Texte de la scène A2.</p>
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — A2</span>
+              <h3 class="titre">Titre de la scène A2</h3>
+              <p class="texte">Texte de la scène A2.</p>
+            </div>
           </div>
         </div>
 
-        <!-- SCÈNE B1 -->
-        <div id="ch01-scene-b1" class="scene scene--famille-exterieur">
+        <div id="ch01-scene-b" class="scene">
           <div class="scene__decor" aria-hidden="true">
-            <img class="scene-fond" src="assets/images/ch-01/b1.webp" width="1920" height="1080" alt="" />
-
+            <img class="scene-fond" src="assets/images/ch-01/b1.webp" width="1672" height="941" alt="" />
             <img class="neige-transition neige-transition--b1" src="assets/images/ch-01/b2-neige.webp" width="1920" height="1080" alt="" />
           </div>
 
-          <div class="scene__contenu chapitre-contenu scene-b1__contenu">
-            <span class="chapitre-numero">Chapitre 1 — B1</span>
-            <h3 class="titre">Titre de la scène B1</h3>
-            <p class="texte">Texte de la scène B1.</p>
+          <div id="ch01-scene-b1" class="scene__etape scene--famille-exterieur">
+            <div class="scene__contenu chapitre-contenu scene-b1__contenu">
+              <span class="chapitre-numero">Chapitre 1 — B1</span>
+              <h3 class="titre">Titre de la scène B1</h3>
+              <p class="texte">Texte de la scène B1.</p>
+            </div>
+          </div>
+
+          <div id="ch01-scene-b2" class="scene__etape scene--moment-familial"></div>
+        </div>
+
+        <div id="ch01-scene-c" class="scene">
+          <div id="ch01-scene-c1" class="scene__etape scene--maison-bleue">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — C1</span>
+              <h3 class="titre">Titre de la scène C1</h3>
+              <p class="texte">Texte de la scène C1.</p>
+            </div>
+          </div>
+
+          <div id="ch01-scene-c2" class="scene__etape scene--repas-famille-bleue">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — C2</span>
+              <h3 class="titre">Titre de la scène C2</h3>
+              <p class="texte">Texte de la scène C2.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="chapitre-2" class="chapitre camp-bleu" data-chapitre="2">
+        <div id="ch02-scene-a" class="scene">
+          <div id="ch02-scene-a1" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
+          </div>
+
+          <div id="ch02-scene-a2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
           </div>
         </div>
 
-        <!-- SCÈNE B2 -->
-        <div id="ch01-scene-b2" class="scene scene--moment-familial">
-          <div class="scene__decor" aria-hidden="true">
-            <img class="scene-fond" src="assets/images/ch-01/b1.webp" width="1920" height="1080" alt="" />
+        <div id="ch02-scene-b" class="scene">
+          <div id="ch02-scene-b1" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
+          </div>
 
-            <img class="neige-transition neige-transition--b2" src="assets/images/ch-01/b2-neige.webp" width="1920" height="1080" alt="" />
+          <div id="ch02-scene-b2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="chapitre-3" class="chapitre camp-bleu" data-chapitre="3">
+        <div id="ch03-scene-a" class="scene">
+          <div id="ch03-scene-a1" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
+          </div>
+
+          <div id="ch03-scene-a2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
           </div>
         </div>
 
-        <!-- SCÈNE C1 -->
-        <div id="ch01-scene-c1" class="scene scene--maison-bleue">
-          <div class="scene__decor" aria-hidden="true">
-            <!-- images : "background de la forêt bleue avec une maison ou tente en bois au centre" -->
+        <div id="ch03-scene-b" class="scene">
+          <div id="ch03-scene-b1" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
           </div>
 
-          <div class="scene__elements">
-            <!-- images : "éléments fixes de la maison, porte, branches et végétation au premier plan" -->
-          </div>
-
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — C1</span>
-            <h3 class="titre">Titre de la scène C1</h3>
-            <p class="texte">Texte de la scène C1.</p>
-          </div>
-        </div>
-
-        <!-- SCÈNE C2 -->
-        <div id="ch01-scene-c2" class="scene scene--repas-famille-bleue">
-          <div class="scene__decor" aria-hidden="true">
-            <!-- images : "background intérieur chaleureux de la maison bleue avec table et mobilier" -->
-          </div>
-
-          <div class="scene__elements">
-            <!-- images : "famille bleue réunie autour de la table, nourriture et objets de la maison" -->
-          </div>
-
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — C2</span>
-            <h3 class="titre">Titre de la scène C2</h3>
-            <p class="texte">Texte de la scène C2.</p>
+          <div id="ch03-scene-b2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true"></div>
+            <div class="scene__elements" aria-hidden="true"></div>
+            <div class="scene__contenu chapitre-contenu"></div>
           </div>
         </div>
       </section>
