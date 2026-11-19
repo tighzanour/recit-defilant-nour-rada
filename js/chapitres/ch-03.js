@@ -1,4 +1,6 @@
+// chapitre 3
 export function animate(section) {
+  // ch-03, scene A
   const sceneA = section.querySelector("#ch03-scene-a");
   const etapeA1 = sceneA.querySelector("#ch03-scene-a1");
   const etapeA2 = sceneA.querySelector("#ch03-scene-a2");
@@ -12,6 +14,7 @@ export function animate(section) {
   const prisonniersA2 = etapeA2.querySelector(".scene-a2__prisonniers");
   const contenuA2 = etapeA2.querySelector(".scene__contenu");
 
+  // ch-03, scene B
   const sceneB = section.querySelector("#ch03-scene-b");
   const etapeB1 = sceneB.querySelector("#ch03-scene-b1");
   const etapeB2 = sceneB.querySelector("#ch03-scene-b2");
@@ -33,6 +36,7 @@ export function animate(section) {
       yPercent: 100,
     });
 
+    // ch-03, scene A
     gsap.set(attenteA2, { autoAlpha: 1 });
     gsap.set(gesteA2, { autoAlpha: 0 });
 
@@ -60,6 +64,7 @@ export function animate(section) {
       .to(gesteA2, { autoAlpha: 1, duration: 0.14, ease: "none" }, 4.18)
       .to(prisonniersA2, { xPercent: -112, yPercent: 16, duration: 1, ease: "none" }, 4.5);
 
+    // ch-03, scene B
     gsap.set(planB1, { scale: 1.12 });
 
     const timelineB = gsap.timeline({

@@ -1,4 +1,6 @@
+// chapitre 2
 export function animate(section) {
+  // ch-02, scene A
   const sceneA = section.querySelector("#ch02-scene-a");
   const etapeA1 = sceneA.querySelector("#ch02-scene-a1");
   const etapeA2 = sceneA.querySelector("#ch02-scene-a2");
@@ -10,6 +12,7 @@ export function animate(section) {
   const villageoisA2 = personnagesA2.querySelector(".scene-a2__villageois");
   const contenuA2 = etapeA2.querySelector(".scene__contenu");
 
+  // ch-02, scene B
   const sceneB = section.querySelector("#ch02-scene-b");
   const etapeB1 = sceneB.querySelector("#ch02-scene-b1");
   const etapeB2 = sceneB.querySelector("#ch02-scene-b2");
@@ -31,6 +34,7 @@ export function animate(section) {
       autoAlpha: 0,
     });
 
+    // ch-02, scene A
     gsap.set([fondA2, personnagesA2], { scale: 1.18 });
 
     const timelineA = gsap.timeline({
@@ -55,6 +59,7 @@ export function animate(section) {
       .from(contenuA2, { autoAlpha: 0, duration: 0.25, ease: "none" }, 3.25)
       .to([fondA2, personnagesA2], { scale: 1, duration: 0.5, ease: "none" }, 3.5);
 
+    // ch-02, scene B
     const timelineB = gsap.timeline({
       scrollTrigger: {
         trigger: sceneB,

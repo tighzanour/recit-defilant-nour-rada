@@ -1,3 +1,4 @@
+/* chapitre 2 */
 #ch02-scene-a,
 #ch02-scene-b {
   display: block;
@@ -12,6 +13,7 @@
   display: flex;
 }
 
+/* ch-02, scene A */
 #ch02-scene-a1 {
   align-items: flex-end;
   justify-content: center;
@@ -59,6 +61,7 @@
   text-align: right;
 }
 
+/* ch-02, scene B */
 #ch02-scene-b1 {
   align-items: flex-end;
   justify-content: flex-start;
@@ -122,6 +125,7 @@
 }
 
 @media (max-width: 768px) {
+  /* ch-02, scene A */
   #ch02-scene-a .scene-a1__duel {
     display: none;
   }
@@ -148,6 +152,7 @@
     width: 112%;
   }
 
+  /* ch-02, scene B */
   #ch02-scene-b1,
   #ch02-scene-b2 {
     align-items: flex-start;

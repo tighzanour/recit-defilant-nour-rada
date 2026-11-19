@@ -1,3 +1,4 @@
+/* chapitre 3 */
 #ch03-scene-a,
 #ch03-scene-b {
   display: block;
@@ -14,6 +15,7 @@
   overflow: clip;
 }
 
+/* ch-03, scene A */
 #ch03-scene-a1 {
   justify-content: center;
 }
@@ -87,6 +89,7 @@
   visibility: hidden;
 }
 
+/* ch-03, scene B */
 #ch03-scene-b1,
 #ch03-scene-b2 {
   justify-content: center;
@@ -137,6 +140,7 @@
 }
 
 @media (max-width: 768px) {
+  /* ch-03, scene A */
   #ch03-scene-a #ch03-scene-a1,
   #ch03-scene-a #ch03-scene-a2 {
     align-items: flex-start;
@@ -174,6 +178,7 @@
     width: min(102%, 105vh);
   }
 
+  /* ch-03, scene B */
   #ch03-scene-b1 .scene-fond {
     object-position: 72% center;
   }
