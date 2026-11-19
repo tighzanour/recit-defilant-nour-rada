@@ -12,29 +12,103 @@
 }
 
 #ch01-scene-a2,
+#ch01-scene-b2,
 #ch01-scene-c2 {
   z-index: 3;
-}
-
-#chapitre-1 #ch01-scene-b2 {
-  position: absolute;
-  inset: 0;
-  min-height: 0;
-  pointer-events: none;
 }
 
 #ch01-scene-c {
   background: #000;
 }
 
+#chapitre-1 #ch01-scene-b2,
 #chapitre-1 #ch01-scene-c2 {
   align-items: flex-start;
+}
+
+#chapitre-1 #ch01-scene-b2 {
+  justify-content: flex-start;
+}
+
+#chapitre-1 #ch01-scene-c2 {
   justify-content: flex-end;
 }
 
+#ch01-scene-b2 .scene__contenu,
 #ch01-scene-c2 .scene__contenu {
-  margin: 8vh 4vw 0;
+  margin: 7vh 4vw 0;
+  max-width: 46%;
+}
+
+#ch01-scene-b2 .scene__contenu {
+  text-align: left;
+}
+
+#ch01-scene-c2 .scene__contenu {
   text-align: right;
+}
+
+#chapitre-1 .scene__neige {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.scene-b1__famille,
+.scene-b2__parent,
+.scene-b2__enfant,
+.scene-c2__repas {
+  position: absolute;
+  bottom: 0;
+}
+
+.scene-b1__famille {
+  right: 11%;
+  width: min(76%, 96vh);
+  height: auto;
+}
+
+.scene-b2__parent {
+  right: 13%;
+  width: min(26%, 35vh);
+  height: auto;
+}
+
+.scene-b2__enfant {
+  left: 37%;
+  width: min(30%, 25vh);
+}
+
+.scene-b2__sourire,
+.scene-b2__salut {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.scene-b2__salut {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  transform-origin: center bottom;
+}
+
+.scene-b2__coeur {
+  position: absolute;
+  bottom: 103%;
+  left: 38%;
+  width: 25%;
+  height: auto;
+}
+
+.scene-c2__repas {
+  left: 50%;
+  width: min(86%, 144vh);
+  height: auto;
+  transform: translateX(-50%);
 }
 
 .scene-fond,
@@ -55,4 +129,50 @@
 .neige-transition {
   top: -15%;
   height: 130%;
+}
+
+@keyframes neige-ch01 {
+  from {
+    transform: translateY(-10%);
+  }
+
+  to {
+    transform: translateY(10%);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #chapitre-1 .neige-transition {
+    animation: neige-ch01 5s linear infinite;
+  }
+}
+
+@media (max-width: 768px) {
+  #ch01-scene-b2 .scene__contenu,
+  #ch01-scene-c2 .scene__contenu {
+    max-width: 90%;
+  }
+
+  .scene-b1__famille {
+    right: 4%;
+    width: min(91%, 96vh);
+  }
+
+  .scene-b2__parent {
+    right: 5%;
+    width: min(42%, 35vh);
+  }
+
+  .scene-b2__enfant {
+    left: 15%;
+    width: min(28%, 25vh);
+  }
+
+  #ch01-scene-c2 .scene-fond {
+    object-position: 32% center;
+  }
+
+  .scene-c2__repas {
+    width: 94%;
+  }
 }
