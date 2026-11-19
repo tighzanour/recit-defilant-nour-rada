@@ -2,18 +2,25 @@ export function animate(section) {
   const sceneA = section.querySelector("#ch02-scene-a");
   const etapeA1 = sceneA.querySelector("#ch02-scene-a1");
   const etapeA2 = sceneA.querySelector("#ch02-scene-a2");
+  const duelA1 = etapeA1.querySelector(".scene__elements");
   const contenuA1 = etapeA1.querySelector(".scene__contenu");
-  const contenuA2 = etapeA2.querySelector(".scene__contenu");
   const fondA2 = etapeA2.querySelector(".scene-fond");
+  const personnagesA2 = etapeA2.querySelector(".scene__elements");
+  const demonA2 = personnagesA2.querySelector(".scene-a2__demon");
+  const villageoisA2 = personnagesA2.querySelector(".scene-a2__villageois");
+  const contenuA2 = etapeA2.querySelector(".scene__contenu");
 
   const sceneB = section.querySelector("#ch02-scene-b");
   const etapeB1 = sceneB.querySelector("#ch02-scene-b1");
   const etapeB2 = sceneB.querySelector("#ch02-scene-b2");
   const fondB1 = etapeB1.querySelector(".scene-fond");
+  const villageoisB1 = etapeB1.querySelector(".scene-b1__villageois");
   const contenuB1 = etapeB1.querySelector(".scene__contenu");
-  const contenuB2 = etapeB2.querySelector(".scene__contenu");
   const nappeHaut = etapeB2.querySelector(".scene-b2__nappe--haut");
   const nappeBas = etapeB2.querySelector(".scene-b2__nappe--bas");
+  const elfeB2 = etapeB2.querySelector(".scene-b2__elfe");
+  const demonB2 = etapeB2.querySelector(".scene-b2__demon");
+  const contenuB2 = etapeB2.querySelector(".scene__contenu");
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
@@ -24,7 +31,7 @@ export function animate(section) {
       autoAlpha: 0,
     });
 
-    gsap.set(fondA2, { scale: 1.18 });
+    gsap.set([fondA2, personnagesA2], { scale: 1.18 });
 
     const timelineA = gsap.timeline({
       scrollTrigger: {
@@ -37,30 +44,37 @@ export function animate(section) {
     });
 
     timelineA
-      .from(etapeA1, { yPercent: -100, duration: 1, ease: "none" }, 0)
-      .from(contenuA1, { autoAlpha: 0, duration: 1, ease: "none" }, 1)
+      .from(etapeA1, { yPercent: -100, duration: 0.85, ease: "none" }, 0)
+      .from(duelA1, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0.9)
+      .from(contenuA1, { autoAlpha: 0, duration: 0.5, ease: "none" }, 1.35)
       .to(contenuA1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 2)
-      .to(etapeA2, { autoAlpha: 1, duration: 1, ease: "none" }, 2)
-      .from(contenuA2, { autoAlpha: 0, duration: 0.75, ease: "none" }, 2.25)
-      .to(fondA2, { scale: 1, duration: 1, ease: "none" }, 3);
+      .to(etapeA2, { autoAlpha: 1, duration: 0.6, ease: "none" }, 2)
+      .from(demonA2, { autoAlpha: 0, duration: 0.24, ease: "none" }, 2.65)
+      .from(villageoisA2, { autoAlpha: 0, y: 32, duration: 0.33, ease: "none" }, 2.9)
+      .to(demonA2, { scale: 0.9, duration: 0.28, ease: "none" }, 2.95)
+      .from(contenuA2, { autoAlpha: 0, duration: 0.25, ease: "none" }, 3.25)
+      .to([fondA2, personnagesA2], { scale: 1, duration: 0.5, ease: "none" }, 3.5);
 
     const timelineB = gsap.timeline({
       scrollTrigger: {
         trigger: sceneB,
         start: "top top",
-        end: "+=200%",
+        end: "+=250%",
         pin: true,
         scrub: true,
       },
     });
 
     timelineB
-      .from(fondB1, { autoAlpha: 0.45, duration: 0.65, ease: "none" }, 0)
-      .from(contenuB1, { autoAlpha: 0, duration: 0.65, ease: "none" }, 0.15)
-      .to(contenuB1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 1)
-      .to(etapeB2, { autoAlpha: 1, duration: 0.65, ease: "none" }, 1)
-      .to(nappeHaut, { xPercent: 7, duration: 1, ease: "none" }, 1)
-      .to(nappeBas, { xPercent: -7, duration: 1, ease: "none" }, 1)
-      .from(contenuB2, { autoAlpha: 0, y: 55, duration: 0.75, ease: "none" }, 1.25);
+      .from(fondB1, { autoAlpha: 0.45, duration: 0.42, ease: "none" }, 0)
+      .from(villageoisB1, { autoAlpha: 0, y: 12, duration: 0.32, ease: "none" }, 0.48)
+      .from(contenuB1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 0.83)
+      .to(contenuB1, { autoAlpha: 0, duration: 0.2, ease: "none" }, 1.27)
+      .to(etapeB2, { autoAlpha: 1, duration: 0.44, ease: "none" }, 1.27)
+      .to(nappeHaut, { xPercent: 7, duration: 0.57, ease: "none" }, 1.27)
+      .to(nappeBas, { xPercent: -7, duration: 0.57, ease: "none" }, 1.27)
+      .from(elfeB2, { autoAlpha: 0, x: -48, duration: 0.28, ease: "none" }, 1.86)
+      .from(demonB2, { autoAlpha: 0, x: 48, duration: 0.28, ease: "none" }, 1.86)
+      .from(contenuB2, { autoAlpha: 0, y: 55, duration: 0.33, ease: "none" }, 2.17);
   });
 }
