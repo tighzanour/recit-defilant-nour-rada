@@ -3,16 +3,25 @@ export function animate(section) {
   const etapeA1 = sceneA.querySelector("#ch03-scene-a1");
   const etapeA2 = sceneA.querySelector("#ch03-scene-a2");
   const fumeeA1 = etapeA1.querySelector(".scene-a1__fumee");
+  const personnagesA1 = etapeA1.querySelector(".scene__elements");
+  const elfeA1 = etapeA1.querySelector(".scene-a1__elfe");
   const contenuA1 = etapeA1.querySelector(".scene__contenu");
+  const personnagesA2 = etapeA2.querySelector(".scene__elements");
+  const attenteA2 = etapeA2.querySelector(".scene-a2__attente");
+  const gesteA2 = etapeA2.querySelector(".scene-a2__geste");
+  const prisonniersA2 = etapeA2.querySelector(".scene-a2__prisonniers");
   const contenuA2 = etapeA2.querySelector(".scene__contenu");
 
   const sceneB = section.querySelector("#ch03-scene-b");
   const etapeB1 = sceneB.querySelector("#ch03-scene-b1");
   const etapeB2 = sceneB.querySelector("#ch03-scene-b2");
-  const decorB1 = etapeB1.querySelector(".scene__decor");
-  const luneB1 = etapeB1.querySelector(".scene-b1__lune");
+  const planB1 = etapeB1.querySelector(".scene-b1__plan");
   const villageB1 = etapeB1.querySelector(".scene-b1__village");
+  const luneB1 = etapeB1.querySelector(".scene-b1__lune");
+  const flammesB1 = etapeB1.querySelector(".scene-b1__flammes");
+  const fouleB1 = etapeB1.querySelector(".scene-b1__foule");
   const contenuB1 = etapeB1.querySelector(".scene__contenu");
+  const fouleB2 = etapeB2.querySelector(".scene__elements");
   const contenuB2 = etapeB2.querySelector(".scene__contenu");
   const mm = gsap.matchMedia();
 
@@ -24,25 +33,34 @@ export function animate(section) {
       yPercent: 100,
     });
 
+    gsap.set(attenteA2, { autoAlpha: 1 });
+    gsap.set(gesteA2, { autoAlpha: 0 });
+
     const timelineA = gsap.timeline({
       scrollTrigger: {
         trigger: sceneA,
         start: "top top",
-        end: "+=300%",
+        end: "+=550%",
         pin: true,
         scrub: true,
       },
     });
 
     timelineA
-      .from(fumeeA1, { autoAlpha: 0.35, duration: 0.65, ease: "none" }, 0)
-      .from(contenuA1, { autoAlpha: 0, duration: 0.65, ease: "none" }, 0.2)
-      .to(fumeeA1, { xPercent: 10, yPercent: -6, duration: 1.15, ease: "none" }, 1)
-      .to(contenuA1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 2)
-      .to(etapeA2, { yPercent: 0, duration: 0.85, ease: "none" }, 2.15)
-      .from(contenuA2, { autoAlpha: 0, duration: 0.5, ease: "none" }, 2.5);
+      .from(fumeeA1, { autoAlpha: 0.35, duration: 0.6, ease: "none" }, 0)
+      .from(personnagesA1, { autoAlpha: 0, duration: 0.3, ease: "none" }, 0.64)
+      .from(contenuA1, { autoAlpha: 0, duration: 0.34, ease: "none" }, 0.98)
+      .to(elfeA1, { x: "55vw", duration: 1.28, ease: "none" }, 1.38)
+      .to(fumeeA1, { xPercent: 10, yPercent: -6, duration: 1.28, ease: "none" }, 1.38)
+      .to(contenuA1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 2.46)
+      .to(etapeA2, { yPercent: 0, duration: 0.6, ease: "none" }, 2.72)
+      .from(personnagesA2, { autoAlpha: 0, duration: 0.36, ease: "none" }, 3.36)
+      .from(contenuA2, { autoAlpha: 0, duration: 0.34, ease: "none" }, 3.76)
+      .to(attenteA2, { autoAlpha: 0, duration: 0.14, ease: "none" }, 4.18)
+      .to(gesteA2, { autoAlpha: 1, duration: 0.14, ease: "none" }, 4.18)
+      .to(prisonniersA2, { xPercent: -112, yPercent: 16, duration: 1, ease: "none" }, 4.5);
 
-    gsap.set(decorB1, { scale: 1.12 });
+    gsap.set(planB1, { scale: 1.12 });
 
     const timelineB = gsap.timeline({
       scrollTrigger: {
@@ -55,12 +73,17 @@ export function animate(section) {
     });
 
     timelineB
-      .from(luneB1, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0)
-      .from(villageB1, { autoAlpha: 0, duration: 0.55, ease: "none" }, 0.15)
-      .from(contenuB1, { autoAlpha: 0, duration: 0.35, ease: "none" }, 0.65)
-      .to(decorB1, { scale: 1, duration: 1, ease: "none" }, 1)
-      .to(contenuB1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 2)
-      .to(etapeB2, { yPercent: 0, duration: 1, ease: "none" }, 2)
-      .from(contenuB2, { autoAlpha: 0, duration: 1, ease: "none" }, 4);
+      .from(villageB1, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0)
+      .from(luneB1, { autoAlpha: 0, duration: 0.36, ease: "none" }, 0.44)
+      .from(flammesB1, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0.62)
+      .from(fouleB1, { autoAlpha: 0, duration: 0.3, ease: "none" }, 1.08)
+      .from(contenuB1, { autoAlpha: 0, duration: 0.32, ease: "none" }, 1.42)
+      .to(planB1, { scale: 1, duration: 1, ease: "none" }, 1.85)
+      .to(contenuB1, { autoAlpha: 0, duration: 0.2, ease: "none" }, 2.72)
+      .to(etapeB2, { yPercent: 0, duration: 0.64, ease: "none" }, 2.92)
+      .from(fouleB2, { autoAlpha: 0, duration: 0.36, ease: "none" }, 3.61)
+      .to(fouleB2, { y: -22, duration: 0.2, ease: "none" }, 4.03)
+      .to(fouleB2, { y: 0, duration: 0.22, ease: "none" }, 4.23)
+      .from(contenuB2, { autoAlpha: 0, duration: 0.35, ease: "none" }, 4.65);
   });
 }
