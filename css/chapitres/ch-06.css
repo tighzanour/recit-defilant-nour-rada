@@ -1,0 +1,214 @@
+
+/* ==================================
+   CHAPITRE 6 — A1
+   BATAILLE FINALE
+   ================================== */
+
+.scene--bataille-finale {
+  position: relative;
+  display: block;
+  height: 300vh;
+  min-height: 300vh;
+  overflow: visible;
+}
+
+/* PIN */
+
+.scene--bataille-finale .scene-a1-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+/* CAMÉRA */
+
+.scene--bataille-finale .scene-a1-camera {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  transform-origin: center center;
+  opacity: 0;
+  z-index: 0;
+}
+
+/* FOND */
+
+.scene--bataille-finale .scene__fond {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.scene--bataille-finale .scene__fond img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* FOULE CENTRALE */
+
+.scene--bataille-finale .scene__foule {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: 78vh;
+  height: 78vh;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.scene--bataille-finale .scene__foule img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ENNEMI BLEU */
+
+.scene--bataille-finale .scene__ennemi-bleu {
+  position: absolute;
+  left: 17%;
+  bottom: 5%;
+  width: 75vh;
+  z-index: 2;
+}
+
+.scene--bataille-finale .scene__ennemi-bleu img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ENNEMI ROUGE */
+
+.scene--bataille-finale .scene__ennemi-rouge {
+  position: absolute;
+  right: 17%;
+  bottom: 5%;
+  width: 75vh;
+  z-index: 2;
+}
+
+.scene--bataille-finale .scene__ennemi-rouge img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* TEXTE */
+
+.scene--bataille-finale .chapitre-contenu {
+  position: relative;
+  z-index: 5;
+}
+
+/* ==================================
+   ANIMATION FADE IN ET ZOOM
+   ================================== */
+
+@keyframes camera-bataille-a1 {
+
+  0% {
+    opacity: 0;
+    transform: scale(1);
+  }
+
+  12% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1.45);
+  }
+
+}
+
+/* APPROCHE DU PERSONNAGE BLEU */
+
+@keyframes approche-bleu-a1 {
+
+  from {
+    left: 17%;
+  }
+
+  to {
+    left: 35%;
+  }
+
+}
+
+/* APPROCHE DU PERSONNAGE ROUGE */
+
+@keyframes approche-rouge-a1 {
+
+  from {
+    right: 17%;
+  }
+
+  to {
+    right: 35%;
+  }
+
+}
+
+/* ANIMATIONS AU SCROLL */
+
+@supports (animation-timeline: view()) {
+
+  .scene--bataille-finale {
+    view-timeline-name: --scene-a1-ch06;
+    view-timeline-axis: block;
+  }
+
+  .scene--bataille-finale .scene-a1-camera {
+    animation: camera-bataille-a1 linear both;
+    animation-timeline: --scene-a1-ch06;
+    animation-range: contain 0% contain 100%;
+  }
+
+  .scene--bataille-finale .scene__ennemi-bleu {
+    animation: approche-bleu-a1 linear both;
+    animation-timeline: --scene-a1-ch06;
+    animation-range: contain 0% contain 100%;
+  }
+
+  .scene--bataille-finale .scene__ennemi-rouge {
+    animation: approche-rouge-a1 linear both;
+    animation-timeline: --scene-a1-ch06;
+    animation-range: contain 0% contain 100%;
+  }
+
+}
+
+/* ==================================
+   ADAPTATION MOBILE
+   ================================== */
+
+@media (max-width: 768px) {
+
+  .scene--bataille-finale .scene__foule {
+    width: 85vw;
+    height: 85vw;
+  }
+
+  .scene--bataille-finale .scene__ennemi-bleu {
+    width: 32vw;
+    left: 8%;
+  }
+
+  .scene--bataille-finale .scene__ennemi-rouge {
+    width: 32vw;
+    right: 8%;
+  }
+
+}
