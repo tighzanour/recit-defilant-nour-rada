@@ -1,9 +1,5 @@
 
-/* ==================================
-   CHAPITRE 6 — A1
-   BATAILLE FINALE
-   ================================== */
-
+/*A1*/
 .scene--bataille-finale {
   position: relative;
   display: block;
@@ -12,7 +8,6 @@
   overflow: visible;
 }
 
-/* PIN */
 
 .scene--bataille-finale .scene-a1-pin {
   position: sticky;
@@ -23,7 +18,6 @@
   overflow: hidden;
 }
 
-/* CAMÉRA */
 
 .scene--bataille-finale .scene-a1-camera {
   position: absolute;
@@ -36,7 +30,6 @@
   z-index: 0;
 }
 
-/* FOND */
 
 .scene--bataille-finale .scene__fond {
   position: absolute;
@@ -52,7 +45,6 @@
   object-position: center;
 }
 
-/* FOULE CENTRALE */
 
 .scene--bataille-finale .scene__foule {
   position: absolute;
@@ -71,7 +63,6 @@
   object-fit: contain;
 }
 
-/* ENNEMI BLEU */
 
 .scene--bataille-finale .scene__ennemi-bleu {
   position: absolute;
@@ -87,7 +78,6 @@
   height: auto;
 }
 
-/* ENNEMI ROUGE */
 
 .scene--bataille-finale .scene__ennemi-rouge {
   position: absolute;
@@ -103,16 +93,12 @@
   height: auto;
 }
 
-/* TEXTE */
 
 .scene--bataille-finale .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-/* ==================================
-   ANIMATION FADE IN ET ZOOM
-   ================================== */
 
 @keyframes camera-bataille-a1 {
 
@@ -133,7 +119,6 @@
 
 }
 
-/* APPROCHE DU PERSONNAGE BLEU */
 
 @keyframes approche-bleu-a1 {
 
@@ -147,7 +132,6 @@
 
 }
 
-/* APPROCHE DU PERSONNAGE ROUGE */
 
 @keyframes approche-rouge-a1 {
 
@@ -161,7 +145,6 @@
 
 }
 
-/* ANIMATIONS AU SCROLL */
 
 @supports (animation-timeline: view()) {
 
@@ -190,9 +173,6 @@
 
 }
 
-/* ==================================
-   ADAPTATION MOBILE
-   ================================== */
 
 @media (max-width: 768px) {
 
@@ -213,11 +193,7 @@
 
 }
 
-
-/* ==================================
-   CHAPITRE 6 — A2
-   MONTAGNES MAUVES
-   ================================== */
+/*A2*/
 
 .scene--montagnes-mauves {
   position: relative;
@@ -227,7 +203,6 @@
   overflow: visible;
 }
 
-/* PIN */
 
 .scene--montagnes-mauves .scene-a2-pin {
   position: sticky;
@@ -238,7 +213,6 @@
   overflow: hidden;
 }
 
-/* CAMÉRA */
 
 .scene--montagnes-mauves .scene-a2-camera {
   position: absolute;
@@ -249,7 +223,6 @@
   transform-origin: 66% 36%;
 }
 
-/* FOND */
 
 .scene--montagnes-mauves .scene__fond {
   position: absolute;
@@ -265,7 +238,6 @@
   object-position: center;
 }
 
-/* POINTS MAUVES */
 
 .scene--montagnes-mauves .scene__elements {
   position: absolute;
@@ -284,9 +256,6 @@
   transform: rotate(-14deg);
 }
 
-/* ==================================
-   ZOOM IN SUR LES PERSONNAGES
-   ================================== */
 
 @keyframes zoom-points-mauves-a2 {
 
@@ -300,7 +269,6 @@
 
 }
 
-/* ANIMATION AU SCROLL */
 
 @supports (animation-timeline: view()) {
 
@@ -317,11 +285,7 @@
 
 }
 
-
-/* ==================================
-   CHAPITRE 6 — A3
-   MONTAGNES MAUVES
-   ================================== */
+/*A3*/
 
 #ch06-scene-a3 {
   position: relative;
@@ -330,8 +294,6 @@
   min-height: 300vh;
   overflow: visible;
 }
-
-/* PIN */
 
 #ch06-scene-a3 .scene-a3-pin {
   position: sticky;
@@ -342,7 +304,6 @@
   overflow: hidden;
 }
 
-/* CAMÉRA */
 
 #ch06-scene-a3 .scene-a3-camera {
   position: absolute;
@@ -353,7 +314,6 @@
   transform-origin: 66% 36%;
 }
 
-/* FOND */
 
 #ch06-scene-a3 .scene__fond {
   position: absolute;
@@ -369,7 +329,6 @@
   object-position: center;
 }
 
-/* ÉLÉMENTS MAUVES */
 
 #ch06-scene-a3 .scene__elements {
   position: absolute;
@@ -388,9 +347,6 @@
   transform: rotate(-14deg);
 }
 
-/* ==================================
-   ZOOM IN
-   ================================== */
 
 @keyframes zoom-plan-a3 {
 
@@ -404,7 +360,6 @@
 
 }
 
-/* ANIMATION AU SCROLL */
 
 @supports (animation-timeline: view()) {
 
@@ -421,11 +376,7 @@
 
 }
 
-
-/* ==================================
-   CHAPITRE 6 — A4
-   RÉVÉLATION MAUVE
-   ================================== */
+/*A4*/
 
 .scene--revelation-mauve {
   position: relative;
@@ -436,7 +387,6 @@
   background: #000000;
 }
 
-/* PIN */
 
 .scene--revelation-mauve .scene-a4-pin {
   position: sticky;
@@ -448,9 +398,6 @@
   background: #000000;
 }
 
-/* ==================================
-   FOND
-   ================================== */
 
 .scene--revelation-mauve .scene__decor {
   position: absolute;
@@ -466,9 +413,6 @@
   object-position: center;
 }
 
-/* ==================================
-   OMBRE NOIRE DES PERSONNAGES
-   ================================== */
 
 .scene--revelation-mauve .scene__ombre {
   position: absolute;
@@ -488,9 +432,6 @@
   filter: brightness(0) blur(12px);
 }
 
-/* ==================================
-   PERSONNAGES MAUVES
-   ================================== */
 
 .scene--revelation-mauve .scene__elements {
   position: absolute;
@@ -510,16 +451,11 @@
   margin-left: 340px;
 }
 
-/* TEXTE */
-
 .scene--revelation-mauve .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-/* ==================================
-   ANIMATION DES PERSONNAGES
-   ================================== */
 
 @keyframes apparition-mauves-a4 {
 
@@ -539,9 +475,6 @@
 
 }
 
-/* ==================================
-   ANIMATION DE L'OMBRE
-   ================================== */
 
 @keyframes apparition-ombre-a4 {
 
@@ -561,9 +494,6 @@
 
 }
 
-/* ==================================
-   DISPARITION DU FOND BLEU
-   ================================== */
 
 @keyframes fond-noir-a4 {
 
@@ -585,9 +515,6 @@
 
 }
 
-/* ==================================
-   FADE OUT FINAL
-   ================================== */
 
 @keyframes fade-out-a4 {
 
@@ -605,9 +532,6 @@
 
 }
 
-/* ==================================
-   ANIMATIONS AU SCROLL
-   ================================== */
 
 @supports (animation-timeline: view()) {
 
@@ -616,7 +540,6 @@
     view-timeline-axis: block;
   }
 
-  /* PERSONNAGES */
 
   .scene--revelation-mauve .scene__elements {
     animation: apparition-mauves-a4 linear both;
@@ -624,7 +547,7 @@
     animation-range: cover 20% cover 75%;
   }
 
-  /* OMBRE */
+
 
   .scene--revelation-mauve .scene__ombre {
     animation: apparition-ombre-a4 linear both;
@@ -632,7 +555,6 @@
     animation-range: cover 20% cover 75%;
   }
 
-  /* FOND BLEU VERS NOIR */
 
   .scene--revelation-mauve .scene__decor {
     animation: fond-noir-a4 linear both;
@@ -640,7 +562,6 @@
     animation-range: cover 20% cover 85%;
   }
 
-  /* FADE OUT DE LA SCÈNE */
 
   .scene--revelation-mauve .scene-a4-pin {
     animation: fade-out-a4 linear both;
@@ -650,9 +571,7 @@
 
 }
 
-/* ==================================
-   ADAPTATION MOBILE
-   ================================== */
+
 
 @media (max-width: 768px) {
 
