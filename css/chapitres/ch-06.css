@@ -316,3 +316,107 @@
   }
 
 }
+
+
+/* ==================================
+   CHAPITRE 6 — A3
+   MONTAGNES MAUVES
+   ================================== */
+
+#ch06-scene-a3 {
+  position: relative;
+  display: block;
+  height: 300vh;
+  min-height: 300vh;
+  overflow: visible;
+}
+
+/* PIN */
+
+#ch06-scene-a3 .scene-a3-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+/* CAMÉRA */
+
+#ch06-scene-a3 .scene-a3-camera {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  transform-origin: 66% 36%;
+}
+
+/* FOND */
+
+#ch06-scene-a3 .scene__fond {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+#ch06-scene-a3 .scene__fond img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ÉLÉMENTS MAUVES */
+
+#ch06-scene-a3 .scene__elements {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+#ch06-scene-a3 .scene__elements img {
+  display: block;
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  object-position: right;
+  margin-left: 600px;
+  margin-top: 149px;
+  transform: rotate(-14deg);
+}
+
+/* ==================================
+   ZOOM IN
+   ================================== */
+
+@keyframes zoom-plan-a3 {
+
+  from {
+    transform: scale(1.2);
+  }
+
+  to {
+    transform: scale(2.5);
+  }
+
+}
+
+/* ANIMATION AU SCROLL */
+
+@supports (animation-timeline: view()) {
+
+  #ch06-scene-a3 {
+    view-timeline-name: --scene-a3-ch06;
+    view-timeline-axis: block;
+  }
+
+  #ch06-scene-a3 .scene-a3-camera {
+    animation: zoom-plan-a3 linear both;
+    animation-timeline: --scene-a3-ch06;
+    animation-range: cover 25% cover 75%;
+  }
+
+}
