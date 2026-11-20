@@ -1,15 +1,12 @@
 
-/* ==================================
-   CHAPITRE 5 — A1
-   RENCONTRE FINALE
-   ================================== */
+/*A1*/
 
 .scene--rencontre-finale {
   position: relative;
   overflow: visible;
 }
 
-/* PIN */
+
 
 .scene-ch05-pin {
   position: sticky;
@@ -19,7 +16,7 @@
   overflow: hidden;
 }
 
-/* FOND */
+
 
 .scene--rencontre-finale .scene__fond-bleu {
   position: absolute;
@@ -33,7 +30,7 @@
   object-fit: cover;
 }
 
-/* GUERRIER */
+
 
 .scene--rencontre-finale .scene__rouge_guerrier_a1 {
   position: absolute;
@@ -49,14 +46,14 @@
   height: auto;
 }
 
-/* TEXTE */
+
 
 .scene--rencontre-finale .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-/* DÉPLACEMENT DU GUERRIER */
+
 
 @keyframes guerrier-rencontre {
   from {
@@ -68,7 +65,7 @@
   }
 }
 
-/* ANIMATION AU SCROLL */
+
 
 @supports (animation-timeline: view()) {
 
@@ -85,18 +82,14 @@
 }
 
 
-
-/* ==================================
-   CHAPITRE 5 — A2
-   GUERRIER BLESSÉ
-   ================================== */
+/*A2*/
 
 .scene--blessure {
   position: relative;
   overflow: visible;
 }
 
-/* PIN */
+
 
 .scene-a2-pin {
   position: sticky;
@@ -106,7 +99,7 @@
   overflow: hidden;
 }
 
-/* FOND */
+
 
 .scene--blessure .scene__fond {
   position: absolute;
@@ -122,7 +115,7 @@
   object-position: center;
 }
 
-/* GUERRIER */
+
 
 .scene--blessure .scene__guerrier-feu {
   position: absolute;
@@ -140,16 +133,12 @@
   height: auto;
 }
 
-/* TEXTE */
 
 .scene--blessure .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-/* ==================================
-   ZOOM OUT DRAMATIQUE
-   ================================== */
 
 @keyframes zoom-out-a2 {
   from {
@@ -171,7 +160,6 @@
   }
 }
 
-/* ANIMATION AU SCROLL */
 
 @supports (animation-timeline: view()) {
 
@@ -196,9 +184,6 @@
 
 }
 
-/* ==================================
-   ADAPTATION MOBILE
-   ================================== */
 
 @media (max-width: 768px) {
 
@@ -209,12 +194,7 @@
 }
 
 
-
-
-/* ==================================
-   CHAPITRE 5 — B1
-   LE LUTIN SUR L'ÉPÉE
-   ================================== */
+/*B1*/
 
 .scene--sang-sur-epee {
   position: relative;
@@ -223,8 +203,6 @@
   min-height: 300vh;
   overflow: visible;
 }
-
-/* PIN */
 
 .scene--sang-sur-epee .scene-b1-pin {
   position: sticky;
@@ -235,7 +213,6 @@
   overflow: hidden;
 }
 
-/* PLANCHER */
 
 .scene--sang-sur-epee .scene__plancher {
   position: absolute;
@@ -251,7 +228,6 @@
   object-position: center;
 }
 
-/* ÉPÉE */
 
 .scene--sang-sur-epee .scene__epee {
   position: absolute;
@@ -270,7 +246,6 @@
   object-fit: contain;
 }
 
-/* LUTIN */
 
 .scene--sang-sur-epee .scene__lutin {
   position: absolute;
@@ -289,16 +264,12 @@
   height: auto;
 }
 
-/* TEXTE */
 
 .scene--sang-sur-epee .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-/* ==================================
-   ANIMATION DU LUTIN
-   ================================== */
 
 @keyframes deplacement-lutin-epee {
 
@@ -322,7 +293,6 @@
 
 }
 
-/* ANIMATION AU SCROLL */
 
 @supports (animation-timeline: view()) {
 
@@ -339,9 +309,6 @@
 
 }
 
-/* ==================================
-   ADAPTATION MOBILE
-   ================================== */
 
 @media (max-width: 768px) {
 
@@ -356,12 +323,7 @@
 
 }
 
-
-
-/* ==================================
-   CHAPITRE 5 — B2
-   MORT DU FILS
-   ================================== */
+/*B2*/
 
 .scene--mort-du-fils {
   position: relative;
@@ -371,7 +333,6 @@
   overflow: visible;
 }
 
-/* PIN */
 
 .scene--mort-du-fils .scene-b2-pin {
   position: sticky;
@@ -382,7 +343,6 @@
   overflow: hidden;
 }
 
-/* FOND */
 
 .scene--mort-du-fils .scene__fond {
   position: absolute;
@@ -398,7 +358,6 @@
   object-position: center;
 }
 
-/* GUERRIER ROUGE */
 
 .scene--mort-du-fils .scene__guerrier-mort {
   position: absolute;
@@ -414,7 +373,6 @@
   height: auto;
 }
 
-/* LUTIN */
 
 .scene--mort-du-fils .scene__lutin-fuie {
   position: absolute;
@@ -433,16 +391,12 @@
   height: auto;
 }
 
-/* TEXTE */
 
 .scene--mort-du-fils .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-/* ==================================
-   ANIMATION HORIZONTALE DU LUTIN
-   ================================== */
 
 @keyframes fuite-lutin-b2 {
 
@@ -470,7 +424,7 @@
 
 }
 
-/* ANIMATION AU SCROLL */
+
 
 @supports (animation-timeline: view()) {
 
@@ -487,9 +441,6 @@
 
 }
 
-/* ==================================
-   ADAPTATION MOBILE
-   ================================== */
 
 @media (max-width: 768px) {
 
