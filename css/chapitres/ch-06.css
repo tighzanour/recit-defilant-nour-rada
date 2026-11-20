@@ -420,3 +420,246 @@
   }
 
 }
+
+
+/* ==================================
+   CHAPITRE 6 — A4
+   RÉVÉLATION MAUVE
+   ================================== */
+
+.scene--revelation-mauve {
+  position: relative;
+  display: block;
+  height: 350vh;
+  min-height: 350vh;
+  overflow: visible;
+  background: #000000;
+}
+
+/* PIN */
+
+.scene--revelation-mauve .scene-a4-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: #000000;
+}
+
+/* ==================================
+   FOND
+   ================================== */
+
+.scene--revelation-mauve .scene__decor {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.scene--revelation-mauve .scene__decor img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ==================================
+   OMBRE NOIRE DES PERSONNAGES
+   ================================== */
+
+.scene--revelation-mauve .scene__ombre {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0;
+  transform: translateY(100%);
+  pointer-events: none;
+}
+
+.scene--revelation-mauve .scene__ombre img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0) blur(12px);
+}
+
+/* ==================================
+   PERSONNAGES MAUVES
+   ================================== */
+
+.scene--revelation-mauve .scene__elements {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(100%);
+  pointer-events: none;
+}
+
+.scene--revelation-mauve .scene__elements img {
+  display: block;
+  width: 600px;
+  height: 700px;
+  object-fit: cover;
+  object-position: center;
+  margin-left: 340px;
+}
+
+/* TEXTE */
+
+.scene--revelation-mauve .chapitre-contenu {
+  position: relative;
+  z-index: 5;
+}
+
+/* ==================================
+   ANIMATION DES PERSONNAGES
+   ================================== */
+
+@keyframes apparition-mauves-a4 {
+
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* ==================================
+   ANIMATION DE L'OMBRE
+   ================================== */
+
+@keyframes apparition-ombre-a4 {
+
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  15% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0.9;
+    transform: translateY(0);
+  }
+
+}
+
+/* ==================================
+   DISPARITION DU FOND BLEU
+   ================================== */
+
+@keyframes fond-noir-a4 {
+
+  0% {
+    opacity: 1;
+  }
+
+  65% {
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+
+}
+
+/* ==================================
+   FADE OUT FINAL
+   ================================== */
+
+@keyframes fade-out-a4 {
+
+  0% {
+    opacity: 1;
+  }
+
+  88% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+
+}
+
+/* ==================================
+   ANIMATIONS AU SCROLL
+   ================================== */
+
+@supports (animation-timeline: view()) {
+
+  .scene--revelation-mauve {
+    view-timeline-name: --scene-a4-ch06;
+    view-timeline-axis: block;
+  }
+
+  /* PERSONNAGES */
+
+  .scene--revelation-mauve .scene__elements {
+    animation: apparition-mauves-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 20% cover 75%;
+  }
+
+  /* OMBRE */
+
+  .scene--revelation-mauve .scene__ombre {
+    animation: apparition-ombre-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 20% cover 75%;
+  }
+
+  /* FOND BLEU VERS NOIR */
+
+  .scene--revelation-mauve .scene__decor {
+    animation: fond-noir-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 20% cover 85%;
+  }
+
+  /* FADE OUT DE LA SCÈNE */
+
+  .scene--revelation-mauve .scene-a4-pin {
+    animation: fade-out-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 85% cover 100%;
+  }
+
+}
+
+/* ==================================
+   ADAPTATION MOBILE
+   ================================== */
+
+@media (max-width: 768px) {
+
+  .scene--revelation-mauve .scene__ombre img,
+  .scene--revelation-mauve .scene__elements img {
+    object-fit: cover;
+    object-position: center;
+  }
+
+}
