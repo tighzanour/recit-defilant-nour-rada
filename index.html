@@ -23,122 +23,224 @@
           <span>Scroll pour lire le récit</span>
         </div>
       </section>
-      <!-- ==================== CHAPITRE 1,2,3 ==================== -->
 
+      <!-- chapitre 1 -->
       <section id="chapitre-1" class="chapitre camp-bleu" data-chapitre="1">
-        <!-- SCÈNE A1 -->
-        <div id="ch01-scene-a1" class="scene chapitre--village scene--panorama-bleu">
-          <div class="scene__decor village-parallaxe" aria-hidden="true">
-            <!-- images : "background panoramique du territoire bleu, montagnes enneigées et village vu de très loin" -->
+        <!-- ch-01, scene A -->
+        <div id="ch01-scene-a" class="scene">
+          <div id="ch01-scene-a1" class="scene__etape scene--panorama-bleu">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/a1.webp" width="1920" height="1080" alt="" />
+            </div>
 
-            <img class="village-parallaxe__calque village-parallaxe__calque--fond" src="assets/images/ch-01/village-bleu-fond.webp" alt="" />
-
-            <img class="village-parallaxe__calque village-parallaxe__calque--milieu" src="assets/images/ch-01/village-bleu-milieu.webp" alt="" />
-
-            <img class="village-parallaxe__calque village-parallaxe__calque--avant" src="assets/images/ch-01/village-bleu-avant.webp" alt="" />
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — A1</span>
+              <h2 class="titre">Titre de la scène A1</h2>
+              <p class="texte">Texte de la scène A1.</p>
+            </div>
           </div>
 
-          <div class="scene__elements">
-            <!--
-              silhouettes sombres
-              oiseaux
-              végétation au premier plan ✅
-            -->
-          </div>
+          <div id="ch01-scene-a2" class="scene__etape scene--village-enneige">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/a2.webp" width="1920" height="1080" alt="" />
+              <div class="scene__neige">
+                <img class="neige-transition" src="assets/images/ch-01/b2-neige.webp" width="1920" height="1080" alt="" />
+              </div>
+            </div>
 
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — A1</span>
-            <h2 class="titre">Titre de la scène A1</h2>
-            <p class="texte">Texte de la scène A1.</p>
-          </div>
-        </div>
-
-        <!-- SCÈNE A2 -->
-        <div id="ch01-scene-a2" class="scene scene--village-enneige">
-          <div class="scene__decor village-a2-parallaxe" aria-hidden="true">
-            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--fond" src="assets/images/ch-01/village-bleu-a2-fond.webp" alt="" />
-
-            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--milieu" src="assets/images/ch-01/village-bleu-a2-milieu.webp" alt="" />
-
-            <img class="village-a2-parallaxe__calque village-a2-parallaxe__calque--avant" src="assets/images/ch-01/village-bleu-a2-avant.webp" alt="" />
-          </div>
-
-          <div class="scene__elements">
-            <!-- images : "flocons de neige animés en boucle" -->
-          </div>
-
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — A2</span>
-            <h3 class="titre">Titre de la scène A2</h3>
-            <p class="texte">Texte de la scène A2.</p>
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — A2</span>
+              <h3 class="titre">Titre de la scène A2</h3>
+              <p class="texte">Texte de la scène A2.</p>
+            </div>
           </div>
         </div>
 
-        <!-- SCÈNE B1 -->
-        <div id="ch01-scene-b1" class="scene scene--famille-exterieur">
-          <div class="scene__decor" aria-hidden="true">
-            <!-- images : "background enneigé du village bleu et de la forêt" -->
+        <!-- ch-01, scene B -->
+        <div id="ch01-scene-b" class="scene">
+          <div id="ch01-scene-b1" class="scene__etape scene--famille-exterieur">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/a2.webp" width="1920" height="1080" alt="" />
+              <img class="scene-fond scene-b1__fond" src="assets/images/ch-01/b1.webp" width="1672" height="941" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-b1__famille" src="assets/images/ch-01/b1-famille.webp" width="1250" height="942" alt="Un père elfe tend une pomme rouge à son enfant." />
+            </div>
+            <div class="scene__neige" aria-hidden="true">
+              <img class="neige-transition" src="assets/images/ch-01/b2-neige.webp" width="1920" height="1080" alt="" />
+            </div>
           </div>
 
-          <div class="scene__elements">
-            <!-- images : "parent bleu, enfant bleu, petit animal et neige qui tombe" -->
-          </div>
-
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — B1</span>
-            <h3 class="titre">Titre de la scène B1</h3>
-            <p class="texte">Texte de la scène B1.</p>
-          </div>
-        </div>
-
-        <!-- SCÈNE B2 -->
-        <div id="ch01-scene-b2" class="scene scene--moment-familial">
-          <div class="scene__decor" aria-hidden="true">
-            <!-- images : "background du village bleu sous la neige" -->
-          </div>
-
-          <div class="scene__elements">
-            <!-- images : "parent bleu, enfant bleu, petit cœur rouge et flocons de neige" -->
-          </div>
-
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — B2</span>
-            <h3 class="titre">Titre de la scène B2</h3>
-            <p class="texte">Texte de la scène B2.</p>
-          </div>
-        </div>
-
-        <!-- SCÈNE C1 -->
-        <div id="ch01-scene-c1" class="scene scene--maison-bleue">
-          <div class="scene__decor" aria-hidden="true">
-            <!-- images : "background de la forêt bleue avec une maison ou tente en bois au centre" -->
-          </div>
-
-          <div class="scene__elements">
-            <!-- images : "éléments fixes de la maison, porte, branches et végétation au premier plan" -->
-          </div>
-
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — C1</span>
-            <h3 class="titre">Titre de la scène C1</h3>
-            <p class="texte">Texte de la scène C1.</p>
+          <div id="ch01-scene-b2" class="scene__etape scene--moment-familial">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/b1.webp" width="1672" height="941" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-b2__parent" src="assets/images/ch-01/b2-pere.webp" width="620" height="1262" alt="Le père sourit, les bras croisés." />
+              <div class="scene-b2__enfant">
+                <img class="scene-b2__sourire" src="assets/images/ch-01/b2-enfant-pomme.webp" width="925" height="844" alt="L’enfant sourit et salue, sa pomme à la main." />
+                <img class="scene-b2__salut" src="assets/images/ch-01/b2-enfant-salue.webp" width="925" height="844" alt="" />
+                <img class="scene-b2__coeur" src="assets/images/ch-01/b2-coeur.webp" width="149" height="128" alt="" />
+              </div>
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — B2</span>
+              <h3 class="titre">Titre de la scène B2</h3>
+              <p class="texte">Texte de la scène B2.</p>
+            </div>
           </div>
         </div>
 
-        <!-- SCÈNE C2 -->
-        <div id="ch01-scene-c2" class="scene scene--repas-famille-bleue">
-          <div class="scene__decor" aria-hidden="true">
-            <!-- images : "background intérieur chaleureux de la maison bleue avec table et mobilier" -->
+        <!-- ch-01, scene C -->
+        <div id="ch01-scene-c" class="scene">
+          <div id="ch01-scene-c1" class="scene__etape scene--maison-bleue">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/c1.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements" aria-hidden="true"></div>
           </div>
 
-          <div class="scene__elements">
-            <!-- images : "famille bleue réunie autour de la table, nourriture et objets de la maison" -->
+          <div id="ch01-scene-c2" class="scene__etape scene--repas-famille-bleue">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-01/c2-interieur.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-c2__repas" src="assets/images/ch-01/c2-repas.webp" width="1509" height="714" alt="Trois elfes bleus sont réunis autour d’une table où sont posées des pommes rouges." />
+            </div>
+
+            <div class="scene__contenu chapitre-contenu">
+              <span class="chapitre-numero">Chapitre 1 — C2</span>
+              <h3 class="titre">Titre de la scène C2</h3>
+              <p class="texte">Texte de la scène C2.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- chapitre 2 -->
+      <section id="chapitre-2" class="chapitre camp-bleu" data-chapitre="2">
+        <!-- ch-02, scene A -->
+        <div id="ch02-scene-a" class="scene">
+          <div id="ch02-scene-a1" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-02/a1.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-a1__duel" src="assets/images/ch-02/a1-duel.webp" width="1400" height="760" alt="Un démon rouge brandit son épée blanche devant un elfe bleu qui recule." />
+              <img class="scene-a1__duel scene-a1__duel--mobile" src="assets/images/ch-02/a1-duel-mobile.webp" width="900" height="901" alt="Un démon rouge brandit son épée blanche devant un elfe bleu qui recule." />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">Texte de la scène A1.</p>
+            </div>
           </div>
 
-          <div class="scene__contenu chapitre-contenu">
-            <span class="chapitre-numero">Chapitre 1 — C2</span>
-            <h3 class="titre">Titre de la scène C2</h3>
-            <p class="texte">Texte de la scène C2.</p>
+          <div id="ch02-scene-a2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-02/a2.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-a2__demon" src="assets/images/ch-02/a2-demon.webp" width="760" height="1255" alt="Un démon rouge se tient au milieu du groupe." />
+              <img class="scene-a2__villageois" src="assets/images/ch-02/a2-villageois.webp" width="1450" height="508" alt="Quatre villageois bleus se rassemblent face à lui et l’encerclent." />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">Texte de la scène A2.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ch-02, scene B -->
+        <div id="ch02-scene-b" class="scene">
+          <div id="ch02-scene-b1" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-02/b1.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-b1__villageois" src="assets/images/ch-02/b1-villageois.webp" width="1300" height="928" alt="Un elfe bleu au regard déterminé se tient devant deux autres villageois dans la fumée." />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">Dans la fumée, les regards se durcirent.</p>
+            </div>
+          </div>
+
+          <div id="ch02-scene-b2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond scene-b2__nappe scene-b2__nappe--haut" src="assets/images/ch-02/b2.webp" width="1920" height="1080" alt="" />
+              <img class="scene-fond scene-b2__nappe scene-b2__nappe--bas" src="assets/images/ch-02/b2.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-b2__elfe" src="assets/images/ch-02/b2-elfe.webp" width="550" height="702" alt="En bas à gauche, un elfe bleu regarde vers son adversaire." />
+              <img class="scene-b2__demon" src="assets/images/ch-02/b2-demon.webp" width="1300" height="875" alt="À droite, le démon rouge tient son épée blanche en diagonale au-dessus de lui." />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">Les deux camps se faisaient face.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- chapitre 3 -->
+      <section id="chapitre-3" class="chapitre camp-bleu" data-chapitre="3">
+        <!-- ch-03, scene A -->
+        <div id="ch03-scene-a" class="scene">
+          <div id="ch03-scene-a1" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond scene-a1__fumee" src="assets/images/ch-03/a1.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-a1__demon" src="assets/images/ch-03/a1-demon.webp" width="730" height="835" alt="Le démon rouge s’est effondré et reste immobile." />
+              <img class="scene-a1__elfe" src="assets/images/ch-03/a1-elfe.webp" width="690" height="1138" alt="L’elfe bleu s’éloigne vers la droite." />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">Dans la pénombre, un elfe s’éloigna.</p>
+            </div>
+          </div>
+
+          <div id="ch03-scene-a2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-03/a2.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-a2__prisonniers" src="assets/images/ch-03/a2-prisonniers.webp" width="920" height="451" alt="Les prisonniers libérés sortent et se dirigent vers la gauche." />
+              <div class="scene-a2__elfe" role="img" aria-label="L’elfe bleu indique la gauche aux prisonniers.">
+                <img class="scene-a2__geste" src="assets/images/ch-03/a2-elfe-geste.webp" width="1170" height="817" alt="" />
+                <img class="scene-a2__attente" src="assets/images/ch-03/a2-elfe-attente.webp" width="1170" height="817" alt="" />
+              </div>
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">La porte était grande ouverte. Les habitants se précipitèrent dehors.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ch-03, scene B -->
+        <div id="ch03-scene-b" class="scene">
+          <div id="ch03-scene-b1" class="scene__etape">
+            <div class="scene-b1__plan">
+              <div class="scene__decor" aria-hidden="true">
+                <img class="scene-fond scene-b1__village" src="assets/images/ch-03/b1-fond.webp" width="1920" height="1080" alt="" />
+                <img class="scene-fond scene-b1__flammes" src="assets/images/ch-03/b1-flammes.webp" width="1920" height="1080" alt="" />
+                <img class="scene-b1__lune" src="assets/images/ch-03/b1-lune.webp" width="160" height="202" alt="" />
+              </div>
+              <div class="scene__elements">
+                <img class="scene-b1__foule" src="assets/images/ch-03/b1-foule.webp" width="800" height="809" alt="Un groupe d’elfes bleus observe les ruines en feu du village rouge." />
+              </div>
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">Sous la lune, les toits du village rouge brûlaient.</p>
+            </div>
+          </div>
+
+          <div id="ch03-scene-b2" class="scene__etape">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="scene-fond" src="assets/images/ch-03/b2.webp" width="1920" height="1080" alt="" />
+            </div>
+            <div class="scene__elements">
+              <img class="scene-b2__foule" src="assets/images/ch-03/b2-foule.webp" width="1450" height="494" alt="Les elfes bleus lèvent les bras et célèbrent leur victoire devant le village rouge qui brûle encore." />
+              <img class="scene-b2__foule scene-b2__foule--mobile" src="assets/images/ch-03/b2-foule-mobile.webp" width="870" height="785" alt="Les elfes bleus lèvent les bras et célèbrent leur victoire devant le village rouge qui brûle encore." />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">Au loin, les flammes éclairaient encore les ruines.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -710,5 +812,11 @@
   </div>
 </div>
 </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>
