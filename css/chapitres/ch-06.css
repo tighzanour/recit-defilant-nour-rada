@@ -1,0 +1,584 @@
+
+/*A1*/
+.scene--bataille-finale {
+  position: relative;
+  display: block;
+  height: 300vh;
+  min-height: 300vh;
+  overflow: visible;
+}
+
+
+.scene--bataille-finale .scene-a1-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+
+.scene--bataille-finale .scene-a1-camera {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  transform-origin: center center;
+  opacity: 0;
+  z-index: 0;
+}
+
+
+.scene--bataille-finale .scene__fond {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.scene--bataille-finale .scene__fond img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+.scene--bataille-finale .scene__foule {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: 78vh;
+  height: 78vh;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.scene--bataille-finale .scene__foule img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+.scene--bataille-finale .scene__ennemi-bleu {
+  position: absolute;
+  left: 17%;
+  bottom: 5%;
+  width: 75vh;
+  z-index: 2;
+}
+
+.scene--bataille-finale .scene__ennemi-bleu img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+.scene--bataille-finale .scene__ennemi-rouge {
+  position: absolute;
+  right: 17%;
+  bottom: 5%;
+  width: 75vh;
+  z-index: 2;
+}
+
+.scene--bataille-finale .scene__ennemi-rouge img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+.scene--bataille-finale .chapitre-contenu {
+  position: relative;
+  z-index: 5;
+}
+
+
+@keyframes camera-bataille-a1 {
+
+  0% {
+    opacity: 0;
+    transform: scale(1);
+  }
+
+  12% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1.45);
+  }
+
+}
+
+
+@keyframes approche-bleu-a1 {
+
+  from {
+    left: 17%;
+  }
+
+  to {
+    left: 35%;
+  }
+
+}
+
+
+@keyframes approche-rouge-a1 {
+
+  from {
+    right: 17%;
+  }
+
+  to {
+    right: 35%;
+  }
+
+}
+
+
+@supports (animation-timeline: view()) {
+
+  .scene--bataille-finale {
+    view-timeline-name: --scene-a1-ch06;
+    view-timeline-axis: block;
+  }
+
+  .scene--bataille-finale .scene-a1-camera {
+    animation: camera-bataille-a1 linear both;
+    animation-timeline: --scene-a1-ch06;
+    animation-range: contain 0% contain 100%;
+  }
+
+  .scene--bataille-finale .scene__ennemi-bleu {
+    animation: approche-bleu-a1 linear both;
+    animation-timeline: --scene-a1-ch06;
+    animation-range: contain 0% contain 100%;
+  }
+
+  .scene--bataille-finale .scene__ennemi-rouge {
+    animation: approche-rouge-a1 linear both;
+    animation-timeline: --scene-a1-ch06;
+    animation-range: contain 0% contain 100%;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  .scene--bataille-finale .scene__foule {
+    width: 85vw;
+    height: 85vw;
+  }
+
+  .scene--bataille-finale .scene__ennemi-bleu {
+    width: 32vw;
+    left: 8%;
+  }
+
+  .scene--bataille-finale .scene__ennemi-rouge {
+    width: 32vw;
+    right: 8%;
+  }
+
+}
+
+/*A2*/
+
+.scene--montagnes-mauves {
+  position: relative;
+  display: block;
+  height: 300vh;
+  min-height: 300vh;
+  overflow: visible;
+}
+
+
+.scene--montagnes-mauves .scene-a2-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+
+.scene--montagnes-mauves .scene-a2-camera {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  transform-origin: 66% 36%;
+}
+
+
+.scene--montagnes-mauves .scene__fond {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.scene--montagnes-mauves .scene__fond img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+.scene--montagnes-mauves .scene__elements {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.scene--montagnes-mauves .scene__elements img {
+  display: block;
+  width: 330px;
+  height: 330px;
+  object-fit: cover;
+  object-position: right;
+  margin-left: 600px;
+  margin-top: 144px;
+  transform: rotate(-14deg);
+}
+
+
+@keyframes zoom-points-mauves-a2 {
+
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.2);
+  }
+
+}
+
+
+@supports (animation-timeline: view()) {
+
+  .scene--montagnes-mauves {
+    view-timeline-name: --scene-a2-ch06;
+    view-timeline-axis: block;
+  }
+
+  .scene--montagnes-mauves .scene-a2-camera {
+    animation: zoom-points-mauves-a2 linear both;
+    animation-timeline: --scene-a2-ch06;
+    animation-range: cover 25% cover 75%;
+  }
+
+}
+
+/*A3*/
+
+#ch06-scene-a3 {
+  position: relative;
+  display: block;
+  height: 300vh;
+  min-height: 300vh;
+  overflow: visible;
+}
+
+#ch06-scene-a3 .scene-a3-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+
+#ch06-scene-a3 .scene-a3-camera {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  transform-origin: 66% 36%;
+}
+
+
+#ch06-scene-a3 .scene__fond {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+#ch06-scene-a3 .scene__fond img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+#ch06-scene-a3 .scene__elements {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+#ch06-scene-a3 .scene__elements img {
+  display: block;
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  object-position: right;
+  margin-left: 600px;
+  margin-top: 149px;
+  transform: rotate(-14deg);
+}
+
+
+@keyframes zoom-plan-a3 {
+
+  from {
+    transform: scale(1.2);
+  }
+
+  to {
+    transform: scale(2.5);
+  }
+
+}
+
+
+@supports (animation-timeline: view()) {
+
+  #ch06-scene-a3 {
+    view-timeline-name: --scene-a3-ch06;
+    view-timeline-axis: block;
+  }
+
+  #ch06-scene-a3 .scene-a3-camera {
+    animation: zoom-plan-a3 linear both;
+    animation-timeline: --scene-a3-ch06;
+    animation-range: cover 25% cover 75%;
+  }
+
+}
+
+/*A4*/
+
+.scene--revelation-mauve {
+  position: relative;
+  display: block;
+  height: 350vh;
+  min-height: 350vh;
+  overflow: visible;
+  background: #000000;
+}
+
+
+.scene--revelation-mauve .scene-a4-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: #000000;
+}
+
+
+.scene--revelation-mauve .scene__decor {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.scene--revelation-mauve .scene__decor img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+.scene--revelation-mauve .scene__ombre {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0;
+  transform: translateY(100%);
+  pointer-events: none;
+}
+
+.scene--revelation-mauve .scene__ombre img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0) blur(12px);
+}
+
+
+.scene--revelation-mauve .scene__elements {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(100%);
+  pointer-events: none;
+}
+
+.scene--revelation-mauve .scene__elements img {
+  display: block;
+  width: 600px;
+  height: 700px;
+  object-fit: cover;
+  object-position: center;
+  margin-left: 340px;
+}
+
+.scene--revelation-mauve .chapitre-contenu {
+  position: relative;
+  z-index: 5;
+}
+
+
+@keyframes apparition-mauves-a4 {
+
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes apparition-ombre-a4 {
+
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  15% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0.9;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes fond-noir-a4 {
+
+  0% {
+    opacity: 1;
+  }
+
+  65% {
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+
+}
+
+
+@keyframes fade-out-a4 {
+
+  0% {
+    opacity: 1;
+  }
+
+  88% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+
+}
+
+
+@supports (animation-timeline: view()) {
+
+  .scene--revelation-mauve {
+    view-timeline-name: --scene-a4-ch06;
+    view-timeline-axis: block;
+  }
+
+
+  .scene--revelation-mauve .scene__elements {
+    animation: apparition-mauves-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 20% cover 75%;
+  }
+
+
+
+  .scene--revelation-mauve .scene__ombre {
+    animation: apparition-ombre-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 20% cover 75%;
+  }
+
+
+  .scene--revelation-mauve .scene__decor {
+    animation: fond-noir-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 20% cover 85%;
+  }
+
+
+  .scene--revelation-mauve .scene-a4-pin {
+    animation: fade-out-a4 linear both;
+    animation-timeline: --scene-a4-ch06;
+    animation-range: cover 85% cover 100%;
+  }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+  .scene--revelation-mauve .scene__ombre img,
+  .scene--revelation-mauve .scene__elements img {
+    object-fit: cover;
+    object-position: center;
+  }
+
+}
