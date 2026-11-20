@@ -2,6 +2,8 @@ import * as ch01 from "./chapitres/ch-01.js";
 import * as ch02 from "./chapitres/ch-02.js";
 import * as ch03 from "./chapitres/ch-03.js";
 
+import { createProgressBar } from "./progression.js";
+
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 const chapterModules = [ch01, ch02, ch03];
@@ -16,3 +18,4 @@ sections.forEach((section, index) => {
 });
 
 ScrollTrigger.refresh();
+createProgressBar();

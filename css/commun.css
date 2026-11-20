@@ -131,6 +131,19 @@ span {
   letter-spacing: 2px;
 }
 
+[v-cloak] {
+  display: none;
+}
+
+.progression {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: #7d8cff;
+  transform-origin: left;
+  z-index: 10;
+}
+
 @media (max-width: 768px) {
   .hero-contenu,
   .chapitre-contenu {
