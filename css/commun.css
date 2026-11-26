@@ -104,6 +104,11 @@ p {
   font-family: "Young Serif";
 }
 
+.scene__contenu .texte {
+  font-size: clamp(20px, 2.4vw, 32px);
+  line-height: 1.5;
+}
+
 .chapitre-numero {
   display: block;
   margin-bottom: 20px;
@@ -129,6 +134,19 @@ p {
 span {
   font-size: 14px;
   letter-spacing: 2px;
+}
+
+[v-cloak] {
+  display: none;
+}
+
+.progression {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: #7d8cff;
+  transform-origin: left;
+  z-index: 10;
 }
 
 @media (max-width: 768px) {
