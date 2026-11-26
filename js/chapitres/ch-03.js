@@ -1,4 +1,6 @@
 // chapitre 3
+import { decouperTexte } from "../texte.js";
+
 export function animate(section) {
   // ch-03, scene A
   const sceneA = section.querySelector("#ch03-scene-a");
@@ -40,6 +42,8 @@ export function animate(section) {
     gsap.set(attenteA2, { autoAlpha: 1 });
     gsap.set(gesteA2, { autoAlpha: 0 });
 
+    const texteA1 = decouperTexte(contenuA1, 0.34);
+    const texteA2 = decouperTexte(contenuA2, 0.34);
     const timelineA = gsap.timeline({
       scrollTrigger: {
         trigger: sceneA,
@@ -53,13 +57,13 @@ export function animate(section) {
     timelineA
       .from(fumeeA1, { autoAlpha: 0.35, duration: 0.6, ease: "none" }, 0)
       .from(personnagesA1, { autoAlpha: 0, duration: 0.3, ease: "none" }, 0.64)
-      .from(contenuA1, { autoAlpha: 0, duration: 0.34, ease: "none" }, 0.98)
+      .from(texteA1.mots, texteA1.options, 0.98)
       .to(elfeA1, { x: "55vw", duration: 1.28, ease: "none" }, 1.38)
       .to(fumeeA1, { xPercent: 10, yPercent: -6, duration: 1.28, ease: "none" }, 1.38)
       .to(contenuA1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 2.46)
       .to(etapeA2, { yPercent: 0, duration: 0.6, ease: "none" }, 2.72)
       .from(personnagesA2, { autoAlpha: 0, duration: 0.36, ease: "none" }, 3.36)
-      .from(contenuA2, { autoAlpha: 0, duration: 0.34, ease: "none" }, 3.76)
+      .from(texteA2.mots, texteA2.options, 3.76)
       .to(attenteA2, { autoAlpha: 0, duration: 0.14, ease: "none" }, 4.18)
       .to(gesteA2, { autoAlpha: 1, duration: 0.14, ease: "none" }, 4.18)
       .to(prisonniersA2, { xPercent: -112, yPercent: 16, duration: 1, ease: "none" }, 4.5);
@@ -67,6 +71,8 @@ export function animate(section) {
     // ch-03, scene B
     gsap.set(planB1, { scale: 1.12 });
 
+    const texteB1 = decouperTexte(contenuB1, 0.32);
+    const texteB2 = decouperTexte(contenuB2, 0.35);
     const timelineB = gsap.timeline({
       scrollTrigger: {
         trigger: sceneB,
@@ -82,13 +88,13 @@ export function animate(section) {
       .from(luneB1, { autoAlpha: 0, duration: 0.36, ease: "none" }, 0.44)
       .from(flammesB1, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0.62)
       .from(fouleB1, { autoAlpha: 0, duration: 0.3, ease: "none" }, 1.08)
-      .from(contenuB1, { autoAlpha: 0, duration: 0.32, ease: "none" }, 1.42)
+      .from(texteB1.mots, texteB1.options, 1.42)
       .to(planB1, { scale: 1, duration: 1, ease: "none" }, 1.85)
       .to(contenuB1, { autoAlpha: 0, duration: 0.2, ease: "none" }, 2.72)
       .to(etapeB2, { yPercent: 0, duration: 0.64, ease: "none" }, 2.92)
       .from(fouleB2, { autoAlpha: 0, duration: 0.36, ease: "none" }, 3.61)
       .to(fouleB2, { y: -22, duration: 0.2, ease: "none" }, 4.03)
       .to(fouleB2, { y: 0, duration: 0.22, ease: "none" }, 4.23)
-      .from(contenuB2, { autoAlpha: 0, duration: 0.35, ease: "none" }, 4.65);
+      .from(texteB2.mots, texteB2.options, 4.65);
   });
 }

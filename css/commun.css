@@ -104,6 +104,11 @@ p {
   font-family: "Young Serif";
 }
 
+.scene__contenu .texte {
+  font-size: clamp(20px, 2.4vw, 32px);
+  line-height: 1.5;
+}
+
 .chapitre-numero {
   display: block;
   margin-bottom: 20px;
