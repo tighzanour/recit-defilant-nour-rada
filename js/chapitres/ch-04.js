@@ -22,5 +22,7 @@ export function animate(section) {
     });
 
   });
+
+  
 }
 
