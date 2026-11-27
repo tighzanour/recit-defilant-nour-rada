@@ -1,142 +1,142 @@
-/* A1 */
-
-.chapitre--village {
-  min-height: 100vh;
-  overflow: clip;
+/* chapitre 1 */
+#chapitre-1 .scene {
+  display: block;
 }
 
-.village-parallaxe {
-  position: absolute;
-  inset: 0;
-  overflow: clip;
-}
-
-.village-parallaxe__calque {
-  position: absolute;
-
-  top: -20%;
-  left: 0;
-
-  width: 100%;
-  height: 140%;
-
-  object-fit: cover;
-  object-position: center;
-
-  pointer-events: none;
-}
-
-.village-parallaxe__calque--fond {
-  z-index: 0;
-  filter: blur(3px);
-}
-
-.village-parallaxe__calque--milieu {
-  z-index: 1;
-}
-
-.village-parallaxe__calque--avant {
-  z-index: 2;
-  filter: blur(5px);
-}
-
-.chapitre--village .chapitre-contenu {
+#chapitre-1 .scene__etape {
   position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ch-01, scene A */
+#ch01-scene-a2,
+#ch01-scene-b2,
+#ch01-scene-c2 {
   z-index: 3;
 }
 
-@keyframes village-fond {
-  from {
-    transform: translateY(-10%);
-  }
-
-  to {
-    transform: translateY(10%);
-  }
+#ch01-scene-c {
+  background: #000;
 }
 
-@keyframes village-milieu {
-  from {
-    transform: translateY(12%);
-  }
-
-  to {
-    transform: translateY(-12%);
-  }
+#chapitre-1 #ch01-scene-b2,
+#chapitre-1 #ch01-scene-c2 {
+  align-items: flex-start;
 }
 
-@keyframes village-avant {
-  from {
-    transform: translateY(14%);
-  }
-
-  to {
-    transform: translateY(-14%);
-  }
+#chapitre-1 #ch01-scene-b2 {
+  justify-content: flex-start;
 }
 
-@supports (animation-timeline: scroll()) {
-  @media (min-width: 769px) and (prefers-reduced-motion: no-preference) {
-    .chapitre--village {
-      view-timeline-name: --village-bleu;
-    }
-
-    .village-parallaxe__calque--fond {
-      animation: village-fond linear both;
-      animation-timeline: --village-bleu;
-      animation-range: entry 0% entry 100%;
-    }
-  }
+#chapitre-1 #ch01-scene-c2 {
+  justify-content: flex-end;
 }
 
-/* A2 */
-
-.scene--village-enneige {
-  min-height: 100vh;
-  overflow: clip;
+#ch01-scene-b2 .scene__contenu,
+#ch01-scene-c2 .scene__contenu {
+  margin: 7vh 4vw 0;
+  max-width: 46%;
 }
 
-.village-a2-parallaxe {
+#ch01-scene-b2 .scene__contenu {
+  text-align: left;
+}
+
+#ch01-scene-c2 .scene__contenu {
+  text-align: right;
+}
+
+#chapitre-1 .scene__neige {
   position: absolute;
   inset: 0;
+  z-index: 2;
   overflow: clip;
-}
-
-.village-a2-parallaxe__calque {
-  position: absolute;
-
-  top: -20%;
-  left: 0;
-
-  width: 100%;
-  height: 140%;
-
-  object-fit: cover;
-  object-position: center;
-
   pointer-events: none;
 }
 
-.village-a2-parallaxe__calque--fond {
-  z-index: 0;
-  filter: blur(3px);
+.scene-b1__famille,
+.scene-b2__parent,
+.scene-b2__enfant,
+/* ch-01, scene C */
+.scene-c2__repas {
+  position: absolute;
+  bottom: 0;
 }
 
-.village-a2-parallaxe__calque--milieu {
-  z-index: 1;
+/* ch-01, scene B */
+.scene-b1__famille {
+  right: 11%;
+  width: min(76%, 96vh);
+  height: auto;
 }
 
-.village-a2-parallaxe__calque--avant {
-  z-index: 2;
-  filter: blur(3px);
+.scene-b2__parent {
+  right: 13%;
+  width: min(26%, 35vh);
+  height: auto;
 }
 
-.scene--village-enneige .chapitre-contenu {
-  position: relative;
-  z-index: 3;
+.scene-b2__enfant {
+  left: 37%;
+  width: min(30%, 25vh);
 }
 
-@keyframes village-a2-fond {
+.scene-b2__sourire,
+.scene-b2__salut {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.scene-b2__salut {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  transform-origin: center bottom;
+}
+
+.scene-b2__coeur {
+  position: absolute;
+  bottom: 103%;
+  left: 38%;
+  width: 25%;
+  height: auto;
+}
+
+/* ch-01, scene C */
+.scene-c2__repas {
+  left: 50%;
+  width: min(86%, 144vh);
+  height: auto;
+  transform: translateX(-50%);
+}
+
+.scene-fond,
+.neige-transition {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+}
+
+.scene-fond {
+  top: 0;
+  height: 100%;
+}
+
+.neige-transition {
+  top: -15%;
+  height: 130%;
+}
+
+@keyframes neige-ch01 {
   from {
     transform: translateY(-10%);
   }
@@ -146,48 +146,40 @@
   }
 }
 
-@keyframes village-a2-milieu {
-  from {
-    transform: translateY(-10%);
-  }
-
-  to {
-    transform: translateY(10%);
+@media (prefers-reduced-motion: no-preference) {
+  #chapitre-1 .neige-transition {
+    animation: neige-ch01 5s linear infinite;
   }
 }
 
-@keyframes village-a2-avant {
-  from {
-    transform: translateY(-5%);
+@media (max-width: 768px) {
+  #ch01-scene-b2 .scene__contenu,
+  #ch01-scene-c2 .scene__contenu {
+    max-width: 90%;
   }
 
-  to {
-    transform: translateY(7%);
+  /* ch-01, scene B */
+  .scene-b1__famille {
+    right: 4%;
+    width: min(91%, 96vh);
   }
-}
 
-@supports (animation-timeline: scroll()) {
-  @media (min-width: 769px) and (prefers-reduced-motion: no-preference) {
-    .scene--village-enneige {
-      view-timeline-name: --village-a2;
-    }
+  .scene-b2__parent {
+    right: 5%;
+    width: min(42%, 35vh);
+  }
 
-    .village-a2-parallaxe__calque--fond {
-      animation: village-a2-fond linear both;
-      animation-timeline: --village-a2;
-      animation-range: entry 0% entry 100%;
-    }
+  .scene-b2__enfant {
+    left: 15%;
+    width: min(28%, 25vh);
+  }
 
-    .village-a2-parallaxe__calque--milieu {
-      animation: village-a2-milieu linear both;
-      animation-timeline: --village-a2;
-      animation-range: entry 0% entry 100%;
-    }
+  /* ch-01, scene C */
+  #ch01-scene-c2 .scene-fond {
+    object-position: 32% center;
+  }
 
-    .village-a2-parallaxe__calque--avant {
-      animation: village-a2-avant linear both;
-      animation-timeline: --village-a2;
-      animation-range: entry 0% entry 100%;
-    }
+  .scene-c2__repas {
+    width: 94%;
   }
 }

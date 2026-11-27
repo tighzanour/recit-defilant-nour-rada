@@ -1,0 +1,181 @@
+/* chapitre 2 */
+#ch02-scene-a,
+#ch02-scene-b {
+  display: block;
+  background: #000;
+}
+
+#ch02-scene-a .scene__etape,
+#ch02-scene-b .scene__etape {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
+
+/* ch-02, scene A */
+#ch02-scene-a1 {
+  align-items: flex-end;
+  justify-content: center;
+}
+
+#ch02-scene-a1 .scene__contenu {
+  margin-bottom: 8vh;
+}
+
+#ch02-scene-a .scene-a1__duel,
+#ch02-scene-a .scene-a2__demon,
+#ch02-scene-a .scene-a2__villageois {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  height: auto;
+  transform: translateX(-50%);
+}
+
+#ch02-scene-a .scene-a1__duel {
+  width: min(92%, 155vh);
+}
+
+#ch02-scene-a .scene-a1__duel--mobile {
+  display: none;
+}
+
+#ch02-scene-a .scene-a2__demon {
+  width: min(39%, 54vh);
+  transform-origin: center bottom;
+}
+
+#ch02-scene-a .scene-a2__villageois {
+  width: min(96%, 150vh);
+}
+
+#ch02-scene-a2 {
+  z-index: 3;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+
+#ch02-scene-a2 .scene__contenu {
+  margin: 8vh 4vw 0;
+  text-align: right;
+}
+
+/* ch-02, scene B */
+#ch02-scene-b1 {
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+#ch02-scene-b1 .scene__contenu {
+  margin: 0 4vw 8vh;
+  text-align: left;
+}
+
+#ch02-scene-b .scene-b1__villageois,
+#ch02-scene-b .scene-b2__elfe,
+#ch02-scene-b .scene-b2__demon {
+  position: absolute;
+  bottom: 0;
+  height: auto;
+}
+
+#ch02-scene-b .scene-b1__villageois {
+  left: 50%;
+  width: min(94%, 138vh);
+  transform: translateX(-50%);
+}
+
+#ch02-scene-b .scene-b2__elfe {
+  left: 0;
+  width: min(29%, 47vh);
+}
+
+#ch02-scene-b .scene-b2__demon {
+  right: 0;
+  width: min(64%, 112vh);
+}
+
+#ch02-scene-b2 {
+  z-index: 3;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+#ch02-scene-b2 .scene__decor {
+  background: #05050d;
+}
+
+#ch02-scene-b2 .scene__contenu {
+  margin: 0 4vw 8vh;
+  text-align: right;
+}
+
+.scene-b2__nappe {
+  left: -9%;
+  width: 118%;
+}
+
+.scene-b2__nappe--haut {
+  clip-path: inset(0 0 59% 0);
+}
+
+.scene-b2__nappe--bas {
+  clip-path: inset(41% 0 0 0);
+}
+
+@media (max-width: 768px) {
+  /* ch-02, scene A */
+  #ch02-scene-a .scene-a1__duel {
+    display: none;
+  }
+
+  #ch02-scene-a .scene-a1__duel--mobile {
+    display: block;
+    width: 98%;
+  }
+
+  #ch02-scene-a1 {
+    align-items: flex-start;
+  }
+
+  #ch02-scene-a1 .scene__contenu,
+  #ch02-scene-a2 .scene__contenu {
+    margin: 24vh 4vw 0;
+  }
+
+  #ch02-scene-a .scene-a2__demon {
+    width: min(85%, 50vh);
+  }
+
+  #ch02-scene-a .scene-a2__villageois {
+    width: 112%;
+  }
+
+  /* ch-02, scene B */
+  #ch02-scene-b1,
+  #ch02-scene-b2 {
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  #ch02-scene-b1 .scene__contenu,
+  #ch02-scene-b2 .scene__contenu {
+    margin: 16vh 4vw 0;
+    text-align: center;
+  }
+
+  #ch02-scene-b .scene-b1__villageois {
+    width: min(184%, 124vh);
+  }
+
+  #ch02-scene-b .scene-b2__elfe {
+    bottom: -8vh;
+    width: min(40%, 48vh);
+  }
+
+  #ch02-scene-b .scene-b2__demon {
+    right: -11%;
+    width: min(123%, 122vh);
+  }
+}

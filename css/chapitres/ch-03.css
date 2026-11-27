@@ -1,0 +1,213 @@
+/* chapitre 3 */
+#ch03-scene-a,
+#ch03-scene-b {
+  display: block;
+  background: #000;
+}
+
+#ch03-scene-a .scene__etape,
+#ch03-scene-b .scene__etape {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: clip;
+}
+
+/* ch-03, scene A */
+#ch03-scene-a1 {
+  justify-content: center;
+}
+
+#ch03-scene-a1 .scene__contenu {
+  margin-bottom: 8vh;
+}
+
+#ch03-scene-a1 .scene-a1__fumee {
+  top: -10%;
+  left: -14%;
+  width: 128%;
+  height: 120%;
+}
+
+#ch03-scene-a .scene-a1__demon,
+#ch03-scene-a .scene-a1__elfe,
+#ch03-scene-a .scene-a2__prisonniers,
+#ch03-scene-a .scene-a2__elfe {
+  position: absolute;
+  height: auto;
+}
+
+#ch03-scene-a .scene-a1__demon {
+  left: 10%;
+  bottom: 5vh;
+  width: min(30%, 47vh);
+}
+
+#ch03-scene-a .scene-a1__elfe {
+  left: 57%;
+  bottom: 3vh;
+  width: min(25%, 38vh);
+}
+
+#ch03-scene-a2 {
+  z-index: 3;
+  justify-content: flex-start;
+}
+
+#ch03-scene-a2 .scene__contenu {
+  margin: 0 4vw 8vh 12vw;
+  text-align: left;
+}
+
+#ch03-scene-a .scene-a2__prisonniers {
+  left: 31%;
+  bottom: 30%;
+  width: min(34%, 59vh);
+}
+
+#ch03-scene-a .scene-a2__elfe {
+  right: 2%;
+  bottom: 0;
+  width: min(58%, 105vh);
+  transform: translateY(4%);
+}
+
+#ch03-scene-a .scene-a2__geste,
+#ch03-scene-a .scene-a2__attente {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#ch03-scene-a .scene-a2__attente {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ch-03, scene B */
+#ch03-scene-b1,
+#ch03-scene-b2 {
+  justify-content: center;
+}
+
+#ch03-scene-b .scene__contenu {
+  margin-bottom: 8vh;
+}
+
+#ch03-scene-b1 .scene-b1__plan {
+  position: absolute;
+  inset: 0;
+  background: #0a071e;
+  transform-origin: 35% 25%;
+}
+
+#ch03-scene-b1 .scene-b1__lune {
+  position: absolute;
+  top: 4%;
+  left: 5.4%;
+  width: min(4.4%, 9vh);
+  height: auto;
+}
+
+#ch03-scene-b1 .scene-b1__foule {
+  position: absolute;
+  bottom: 9%;
+  left: 4%;
+  width: min(28%, 42vh);
+  height: auto;
+}
+
+#ch03-scene-b2 {
+  z-index: 3;
+}
+
+#ch03-scene-b2 .scene-b2__foule {
+  position: absolute;
+  bottom: -32px;
+  left: 50%;
+  width: min(95%, 142vh);
+  height: auto;
+  transform: translateX(-50%);
+}
+
+#ch03-scene-b2 .scene-b2__foule--mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* ch-03, scene A */
+  #ch03-scene-a #ch03-scene-a1,
+  #ch03-scene-a #ch03-scene-a2 {
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  #ch03-scene-a1 .scene__contenu,
+  #ch03-scene-a2 .scene__contenu {
+    margin: 12vh 4vw 0;
+    text-align: center;
+  }
+
+  #ch03-scene-a .scene-a1__demon {
+    left: -4%;
+    bottom: 28vh;
+    width: min(58%, 47vh);
+  }
+
+  #ch03-scene-a .scene-a1__elfe {
+    left: 56%;
+    width: min(46%, 38vh);
+  }
+
+  #ch03-scene-a2 .scene-fond {
+    object-position: 64% center;
+  }
+
+  #ch03-scene-a .scene-a2__prisonniers {
+    left: 16%;
+    width: min(51%, 55vh);
+  }
+
+  #ch03-scene-a .scene-a2__elfe {
+    right: -8%;
+    width: min(102%, 105vh);
+  }
+
+  /* ch-03, scene B */
+  #ch03-scene-b1 .scene-fond {
+    object-position: 72% center;
+  }
+
+  #ch03-scene-b1 .scene-b1__lune {
+    top: 6%;
+    left: 8%;
+    width: min(13%, 9vh);
+  }
+
+  #ch03-scene-b1 .scene-b1__foule {
+    bottom: 14%;
+    width: min(54%, 46vh);
+  }
+
+  #ch03-scene-b2 .scene-fond {
+    object-position: 34% center;
+  }
+
+  #ch03-scene-b2 .scene__contenu {
+    margin-bottom: 0;
+  }
+
+  #ch03-scene-b2 .scene-b2__foule {
+    display: none;
+  }
+
+  #ch03-scene-b2 .scene-b2__foule--mobile {
+    display: block;
+    width: min(108%, 62vh);
+  }
+}
