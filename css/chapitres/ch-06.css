@@ -582,3 +582,62 @@
   }
 
 }
+
+
+
+/* ==================================
+   CHAPITRE 6 — A1
+   TEXTE DE NARRATION
+   ================================== */
+
+#ch06-scene-a1 .chapitre-contenu {
+  position: absolute;
+  top: 15%;
+  left: 0;
+  width: 100%;
+  padding: 0 8%;
+  box-sizing: border-box;
+  text-align: center;
+  z-index: 10;
+}
+
+#ch06-scene-a1 .texte {
+   color: #ffffff;
+  font-size: 4vh;
+  font-weight: 400;
+  line-height: 1.3;
+  text-align: left;
+  margin: 0;
+  max-width: 100%;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.65);
+}
+
+
+/* ==================================
+   CHAPITRE 6 — A4
+   TEXTE DE NARRATION
+   ================================== */
+
+#ch06-scene-a4 .chapitre-contenu {
+  position: absolute;
+  top: 6%;
+  left: 0;
+  width: 100%;
+  padding: 0 3%;
+  box-sizing: border-box; 
+  text-align: center;
+  z-index: 10;
+}
+
+#ch06-scene-a4 .texte {
+   color: #ffffff;
+  font-size: 4vh;
+  font-weight: 400;
+  line-height: 1.3;
+  text-align: left;
+  margin: 0;
+  max-width: 100%;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.65);
+}
+
+  
