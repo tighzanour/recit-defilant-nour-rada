@@ -644,25 +644,30 @@
         </div>
       </section>
       <section id="dataviz" class="scene dataviz" aria-labelledby="dataviz-titre">
-        <div class="chapitre-contenu">
-          <h2 id="dataviz-titre">Quand la guerre force à partir</h2>
-          <p>
-            Dans notre histoire, des familles ont dû quitter leur village. Dans le monde aussi, des millions de personnes ont fui leur pays.
-          </p>
-          <p>
-            Personnes réfugiées sous mandat du HCR, par pays d’origine. Afghanistan, Myanmar, Soudan et Ukraine · données annuelles de 2025.
-          </p>
-          <div id="donnees-refugies" class="dataviz__donnees">
-            <p>Chiffres en milliers de personnes, arrondis au millier.</p>
-            <p>Afghanistan — <strong id="refugies-AFG">—</strong></p>
-            <p>Myanmar — <strong id="refugies-MMR">—</strong></p>
-            <p>Soudan — <strong id="refugies-SDN">—</strong></p>
-            <p>Ukraine — <strong id="refugies-UKR">—</strong></p>
-            <p class="dataviz__statut" role="status">Données en attente.</p>
-          </div>
+        <div class="chapitre-contenu dataviz__contenu">
+          <h2 id="dataviz-titre">Forcés de partir</h2>
+          <p class="dataviz__intro">Réfugiés sous mandat du HCR, par pays d’origine. 2025 · en millions.</p>
+          <dl id="donnees-refugies" class="dataviz__donnees">
+            <div class="dataviz__pays">
+              <dt>Afghanistan</dt>
+              <dd id="refugies-AFG">—</dd>
+            </div>
+            <div class="dataviz__pays">
+              <dt>Myanmar</dt>
+              <dd id="refugies-MMR">—</dd>
+            </div>
+            <div class="dataviz__pays">
+              <dt>Soudan</dt>
+              <dd id="refugies-SDN">—</dd>
+            </div>
+            <div class="dataviz__pays">
+              <dt>Ukraine</dt>
+              <dd id="refugies-UKR">—</dd>
+            </div>
+          </dl>
+          <p class="dataviz__statut" role="status">Données en attente.</p>
           <p class="dataviz__source">
-            Source des données ·
-            <a href="https://data.worldbank.org/indicator/SM.POP.RHCR.EO">Banque mondiale et HCR</a>
+            Source · <a href="https://data.worldbank.org/indicator/SM.POP.RHCR.EO">Banque mondiale / HCR</a>
           </p>
         </div>
       </section>

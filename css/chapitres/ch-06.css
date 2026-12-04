@@ -566,3 +566,104 @@
   max-width: 100%;
   text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.65);
 }
+
+.dataviz {
+  padding: 80px 175px 80px 40px;
+  overflow: visible;
+  background: linear-gradient(135deg, #10152b, #160d20);
+  border-top: 1px solid #39334e;
+  text-align: left;
+}
+
+.dataviz__contenu {
+  width: 100%;
+  max-width: 840px;
+  padding: 0;
+  text-shadow: none;
+}
+
+.dataviz h2 {
+  margin: 0 0 20px;
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+
+.dataviz__intro {
+  max-width: 540px;
+  margin: 0 0 36px;
+  color: #c6bed4;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.dataviz__donnees {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 40px;
+  margin: 0;
+}
+
+.dataviz__pays {
+  padding: 20px 0;
+  border-top: 1px solid #4b405c;
+}
+
+.dataviz__pays dt {
+  margin-bottom: 12px;
+  color: #e0d9e9;
+  font-family: "Young Serif", serif;
+  font-size: 16px;
+}
+
+.dataviz__pays dd {
+  margin: 0;
+  color: #b3bdff;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1.1;
+}
+
+.dataviz__pays:nth-child(even) dd {
+  color: #efa5bc;
+}
+
+.dataviz__statut,
+.dataviz__source {
+  margin: 20px 0 0;
+  color: #c6bed4;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.dataviz__statut:empty {
+  display: none;
+}
+
+.dataviz__source a {
+  color: #d0c5ee;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .dataviz {
+    padding: 56px 120px 56px 20px;
+  }
+
+  .dataviz__donnees {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .dataviz__intro,
+  .dataviz__pays dt {
+    font-size: 14px;
+  }
+
+  .dataviz__intro {
+    margin-bottom: 24px;
+  }
+
+  .dataviz__pays {
+    padding: 16px 0;
+  }
+}

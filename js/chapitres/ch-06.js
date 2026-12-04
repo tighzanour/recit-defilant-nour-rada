@@ -37,7 +37,7 @@ async function chargerRefugies(section) {
   const statut = section.querySelector(".dataviz__statut");
   let pays;
 
-  statut.textContent = "Chargement des données…";
+  statut.textContent = "Chargement…";
 
   try {
     const reponse = await fetch(urlRefugies);
@@ -62,7 +62,7 @@ async function chargerRefugies(section) {
       return ligne;
     });
 
-    statut.textContent = "Données 2025 chargées depuis la Banque mondiale.";
+    statut.textContent = "";
   } catch (erreur) {
     console.error(erreur);
     pays = [
@@ -71,15 +71,48 @@ async function chargerRefugies(section) {
       { countryiso3code: "SDN", value: 2820737 },
       { countryiso3code: "UKR", value: 5224131 },
     ];
-    statut.textContent = "API indisponible · données 2025 enregistrées le 4 décembre 2026.";
+    statut.textContent = "Hors ligne · relevé du 4 décembre 2026.";
   }
 
   pays.forEach((ligne) => {
-    const valeur = section.querySelector("#refugies-" + ligne.countryiso3code);
-    valeur.textContent = (ligne.value / 1000).toFixed(0);
+    section.querySelector("#refugies-" + ligne.countryiso3code).textContent = "0,00";
   });
 
+  const observer = new IntersectionObserver((entrees) => {
+    entrees.forEach((entree) => {
+      if (!entree.isIntersecting) return;
+
+      observer.unobserve(entree.target);
+      pays.forEach((ligne) => {
+        const valeur = section.querySelector("#refugies-" + ligne.countryiso3code);
+        animerNombre(valeur, ligne.value / 1000000);
+      });
+    });
+  }, {
+    rootMargin: "0px 0px -25% 0px",
+  });
+
+  observer.observe(section);
   ScrollTrigger.refresh();
+}
+
+function animerNombre(element, cible, duree = 1500) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    element.textContent = cible.toFixed(2).replace(".", ",");
+    return;
+  }
+
+  const debut = performance.now();
+
+  function avancer(maintenant) {
+    const progression = Math.min((maintenant - debut) / duree, 1);
+    const ralentissement = 1 - Math.pow(1 - progression, 3);
+    element.textContent = (cible * ralentissement).toFixed(2).replace(".", ",");
+
+    if (progression < 1) requestAnimationFrame(avancer);
+  }
+
+  requestAnimationFrame(avancer);
 }
 
 export function initDataviz(section) {
