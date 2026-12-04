@@ -40,6 +40,15 @@ export function animate(section) {
     gsap.set(attenteA2, { autoAlpha: 1 });
     gsap.set(gesteA2, { autoAlpha: 0 });
 
+    const texteA1 = SplitText.create(contenuA1.querySelector(".texte"), {
+      type: "words",
+      mask: "words",
+    });
+    const texteA2 = SplitText.create(contenuA2.querySelector(".texte"), {
+      type: "words",
+      mask: "words",
+    });
+
     const timelineA = gsap.timeline({
       scrollTrigger: {
         trigger: sceneA,
@@ -53,19 +62,40 @@ export function animate(section) {
     timelineA
       .from(fumeeA1, { autoAlpha: 0.35, duration: 0.6, ease: "none" }, 0)
       .from(personnagesA1, { autoAlpha: 0, duration: 0.3, ease: "none" }, 0.64)
-      .from(contenuA1.querySelector(".texte"), { opacity: 0, duration: 0.329, ease: "none" }, 0.98)
+      .from(texteA1.words, {
+        yPercent: 100,
+        opacity: 0,
+        duration: 0.17,
+        stagger: 0.17 / texteA1.words.length,
+        ease: "none",
+      }, 0.98)
       .to(elfeA1, { x: "55vw", duration: 1.28, ease: "none" }, 1.38)
       .to(fumeeA1, { xPercent: 10, yPercent: -6, duration: 1.28, ease: "none" }, 1.38)
       .to(contenuA1, { autoAlpha: 0, duration: 0.25, ease: "none" }, 2.46)
       .to(etapeA2, { yPercent: 0, duration: 0.6, ease: "none" }, 2.72)
       .from(personnagesA2, { autoAlpha: 0, duration: 0.36, ease: "none" }, 3.36)
-      .from(contenuA2.querySelector(".texte"), { opacity: 0, duration: 0.332, ease: "none" }, 3.76)
+      .from(texteA2.words, {
+        yPercent: 100,
+        opacity: 0,
+        duration: 0.17,
+        stagger: 0.17 / texteA2.words.length,
+        ease: "none",
+      }, 3.76)
       .to(attenteA2, { autoAlpha: 0, duration: 0.14, ease: "none" }, 4.18)
       .to(gesteA2, { autoAlpha: 1, duration: 0.14, ease: "none" }, 4.18)
       .to(prisonniersA2, { xPercent: -112, yPercent: 16, duration: 1, ease: "none" }, 4.5);
 
     // ch-03, scene B
     gsap.set(planB1, { scale: 1.12 });
+
+    const texteB1 = SplitText.create(contenuB1.querySelector(".texte"), {
+      type: "words",
+      mask: "words",
+    });
+    const texteB2 = SplitText.create(contenuB2.querySelector(".texte"), {
+      type: "words",
+      mask: "words",
+    });
 
     const timelineB = gsap.timeline({
       scrollTrigger: {
@@ -82,13 +112,25 @@ export function animate(section) {
       .from(luneB1, { autoAlpha: 0, duration: 0.36, ease: "none" }, 0.44)
       .from(flammesB1, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0.62)
       .from(fouleB1, { autoAlpha: 0, duration: 0.3, ease: "none" }, 1.08)
-      .from(contenuB1.querySelector(".texte"), { opacity: 0, duration: 0.312, ease: "none" }, 1.42)
+      .from(texteB1.words, {
+        yPercent: 100,
+        opacity: 0,
+        duration: 0.16,
+        stagger: 0.16 / texteB1.words.length,
+        ease: "none",
+      }, 1.42)
       .to(planB1, { scale: 1, duration: 1, ease: "none" }, 1.85)
       .to(contenuB1, { autoAlpha: 0, duration: 0.2, ease: "none" }, 2.72)
       .to(etapeB2, { yPercent: 0, duration: 0.64, ease: "none" }, 2.92)
       .from(fouleB2, { autoAlpha: 0, duration: 0.36, ease: "none" }, 3.61)
       .to(fouleB2, { y: -22, duration: 0.2, ease: "none" }, 4.03)
       .to(fouleB2, { y: 0, duration: 0.22, ease: "none" }, 4.23)
-      .from(contenuB2.querySelector(".texte"), { opacity: 0, duration: 0.341, ease: "none" }, 4.65);
+      .from(texteB2.words, {
+        yPercent: 100,
+        opacity: 0,
+        duration: 0.175,
+        stagger: 0.175 / texteB2.words.length,
+        ease: "none",
+      }, 4.65);
   });
 }
