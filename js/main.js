@@ -1,9 +1,11 @@
 import * as ch01 from "./chapitres/ch-01.js";
 import * as ch02 from "./chapitres/ch-02.js";
 import * as ch03 from "./chapitres/ch-03.js";
+import * as ch04 from "./chapitres/ch-04.js";
+import * as ch05 from "./chapitres/ch-05.js";
+import * as ch06 from "./chapitres/ch-06.js";
 
 import { createProgressBar } from "./progression.js";
-import { decouperTexte } from "./texte.js";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -18,19 +20,11 @@ sections.forEach((section, index) => {
   }
 });
 
-const mm = gsap.matchMedia();
+ch04.animerTexte(document.querySelector("#chapitre-4"));
+ch05.animerTexte(document.querySelector("#chapitre-5"));
+ch06.animerTexte(document.querySelector("#chapitre-6"));
 
-mm.add("(prefers-reduced-motion: no-preference)", () => {
-  document.querySelectorAll("#chapitre-4 .scene__contenu, #chapitre-5 .scene__contenu, #chapitre-6 .scene__contenu").forEach((contenu) => {
-    const texte = decouperTexte(contenu, 0.85);
-    texte.options.scrollTrigger = {
-      trigger: contenu,
-      start: "top 80%",
-      toggleActions: "play none none reverse",
-    };
-    gsap.from(texte.mots, texte.options);
-  });
-});
+ch06.initDataviz(document.querySelector("#dataviz"));
 
 ScrollTrigger.refresh();
 createProgressBar();

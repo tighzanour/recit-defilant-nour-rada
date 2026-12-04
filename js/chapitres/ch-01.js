@@ -1,6 +1,4 @@
 // chapitre 1
-import { decouperTexte } from "../texte.js";
-
 export function createMedia() {
   return "";
 }
@@ -46,8 +44,10 @@ export function animate(section) {
     gsap.set(salutB2, { autoAlpha: 0 });
 
     // ch-01, scene A
-    const texteA1 = decouperTexte(contenuA1, 0.25);
-    const texteA2 = decouperTexte(contenuA2, 0.18);
+    const texteA1 = SplitText.create(contenuA1.querySelector(".texte"), {
+      type: "words",
+      mask: "words",
+    });
 
     const timelineA = gsap.timeline({
       scrollTrigger: {
@@ -61,14 +61,19 @@ export function animate(section) {
 
     timelineA
       .to(fondA1, { scale: 1.12, duration: 0.55, ease: "none" }, 0)
-      .from(texteA1.mots, texteA1.options, 0.18)
+      .from(texteA1.words, {
+        yPercent: 100,
+        opacity: 0,
+        duration: 0.125,
+        stagger: 0.125 / texteA1.words.length,
+        ease: "none",
+      }, 0.18)
       .to(contenuA1, { autoAlpha: 0, duration: 0.15, ease: "none" }, 0.45)
       .to(etapeA2, { autoAlpha: 1, duration: 0.27, ease: "none" }, 0.55)
       .from(neigeA2, { opacity: 0, duration: 0.25, ease: "none" }, 0.66)
-      .from(texteA2.mots, texteA2.options, 0.84);
+      .from(contenuA2.querySelector(".texte"), { opacity: 0, duration: 0.175, ease: "none" }, 0.84);
 
     // ch-01, scene B
-    const texteB2 = decouperTexte(contenuB2, 0.25);
     const timelineB = gsap.timeline({
       scrollTrigger: {
         trigger: sceneB,
@@ -84,14 +89,13 @@ export function animate(section) {
       .from(familleB1, { autoAlpha: 0, y: 16, duration: 0.3 }, 0.35)
       .to(etapeB2, { autoAlpha: 1, duration: 0.35, ease: "none" }, 0.95)
       .from(coeurB2, { autoAlpha: 0, y: 12, duration: 0.35 }, 1.05)
-      .from(texteB2.mots, texteB2.options, 1.47)
+      .from(contenuB2.querySelector(".texte"), { opacity: 0, duration: 0.243, ease: "none" }, 1.47)
       .set(sourireB2, { autoAlpha: 0 }, 1.9)
       .set(salutB2, { autoAlpha: 1 }, 1.9)
       .fromTo(salutB2, { rotation: -4 }, { rotation: 4, duration: 0.16 }, 1.9)
       .to(salutB2, { rotation: 0, duration: 0.18 }, 2.06);
 
     // ch-01, scene C
-    const texteC2 = decouperTexte(contenuC2, 0.22);
     const timelineC = gsap.timeline({
       scrollTrigger: {
         trigger: sceneC,
@@ -106,7 +110,7 @@ export function animate(section) {
       .to(etapeC2, { autoAlpha: 1, duration: 0.4, ease: "none" }, 0.25)
       .to(etapeC1, { autoAlpha: 0, duration: 0.1, ease: "none" }, 0.6)
       .from(repasC2, { autoAlpha: 0, y: 16, duration: 0.24 }, 0.67)
-      .from(texteC2.mots, texteC2.options, 0.93)
+      .from(contenuC2.querySelector(".texte"), { opacity: 0, duration: 0.213, ease: "none" }, 0.93)
       .to(etapeC2, { autoAlpha: 0, duration: 0.78, ease: "none" }, 1.24);
   });
 }
