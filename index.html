@@ -14,19 +14,21 @@
 
   <body>
 
-  <nav id="navigation-chapitres" aria-label="Navigation des chapitres">
+ <nav id="navigation-chapitres" aria-label="Navigation des chapitres">
+  <div class="navigation-titre">
+    HISTOIRE
+  </div>
 
-    <div class="navigation-titre">
-      HISTOIRE
-    </div>
-  <a href="#chapitre-1" class="navigation-lien">Chapitre 1</a>
-    <a href="#chapitre-2" class="navigation-lien">Chapitre 2</a>
-    <a href="#chapitre-3" class="navigation-lien">Chapitre 3</a>
-    <a href="#chapitre-4" class="navigation-lien">Chapitre 4</a>
-    <a href="#chapitre-5" class="navigation-lien">Chapitre 5</a>
-    <a href="#chapitre-6" class="navigation-lien">Chapitre 6</a>
-  
-  </nav>
+  <a
+    v-for="chapitre in chapitres"
+    :key="chapitre.id"
+    :href="'#' + chapitre.id"
+    class="navigation-lien"
+    :class="{ actif: chapitreActif === chapitre.id }"
+  >
+    {{ chapitre.nom }}
+  </a>
+</nav>
     <main id="recit">
       <section id="hero" class="hero">
         <div class="hero-decor"></div>
@@ -681,6 +683,7 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
+    <script src="js/navigation.js"></script>
     <script type="module" src="js/main.js"></script>
   </body>
 </html>
