@@ -14,19 +14,21 @@
 
   <body>
 
-  <nav id="navigation-chapitres" aria-label="Navigation des chapitres">
+ <nav id="navigation-chapitres" aria-label="Navigation des chapitres">
+  <div class="navigation-titre">
+    HISTOIRE
+  </div>
 
-    <div class="navigation-titre">
-      HISTOIRE
-    </div>
-  <a href="#chapitre-1" class="navigation-lien">Chapitre 1</a>
-    <a href="#chapitre-2" class="navigation-lien">Chapitre 2</a>
-    <a href="#chapitre-3" class="navigation-lien">Chapitre 3</a>
-    <a href="#chapitre-4" class="navigation-lien">Chapitre 4</a>
-    <a href="#chapitre-5" class="navigation-lien">Chapitre 5</a>
-    <a href="#chapitre-6" class="navigation-lien">Chapitre 6</a>
-  
-  </nav>
+  <a
+    v-for="chapitre in chapitres"
+    :key="chapitre.id"
+    :href="'#' + chapitre.id"
+    class="navigation-lien"
+    :class="{ actif: chapitreActif === chapitre.id }"
+  >
+    {{ chapitre.nom }}
+  </a>
+</nav>
     <main id="recit">
       <section id="hero" class="hero">
         <div class="hero-decor"></div>
@@ -34,7 +36,7 @@
         <div class="hero-contenu">
           <p>j'ai changé les typo à cause des accents</p>
           <h1>De l'autre côté</h1>
-          <span>Scroll pour lire le récit</span>
+          <span>Faire rouler la souris pour dévoiler le récit</span>
         </div>
       </section>
 
@@ -351,7 +353,7 @@
         <!-- ==================== A1 ==================== -->
         <div id="ch04-scene-a1" class="scene scene--village-rouge">
           <div class="scene__decor" aria-hidden="true">
-            <img src="./assets/images/ch-04/village-rouge-a1-fond.webp" alt="" />
+            <img src="./assets/images/ch-04/village-rouge-a1-fond.webp" alt="fond_village_rouge" />
           </div>
 
           <div class="scene__elements">
@@ -376,7 +378,7 @@
         <div id="ch04-scene-a2" class="scene scene--attaque-village">
           <div class="scene-a2-pin">
             <div class="scene__decor" aria-hidden="true">
-              <img src="./assets/images/ch-04/village-rouge-a2-fond.webp" alt="" width="1276" height="717" />
+              <img src="./assets/images/ch-04/village-rouge-a2-fond.webp" alt="village rouge" width="1276" height="717" />
             </div>
 
             <!-- LA MÈRE -->
@@ -465,7 +467,7 @@
 
             <!-- FOND -->
             <div class="scene__fond" aria-hidden="true">
-              <img src="./assets/images/ch-04/maison-b1.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-04/maison-b1.webp" alt="Maison des rouges" width="1080" height="1080" />
             </div>
 
             <!-- TEXTE -->
@@ -484,7 +486,7 @@
             </div>
 
             <div class="scene__rouge_guerrier_a1">
-              <img src="./assets/images/ch-05/guerrier-touge-dos-a1.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/guerrier-touge-dos-a1.webp" alt="Guerrier rouge a terre" width="1080" height="1080" />
             </div>
 
             <div class="scene__contenu chapitre-contenu">
@@ -498,11 +500,11 @@
           <div class="scene-a2-pin">
             <!-- FOND -->
             <div class="scene__fond" aria-hidden="true">
-              <img src="./assets/images/ch-05/grotte-bleu-couloir-a2.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/grotte-bleu-couloir-a2.webp" alt="Grotte bleue" width="1080" height="1080" />
             </div>
 
             <div class="scene__guerrier-feu">
-              <img src="./assets/images/ch-05/guerrier-saignant-a2.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/guerrier-saignant-a2.webp" alt="Guerrier saignant" width="1080" height="1080" />
             </div>
 
             <!-- TEXTE -->
@@ -516,15 +518,15 @@
         <div id="ch05-scene-b1" class="scene scene--sang-sur-epee">
           <div class="scene-b1-pin">
             <div class="scene__plancher" aria-hidden="true">
-              <img src="./assets/images/ch-05/plancher-b1.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/plancher-b1.webp" alt="Plancher de la grotte" width="1080" height="1080" />
             </div>
 
             <div class="scene__epee">
-              <img src="./assets/images/ch-05/epee-terre.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/epee-terre.webp" alt="Épée au sol" width="1080" height="1080" />
             </div>
 
             <div class="scene__lutin">
-              <img src="./assets/images/ch-05/lutin-transparent-b1.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/lutin-transparent-b1.webp" alt="Lutin transparent" width="1080" height="1080" />
             </div>
 
             <div class="scene__contenu chapitre-contenu">
@@ -540,15 +542,15 @@
         <div id="ch05-scene-b2" class="scene scene--mort-du-fils">
           <div class="scene-b2-pin">
             <div class="scene__fond" aria-hidden="true">
-              <img src="./assets/images/ch-05/fond-grotte-b2.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/fond-grotte-b2.webp" alt="Fond de la grotte" width="1080" height="1080" />
             </div>
 
             <div class="scene__guerrier-mort">
-              <img src="./assets/images/ch-05/guerrier-rouge-mort.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/guerrier-rouge-mort.webp" alt="Guerrier rouge mort" width="1080" height="1080" />
             </div>
 
             <div class="scene__lutin-fuie">
-              <img src="./assets/images/ch-05/lutin-part-b2.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-05/lutin-part-b2.webp" alt="Lutin partant" width="1080" height="1080" />
             </div>
 
             <div class="scene__contenu chapitre-contenu">
@@ -564,19 +566,19 @@
           <div class="scene-a1-pin">
             <div class="scene-a1-camera">
               <div class="scene__fond" aria-hidden="true">
-                <img src="./assets/images/ch-06/village-brulant-a1.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/village-brulant-a1.webp" alt="Village brûlé" width="1080" height="1080" />
               </div>
 
               <div class="scene__foule">
-                <img src="./assets/images/ch-06/foule-guerre-a1.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/foule-guerre-a1.webp" alt="Foule en guerre" width="1080" height="1080" />
               </div>
 
               <div class="scene__ennemi-rouge">
-                <img src="./assets/images/ch-06/ennemi-rouge-attack-a1.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/ennemi-rouge-attack-a1.webp" alt="Ennemi rouge attaquant" width="1080" height="1080" />
               </div>
 
               <div class="scene__ennemi-bleu">
-                <img src="./assets/images/ch-06/ennemi-bleu-attack-a1.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/ennemi-bleu-attack-a1.webp" alt="Ennemi bleu attaquant" width="1080" height="1080" />
               </div>
             </div>
 
@@ -594,11 +596,11 @@
           <div class="scene-a2-pin">
             <div class="scene-a2-camera">
               <div class="scene__fond" aria-hidden="true">
-                <img src="./assets/images/ch-06/foret-bleu-a2.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/foret-bleu-a2.webp" alt="Forêt bleue" width="1080" height="1080" />
               </div>
 
               <div class="scene__elements">
-                <img src="./assets/images/ch-06/points-mauves-a2.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/points-mauves-a2.webp" alt="Points mauves" width="1080" height="1080" />
               </div>
             </div>
           </div>
@@ -609,11 +611,11 @@
           <div class="scene-a3-pin">
             <div class="scene-a3-camera">
               <div class="scene__fond" aria-hidden="true">
-                <img src="./assets/images/ch-06/foret-bleu-a2.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/foret-bleu-a2.webp" alt="Forêt bleue" width="1080" height="1080" />
               </div>
 
               <div class="scene__elements">
-                <img src="./assets/images/ch-06/plan-rapprocher-a3.webp" alt="" width="1080" height="1080" />
+                <img src="./assets/images/ch-06/plan-rapprocher-a3.webp" alt="Plan rapproché" width="1080" height="1080" />
               </div>
             </div>
           </div>
@@ -623,15 +625,15 @@
         <div id="ch06-scene-a4" class="scene scene--revelation-mauve">
           <div class="scene-a4-pin">
             <div class="scene__decor" aria-hidden="true">
-              <img src="./assets/images/ch-06/fond-bleu-suspence.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-06/fond-bleu-suspence.webp" alt="Fond bleu de suspense" width="1080" height="1080" />
             </div>
 
             <div class="scene__ombre" aria-hidden="true">
-              <img src="./assets/images/ch-06/les-mauves.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-06/les-mauves.webp" alt="les mauves au fond" width="1080" height="1080" />
             </div>
 
             <div class="scene__elements">
-              <img src="./assets/images/ch-06/les-mauves.webp" alt="" width="1080" height="1080" />
+              <img src="./assets/images/ch-06/les-mauves.webp" alt="les mauves en avant-plan" width="1080" height="1080" />
             </div>
 
             <div class="scene__contenu chapitre-contenu">
@@ -681,6 +683,7 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
+    <script src="js/navigation.js"></script>
     <script type="module" src="js/main.js"></script>
   </body>
 </html>
