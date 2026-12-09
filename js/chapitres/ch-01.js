@@ -133,7 +133,7 @@ export function animate(section, chapter) {
 
   const mm = gsap.matchMedia();
 
-  mm.add("(prefers-reduced-motion: no-preference)", () => {
+  mm.add("(min-width: 769px) and (prefers-reduced-motion: no-preference)", () => {
     gsap.set([etapeA2, etapeB2, etapeC2], {
       position: "absolute",
       top: 0,

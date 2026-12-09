@@ -126,7 +126,7 @@ export function animate(section, chapter) {
   const contenuB2 = etapeB2.querySelector(".scene__contenu");
   const mm = gsap.matchMedia();
 
-  mm.add("(prefers-reduced-motion: no-preference)", () => {
+  mm.add("(min-width: 769px) and (prefers-reduced-motion: no-preference)", () => {
     gsap.set([etapeA2, etapeB2], {
       position: "absolute",
       top: 0,
