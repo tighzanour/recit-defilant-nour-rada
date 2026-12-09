@@ -15,13 +15,7 @@
   <body>
     <nav id="navigation-chapitres" aria-label="Navigation des chapitres" v-cloak>
       <div class="navigation-titre">HISTOIRE</div>
-      <a
-        v-for="chapitre in chapitres"
-        :key="chapitre.id"
-        :href="'#' + chapitre.id"
-        class="navigation-lien"
-        :class="{ actif: chapitreActif === chapitre.id }"
-      >
+      <a v-for="chapitre in chapitres" :key="chapitre.id" :href="'#' + chapitre.id" class="navigation-lien" :class="{ actif: chapitreActif === chapitre.id }">
         {{ chapitre.nom }}
       </a>
     </nav>
@@ -30,7 +24,6 @@
         <div class="hero-decor"></div>
 
         <div class="hero-contenu">
-          <p>j'ai changé les typo à cause des accents</p>
           <h1>De l'autre côté</h1>
           <span>Faire rouler la souris pour dévoiler le récit</span>
         </div>
@@ -42,7 +35,7 @@
       <section id="dataviz" class="scene dataviz" aria-labelledby="dataviz-titre">
         <div class="chapitre-contenu dataviz__contenu">
           <h2 id="dataviz-titre">Forcés de partir</h2>
-          <p class="dataviz__intro">Réfugiés sous mandat du HCR, par pays d’origine. 2025 · en millions.</p>
+          <p class="dataviz__intro">Réfugiés sous mandat du HCR, par pays d’origine. 2025 en millions.</p>
           <dl id="donnees-refugies" class="dataviz__donnees">
             <div class="dataviz__pays">
               <dt>Afghanistan</dt>
@@ -62,7 +55,7 @@
             </div>
           </dl>
           <p class="dataviz__statut" role="status">Données en attente.</p>
-          <p class="dataviz__source">Source · <a href="https://data.worldbank.org/indicator/SM.POP.RHCR.EO">Banque mondiale / HCR</a></p>
+          <p class="dataviz__source">Source : <a href="https://data.worldbank.org/indicator/SM.POP.RHCR.EO">Banque mondiale / HCR</a></p>
         </div>
       </section>
     </main>
