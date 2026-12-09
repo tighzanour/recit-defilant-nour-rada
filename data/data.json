@@ -18,7 +18,7 @@
         "indexTexte": 0,
         "fond": {
           "src": "assets/images/ch-01/a1.webp",
-          "alt": "",
+          "alt": "Le village bleu enneigé s’étend au pied des montagnes.",
           "classe": "scene-fond",
           "width": 1920,
           "height": 1080
@@ -30,7 +30,7 @@
         "indexTexte": 1,
         "fond": {
           "src": "assets/images/ch-01/a2.webp",
-          "alt": "",
+          "alt": "Des maisons aux fenêtres éclairées bordent la place enneigée du village bleu.",
           "classe": "scene-fond",
           "width": 1920,
           "height": 1080
@@ -56,7 +56,7 @@
         },
         "fond": {
           "src": "assets/images/ch-01/b1.webp",
-          "alt": "",
+          "alt": "Un étal borde une ruelle enneigée du village.",
           "classe": "scene-fond scene-b1__fond",
           "width": 1672,
           "height": 941
@@ -96,7 +96,7 @@
         },
         "enfantPomme": {
           "src": "assets/images/ch-01/b2-enfant-pomme.webp",
-          "alt": "L’enfant sourit et salue, sa pomme à la main.",
+          "alt": "",
           "classe": "scene-b2__sourire",
           "width": 925,
           "height": 844
@@ -114,7 +114,8 @@
           "classe": "scene-b2__coeur",
           "width": 149,
           "height": 128
-        }
+        },
+        "enfantDescription": "L’enfant sourit et salue, sa pomme à la main."
       },
       "c1": {
         "id": "ch01-scene-c1",
@@ -122,7 +123,7 @@
         "indexTexte": null,
         "fond": {
           "src": "assets/images/ch-01/c1.webp",
-          "alt": "",
+          "alt": "Une maison en bois, éclairée de l’intérieur, se dresse dans la neige.",
           "classe": "scene-fond",
           "width": 1920,
           "height": 1080
@@ -134,7 +135,7 @@
         "indexTexte": 3,
         "fond": {
           "src": "assets/images/ch-01/c2-interieur.webp",
-          "alt": "",
+          "alt": "À l’intérieur de la maison, une petite fenêtre donne sur le village enneigé.",
           "classe": "scene-fond",
           "width": 1920,
           "height": 1080
@@ -319,7 +320,7 @@
         "indexTexte": 1,
         "fond": {
           "src": "assets/images/ch-03/a2.webp",
-          "alt": "",
+          "alt": "La grande porte du bâtiment est ouverte sur la rue sombre du village bleu.",
           "classe": "scene-fond",
           "width": 1920,
           "height": 1080
@@ -352,7 +353,7 @@
         "indexTexte": 2,
         "fond": {
           "src": "assets/images/ch-03/b1-fond.webp",
-          "alt": "",
+          "alt": "Les maisons du village rouge sont en ruine sous le ciel nocturne.",
           "classe": "scene-fond scene-b1__village",
           "width": 1920,
           "height": 1080
@@ -385,21 +386,21 @@
         "indexTexte": 3,
         "fond": {
           "src": "assets/images/ch-03/b2.webp",
-          "alt": "",
+          "alt": "À l’arrière-plan, les maisons du village rouge brûlent encore.",
           "classe": "scene-fond",
           "width": 1920,
           "height": 1080
         },
         "foule": {
           "src": "assets/images/ch-03/b2-foule.webp",
-          "alt": "Les elfes bleus lèvent les bras et célèbrent leur victoire devant le village rouge qui brûle encore.",
+          "alt": "Les elfes bleus lèvent les bras pour célébrer leur victoire.",
           "classe": "scene-b2__foule",
           "width": 1450,
           "height": 494
         },
         "fouleMobile": {
           "src": "assets/images/ch-03/b2-foule-mobile.webp",
-          "alt": "Les elfes bleus lèvent les bras et célèbrent leur victoire devant le village rouge qui brûle encore.",
+          "alt": "Les elfes bleus lèvent les bras pour célébrer leur victoire.",
           "classe": "scene-b2__foule scene-b2__foule--mobile",
           "width": 870,
           "height": 785

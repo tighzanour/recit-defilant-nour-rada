@@ -23,7 +23,7 @@ export function createMedia(chapter) {
           </div>
 
           <div id="${chapter.contenu.a2.id}" class="${chapter.contenu.a2.classe}">
-            <div class="scene__decor" aria-hidden="true">
+            <div class="scene__decor">
               <img class="${chapter.contenu.a2.fond.classe}" src="${chapter.contenu.a2.fond.src}" width="${chapter.contenu.a2.fond.width}" height="${chapter.contenu.a2.fond.height}" alt="${chapter.contenu.a2.fond.alt}" />
             </div>
             <div class="scene__elements">
@@ -49,7 +49,7 @@ export function createMedia(chapter) {
         <div id="ch03-scene-b" class="scene">
           <div id="${chapter.contenu.b1.id}" class="${chapter.contenu.b1.classe}">
             <div class="scene-b1__plan">
-              <div class="scene__decor" aria-hidden="true">
+              <div class="scene__decor">
                 <img class="${chapter.contenu.b1.fond.classe}" src="${chapter.contenu.b1.fond.src}" width="${chapter.contenu.b1.fond.width}" height="${chapter.contenu.b1.fond.height}" alt="${chapter.contenu.b1.fond.alt}" />
                 <img class="${chapter.contenu.b1.flammes.classe}" src="${chapter.contenu.b1.flammes.src}" width="${chapter.contenu.b1.flammes.width}" height="${chapter.contenu.b1.flammes.height}" alt="${chapter.contenu.b1.flammes.alt}" />
                 <img class="${chapter.contenu.b1.lune.classe}" src="${chapter.contenu.b1.lune.src}" width="${chapter.contenu.b1.lune.width}" height="${chapter.contenu.b1.lune.height}" alt="${chapter.contenu.b1.lune.alt}" />
@@ -70,7 +70,7 @@ export function createMedia(chapter) {
           </div>
 
           <div id="${chapter.contenu.b2.id}" class="${chapter.contenu.b2.classe}">
-            <div class="scene__decor" aria-hidden="true">
+            <div class="scene__decor">
               <img class="${chapter.contenu.b2.fond.classe}" src="${chapter.contenu.b2.fond.src}" width="${chapter.contenu.b2.fond.width}" height="${chapter.contenu.b2.fond.height}" alt="${chapter.contenu.b2.fond.alt}" />
             </div>
             <div class="scene__elements">
