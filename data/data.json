@@ -1,43 +1,780 @@
 [
   {
-    "id": "la-foret",
+    "id": "chapitre-1",
     "numero": 1,
-    "titre": "Dans la forêt",
-    "responsable": "Zoé",
-    "texte": ["Premier paragraphe...", "Deuxième paragraphe..."],
+    "titre": "Un moment de paix",
+    "responsable": "Nour",
+    "texte": [
+      "Au pied des montagnes, la neige recouvrait peu à peu les toits du village bleu.",
+      "Les marchands rangeaient leurs étals avant la nuit. L’un d’eux avait gardé une pomme pour son fils.",
+      "Le petit prit la pomme à deux mains. Il fit signe à son père avant de rentrer.",
+      "Ce soir-là, ils partagèrent le repas autour de la table. Dehors, la neige tombait encore."
+    ],
     "contenu": {
-      "calques": [
-        { "src": "assets/images/foret-fond.webp", "vitesse": "lente" },
-        { "src": "assets/images/foret-avant.webp", "vitesse": "rapide" }
-      ]
+      "camp": "camp-bleu",
+      "a1": {
+        "id": "ch01-scene-a1",
+        "classe": "scene__etape scene--panorama-bleu",
+        "indexTexte": 0,
+        "fond": {
+          "src": "assets/images/ch-01/a1.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "a2": {
+        "id": "ch01-scene-a2",
+        "classe": "scene__etape scene--village-enneige",
+        "indexTexte": 1,
+        "fond": {
+          "src": "assets/images/ch-01/a2.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        },
+        "neige": {
+          "src": "assets/images/ch-01/b2-neige.webp",
+          "alt": "",
+          "classe": "neige-transition",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "b1": {
+        "id": "ch01-scene-b1",
+        "classe": "scene__etape scene--famille-exterieur",
+        "indexTexte": null,
+        "fondLointain": {
+          "src": "assets/images/ch-01/a2.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        },
+        "fond": {
+          "src": "assets/images/ch-01/b1.webp",
+          "alt": "",
+          "classe": "scene-fond scene-b1__fond",
+          "width": 1672,
+          "height": 941
+        },
+        "famille": {
+          "src": "assets/images/ch-01/b1-famille.webp",
+          "alt": "Un père elfe tend une pomme rouge à son enfant.",
+          "classe": "scene-b1__famille",
+          "width": 1250,
+          "height": 942
+        },
+        "neige": {
+          "src": "assets/images/ch-01/b2-neige.webp",
+          "alt": "",
+          "classe": "neige-transition",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "b2": {
+        "id": "ch01-scene-b2",
+        "classe": "scene__etape scene--moment-familial",
+        "indexTexte": 2,
+        "fond": {
+          "src": "assets/images/ch-01/b1.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1672,
+          "height": 941
+        },
+        "pere": {
+          "src": "assets/images/ch-01/b2-pere.webp",
+          "alt": "Le père sourit, les bras croisés.",
+          "classe": "scene-b2__parent",
+          "width": 620,
+          "height": 1262
+        },
+        "enfantPomme": {
+          "src": "assets/images/ch-01/b2-enfant-pomme.webp",
+          "alt": "L’enfant sourit et salue, sa pomme à la main.",
+          "classe": "scene-b2__sourire",
+          "width": 925,
+          "height": 844
+        },
+        "enfantSalut": {
+          "src": "assets/images/ch-01/b2-enfant-salue.webp",
+          "alt": "",
+          "classe": "scene-b2__salut",
+          "width": 925,
+          "height": 844
+        },
+        "coeur": {
+          "src": "assets/images/ch-01/b2-coeur.webp",
+          "alt": "",
+          "classe": "scene-b2__coeur",
+          "width": 149,
+          "height": 128
+        }
+      },
+      "c1": {
+        "id": "ch01-scene-c1",
+        "classe": "scene__etape scene--maison-bleue",
+        "indexTexte": null,
+        "fond": {
+          "src": "assets/images/ch-01/c1.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "c2": {
+        "id": "ch01-scene-c2",
+        "classe": "scene__etape scene--repas-famille-bleue",
+        "indexTexte": 3,
+        "fond": {
+          "src": "assets/images/ch-01/c2-interieur.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        },
+        "repas": {
+          "src": "assets/images/ch-01/c2-repas.webp",
+          "alt": "Trois elfes bleus sont réunis autour d’une table où sont posées des pommes rouges.",
+          "classe": "scene-c2__repas",
+          "width": 1509,
+          "height": 714
+        }
+      },
+      "accueil": {
+        "id": "hero",
+        "titre": "De l'autre côté",
+        "texte": "j'ai changé les typo à cause des accents",
+        "indication": "Faire rouler la souris pour dévoiler le récit"
+      }
     }
   },
   {
-    "id": "la-tempete",
+    "id": "chapitre-2",
     "numero": 2,
-    "titre": "La tempête",
-    "responsable": "Léo",
-    "texte": ["La mer est calme. Trop calme."],
+    "titre": "L'ennemi approche",
+    "responsable": "Nour",
+    "texte": [
+      "Quelques jours plus tard, un soldat rouge entra dans le village. Il leva son épée devant un elfe, qui recula les mains ouvertes.",
+      "Les villageois sortirent de leurs maisons et entourèrent le soldat. Il fit quelques pas en arrière, jusqu’à sentir le mur dans son dos.",
+      "Un des Bleus s’avança. Depuis des semaines, on lui répétait que les Rouges viendraient un jour frapper à sa porte.",
+      "Le soldat serra le manche de son épée. L’elfe tint sa place."
+    ],
     "contenu": {
-      "plans": [
-        {
-          "id": "eclair",
-          "texte": "Un éclair déchire le ciel.",
-          "media": {
-            "src": "assets/images/eclair.svg",
-            "alt": "Un éclair zèbre le ciel"
-          }
+      "camp": "camp-bleu",
+      "a1": {
+        "id": "ch02-scene-a1",
+        "classe": "scene__etape",
+        "indexTexte": 0,
+        "fond": {
+          "src": "assets/images/ch-02/a1.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
         },
-        {
-          "id": "bateau",
-          "texte": "Le bateau tangue, puis disparaît.",
-          "media": {
-            "src": "assets/images/bateau.webp",
-            "images": 12,
-            "alt": "Un bateau secoué par les vagues"
-          }
+        "duel": {
+          "src": "assets/images/ch-02/a1-duel.webp",
+          "alt": "Un démon rouge brandit son épée blanche devant un elfe bleu qui recule.",
+          "classe": "scene-a1__duel",
+          "width": 1400,
+          "height": 760
+        },
+        "duelMobile": {
+          "src": "assets/images/ch-02/a1-duel-mobile.webp",
+          "alt": "Un démon rouge brandit son épée blanche devant un elfe bleu qui recule.",
+          "classe": "scene-a1__duel scene-a1__duel--mobile",
+          "width": 900,
+          "height": 901
         }
-      ]
+      },
+      "a2": {
+        "id": "ch02-scene-a2",
+        "classe": "scene__etape",
+        "indexTexte": 1,
+        "fond": {
+          "src": "assets/images/ch-02/a2.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        },
+        "demon": {
+          "src": "assets/images/ch-02/a2-demon.webp",
+          "alt": "Un démon rouge se tient au milieu du groupe.",
+          "classe": "scene-a2__demon",
+          "width": 760,
+          "height": 1255
+        },
+        "villageois": {
+          "src": "assets/images/ch-02/a2-villageois.webp",
+          "alt": "Quatre villageois bleus se rassemblent face à lui et l’encerclent.",
+          "classe": "scene-a2__villageois",
+          "width": 1450,
+          "height": 508
+        }
+      },
+      "b1": {
+        "id": "ch02-scene-b1",
+        "classe": "scene__etape",
+        "indexTexte": 2,
+        "fond": {
+          "src": "assets/images/ch-02/b1.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        },
+        "villageois": {
+          "src": "assets/images/ch-02/b1-villageois.webp",
+          "alt": "Un elfe bleu au regard déterminé se tient devant deux autres villageois dans la fumée.",
+          "classe": "scene-b1__villageois",
+          "width": 1300,
+          "height": 928
+        }
+      },
+      "b2": {
+        "id": "ch02-scene-b2",
+        "classe": "scene__etape",
+        "indexTexte": 3,
+        "fumeeHaut": {
+          "src": "assets/images/ch-02/b2.webp",
+          "alt": "",
+          "classe": "scene-fond scene-b2__nappe scene-b2__nappe--haut",
+          "width": 1920,
+          "height": 1080
+        },
+        "fumeeBas": {
+          "src": "assets/images/ch-02/b2.webp",
+          "alt": "",
+          "classe": "scene-fond scene-b2__nappe scene-b2__nappe--bas",
+          "width": 1920,
+          "height": 1080
+        },
+        "elfe": {
+          "src": "assets/images/ch-02/b2-elfe.webp",
+          "alt": "En bas à gauche, un elfe bleu regarde vers son adversaire.",
+          "classe": "scene-b2__elfe",
+          "width": 550,
+          "height": 702
+        },
+        "demon": {
+          "src": "assets/images/ch-02/b2-demon.webp",
+          "alt": "À droite, le démon rouge tient son épée blanche en diagonale au-dessus de lui.",
+          "classe": "scene-b2__demon",
+          "width": 1300,
+          "height": 875
+        }
+      }
+    }
+  },
+  {
+    "id": "chapitre-3",
+    "numero": 3,
+    "titre": "Le héros",
+    "responsable": "Nour",
+    "texte": [
+      "Quand le combat fut fini, le soldat rouge ne bougeait plus. L’elfe quitta la ruelle.",
+      "Il ouvrit la porte de la prison et montra aux prisonniers le chemin des bois. Il attendit que le dernier soit sorti.",
+      "Cette nuit-là, les Bleus mirent le feu au village rouge. Sous la lune, les toits s’effondrèrent les uns après les autres.",
+      "Devant les ruines, les Bleus levèrent les bras. Ils criaient le nom de l’elfe qui avait ouvert la prison."
+    ],
+    "contenu": {
+      "camp": "camp-bleu",
+      "a1": {
+        "id": "ch03-scene-a1",
+        "classe": "scene__etape",
+        "indexTexte": 0,
+        "fond": {
+          "src": "assets/images/ch-03/a1.webp",
+          "alt": "",
+          "classe": "scene-fond scene-a1__fumee",
+          "width": 1920,
+          "height": 1080
+        },
+        "demon": {
+          "src": "assets/images/ch-03/a1-demon.webp",
+          "alt": "Le démon rouge s’est effondré et reste immobile.",
+          "classe": "scene-a1__demon",
+          "width": 730,
+          "height": 835
+        },
+        "elfe": {
+          "src": "assets/images/ch-03/a1-elfe.webp",
+          "alt": "L’elfe bleu s’éloigne vers la droite.",
+          "classe": "scene-a1__elfe",
+          "width": 690,
+          "height": 1138
+        }
+      },
+      "a2": {
+        "id": "ch03-scene-a2",
+        "classe": "scene__etape",
+        "indexTexte": 1,
+        "fond": {
+          "src": "assets/images/ch-03/a2.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        },
+        "prisonniers": {
+          "src": "assets/images/ch-03/a2-prisonniers.webp",
+          "alt": "Les prisonniers libérés sortent et se dirigent vers la gauche.",
+          "classe": "scene-a2__prisonniers",
+          "width": 920,
+          "height": 451
+        },
+        "elfeGeste": {
+          "src": "assets/images/ch-03/a2-elfe-geste.webp",
+          "alt": "",
+          "classe": "scene-a2__geste",
+          "width": 1170,
+          "height": 817
+        },
+        "elfeAttente": {
+          "src": "assets/images/ch-03/a2-elfe-attente.webp",
+          "alt": "",
+          "classe": "scene-a2__attente",
+          "width": 1170,
+          "height": 817
+        }
+      },
+      "b1": {
+        "id": "ch03-scene-b1",
+        "classe": "scene__etape",
+        "indexTexte": 2,
+        "fond": {
+          "src": "assets/images/ch-03/b1-fond.webp",
+          "alt": "",
+          "classe": "scene-fond scene-b1__village",
+          "width": 1920,
+          "height": 1080
+        },
+        "flammes": {
+          "src": "assets/images/ch-03/b1-flammes.webp",
+          "alt": "",
+          "classe": "scene-fond scene-b1__flammes",
+          "width": 1920,
+          "height": 1080
+        },
+        "lune": {
+          "src": "assets/images/ch-03/b1-lune.webp",
+          "alt": "",
+          "classe": "scene-b1__lune",
+          "width": 160,
+          "height": 202
+        },
+        "foule": {
+          "src": "assets/images/ch-03/b1-foule.webp",
+          "alt": "Un groupe d’elfes bleus observe les ruines en feu du village rouge.",
+          "classe": "scene-b1__foule",
+          "width": 800,
+          "height": 809
+        }
+      },
+      "b2": {
+        "id": "ch03-scene-b2",
+        "classe": "scene__etape",
+        "indexTexte": 3,
+        "fond": {
+          "src": "assets/images/ch-03/b2.webp",
+          "alt": "",
+          "classe": "scene-fond",
+          "width": 1920,
+          "height": 1080
+        },
+        "foule": {
+          "src": "assets/images/ch-03/b2-foule.webp",
+          "alt": "Les elfes bleus lèvent les bras et célèbrent leur victoire devant le village rouge qui brûle encore.",
+          "classe": "scene-b2__foule",
+          "width": 1450,
+          "height": 494
+        },
+        "fouleMobile": {
+          "src": "assets/images/ch-03/b2-foule-mobile.webp",
+          "alt": "Les elfes bleus lèvent les bras et célèbrent leur victoire devant le village rouge qui brûle encore.",
+          "classe": "scene-b2__foule scene-b2__foule--mobile",
+          "width": 870,
+          "height": 785
+        }
+      }
+    }
+  },
+  {
+    "id": "chapitre-4",
+    "numero": 4,
+    "titre": "De l'autre côté",
+    "responsable": "Rada",
+    "texte": [
+      "Dans un village rouge voisin, les familles ouvrirent leurs portes à ceux qui avaient fui le feu. On poussa les tables contre les murs pour que tout le monde ait une place.",
+      "Dans la rue, un jeune homme retrouva sa mère. Elle lui prit la main et ils rentrèrent ensemble.",
+      "Plus tard, il ressortit avec une épée. Devant les maisons, il vit des sacs déjà prêts. Ses voisins s’attendaient à devoir partir à leur tour.",
+      "Au bout de la rue, il hésita. Derrière lui, il entendait sa mère fermer les volets, un à un.",
+      "Elle le rattrapa avant le chemin de la montagne. Il lui promit de revenir. Ils se serrèrent la main encore un instant.",
+      "En rentrant, sa mère trouva une lettre de l’armée sur la table. Tout en haut de la page, il y avait le nom de son fils."
+    ],
+    "contenu": {
+      "camp": "camp-rouge",
+      "a1": {
+        "id": "ch04-scene-a1",
+        "classe": "scene scene--village-rouge",
+        "indexTexte": 0,
+        "fond": {
+          "src": "./assets/images/ch-04/village-rouge-a1-fond.webp",
+          "alt": "fond_village_rouge"
+        },
+        "habitants": {
+          "src": "./assets/images/ch-04/personnages-rouge-a1.webp",
+          "alt": "Deux habitants du village rouge",
+          "classe": "personnages-rouge",
+          "width": 100,
+          "height": 100
+        }
+      },
+      "a2": {
+        "id": "ch04-scene-a2",
+        "classe": "scene scene--attaque-village",
+        "indexTexte": 1,
+        "fond": {
+          "src": "./assets/images/ch-04/village-rouge-a2-fond.webp",
+          "alt": "village rouge",
+          "width": 1276,
+          "height": 717
+        },
+        "mere": {
+          "src": "./assets/images/ch-04/mere-personnage-rouge-a2.webp",
+          "alt": "La mère du village rouge",
+          "width": 1080,
+          "height": 1080
+        },
+        "enfant": {
+          "src": "./assets/images/ch-04/enfant-rouge-a2.webp",
+          "alt": "L'enfant qui rejoint sa mère",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "a3": {
+        "id": "ch04-scene-a3",
+        "classe": "scene scene--depart-du-fils",
+        "indexTexte": 2,
+        "fond": {
+          "src": "./assets/images/ch-04/village-rouge-a3-fond.webp",
+          "alt": "ruelle du village rouge",
+          "width": 1080,
+          "height": 1080
+        },
+        "famille": {
+          "src": "./assets/images/ch-04/petite-famille-rouge.webp",
+          "alt": "la famille du village rouge",
+          "width": 1080,
+          "height": 1080
+        },
+        "guerrier": {
+          "src": "./assets/images/ch-04/guerrier-passant-rouge-a3.webp",
+          "alt": "l'hero à l'épée",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "a4": {
+        "id": "ch04-scene-a4",
+        "classe": "scene scene--doute-du-fils",
+        "indexTexte": 3,
+        "guerrier": {
+          "src": "./assets/images/ch-04/guerrier-triste-a4.webp",
+          "alt": "l'hero douteux",
+          "width": 1080,
+          "height": 1080
+        },
+        "fond": {
+          "src": "./assets/images/ch-04/fond-sombre-a4.webp",
+          "alt": "fond",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "b1": {
+        "id": "ch04-scene-b1",
+        "classe": "scene scene--adieux",
+        "indexTexte": 4,
+        "fils": {
+          "src": "./assets/images/ch-04/guerrier-rouge-quitte-b1.webp",
+          "alt": "Fils partant",
+          "width": 1080,
+          "height": 1080
+        },
+        "mere": {
+          "src": "./assets/images/ch-04/mere-rouge-pleure-b1.webp",
+          "alt": "Mère qui pleure",
+          "width": 1080,
+          "height": 1080
+        },
+        "fond": {
+          "src": "./assets/images/ch-04/maison-b1.webp",
+          "alt": "Maison",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "b3": {
+        "id": "ch04-scene-b3",
+        "classe": "scene scene--lettre-armee",
+        "indexTexte": 5,
+        "lettre": {
+          "src": "./assets/images/ch-04/lettre-b3.webp",
+          "alt": "Lettre de l'armée",
+          "width": 1080,
+          "height": 1080
+        },
+        "fond": {
+          "src": "./assets/images/ch-04/maison-b1.webp",
+          "alt": "Maison des rouges",
+          "width": 1080,
+          "height": 1080
+        }
+      }
+    }
+  },
+  {
+    "id": "chapitre-5",
+    "numero": 5,
+    "titre": "Le prix de la guerre",
+    "responsable": "Rada",
+    "texte": [
+      "Sous la montagne, le jeune soldat croisa l’elfe bleu. Tous deux sortirent leur épée.",
+      "Le soldat rouge fut touché. Il s’appuya contre la roche et essaya de se remettre debout. Son épée lui glissa des mains.",
+      "Une goutte de sang tomba sur la lame blanche. L’elfe baissa son épée. Dans le silence de la grotte, il entendait le jeune homme chercher son souffle.",
+      "Quand le soldat cessa de respirer, l’elfe resta un moment près de lui. Puis il reprit seul le chemin du village."
+    ],
+    "contenu": {
+      "camp": "camp-rouge",
+      "a1": {
+        "id": "ch05-scene-a1",
+        "classe": "scene scene--rencontre-finale",
+        "indexTexte": 0,
+        "fond": {
+          "src": "./assets/images/ch-05/fond-bleu-grotte-a1.webp",
+          "alt": "",
+          "width": 1080,
+          "height": 1080
+        },
+        "guerrier": {
+          "src": "./assets/images/ch-05/guerrier-touge-dos-a1.webp",
+          "alt": "Guerrier rouge a terre",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "a2": {
+        "id": "ch05-scene-a2",
+        "classe": "scene scene--blessure",
+        "indexTexte": 1,
+        "fond": {
+          "src": "./assets/images/ch-05/grotte-bleu-couloir-a2.webp",
+          "alt": "Grotte bleue",
+          "width": 1080,
+          "height": 1080
+        },
+        "guerrier": {
+          "src": "./assets/images/ch-05/guerrier-saignant-a2.webp",
+          "alt": "Guerrier saignant",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "b1": {
+        "id": "ch05-scene-b1",
+        "classe": "scene scene--sang-sur-epee",
+        "indexTexte": 2,
+        "sol": {
+          "src": "./assets/images/ch-05/plancher-b1.webp",
+          "alt": "Plancher de la grotte",
+          "width": 1080,
+          "height": 1080
+        },
+        "epee": {
+          "src": "./assets/images/ch-05/epee-terre.webp",
+          "alt": "Épée au sol",
+          "width": 1080,
+          "height": 1080
+        },
+        "elfe": {
+          "src": "./assets/images/ch-05/lutin-transparent-b1.webp",
+          "alt": "Lutin transparent",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "b2": {
+        "id": "ch05-scene-b2",
+        "classe": "scene scene--mort-du-fils",
+        "indexTexte": 3,
+        "fond": {
+          "src": "./assets/images/ch-05/fond-grotte-b2.webp",
+          "alt": "Fond de la grotte",
+          "width": 1080,
+          "height": 1080
+        },
+        "guerrier": {
+          "src": "./assets/images/ch-05/guerrier-rouge-mort.webp",
+          "alt": "Guerrier rouge mort",
+          "width": 1080,
+          "height": 1080
+        },
+        "elfe": {
+          "src": "./assets/images/ch-05/lutin-part-b2.webp",
+          "alt": "Lutin partant",
+          "width": 1080,
+          "height": 1080
+        }
+      }
+    }
+  },
+  {
+    "id": "chapitre-6",
+    "numero": 6,
+    "titre": "Le troisième regard",
+    "responsable": "Rada",
+    "texte": [
+      "Dans la vallée, les deux camps se battaient encore entre les maisons en flammes. Des deux côtés, il y avait des gens qui attendaient que quelqu’un rentre.",
+      "Sur la crête, trois silhouettes mauves regardaient la vallée. La neige tombait aussi sur leurs épaules. En bas, personne ne les avait encore vues."
+    ],
+    "contenu": {
+      "camp": "camp-mauve",
+      "a1": {
+        "id": "ch06-scene-a1",
+        "classe": "scene scene--bataille-finale",
+        "indexTexte": 0,
+        "fond": {
+          "src": "./assets/images/ch-06/village-brulant-a1.webp",
+          "alt": "Village brûlé",
+          "width": 1080,
+          "height": 1080
+        },
+        "foule": {
+          "src": "./assets/images/ch-06/foule-guerre-a1.webp",
+          "alt": "Foule en guerre",
+          "width": 1080,
+          "height": 1080
+        },
+        "ennemiRouge": {
+          "src": "./assets/images/ch-06/ennemi-rouge-attack-a1.webp",
+          "alt": "Ennemi rouge attaquant",
+          "width": 1080,
+          "height": 1080
+        },
+        "ennemiBleu": {
+          "src": "./assets/images/ch-06/ennemi-bleu-attack-a1.webp",
+          "alt": "Ennemi bleu attaquant",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "a2": {
+        "id": "ch06-scene-a2",
+        "classe": "scene scene--montagnes-mauves",
+        "indexTexte": null,
+        "fond": {
+          "src": "./assets/images/ch-06/foret-bleu-a2.webp",
+          "alt": "Forêt bleue",
+          "width": 1080,
+          "height": 1080
+        },
+        "silhouettes": {
+          "src": "./assets/images/ch-06/points-mauves-a2.webp",
+          "alt": "Points mauves",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "a3": {
+        "id": "ch06-scene-a3",
+        "classe": "scene scene--montagnes-mauves",
+        "indexTexte": null,
+        "fond": {
+          "src": "./assets/images/ch-06/foret-bleu-a2.webp",
+          "alt": "Forêt bleue",
+          "width": 1080,
+          "height": 1080
+        },
+        "silhouettes": {
+          "src": "./assets/images/ch-06/plan-rapprocher-a3.webp",
+          "alt": "Plan rapproché",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "a4": {
+        "id": "ch06-scene-a4",
+        "classe": "scene scene--revelation-mauve",
+        "indexTexte": 1,
+        "fond": {
+          "src": "./assets/images/ch-06/fond-bleu-suspence.webp",
+          "alt": "Fond bleu de suspense",
+          "width": 1080,
+          "height": 1080
+        },
+        "ombre": {
+          "src": "./assets/images/ch-06/les-mauves.webp",
+          "alt": "les mauves au fond",
+          "width": 1080,
+          "height": 1080
+        },
+        "silhouettes": {
+          "src": "./assets/images/ch-06/les-mauves.webp",
+          "alt": "les mauves en avant-plan",
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "dataviz": {
+        "id": "dataviz",
+        "titre": "Forcés de partir",
+        "introduction": "Réfugiés sous mandat du HCR, par pays d’origine. 2025 · en millions.",
+        "annee": 2025,
+        "api": "https://api.worldbank.org/v2/country/AFG;MMR;SDN;UKR/indicator/SM.POP.RHCR.EO?date=2025&format=json&per_page=20",
+        "source": {
+          "nom": "Banque mondiale / HCR",
+          "url": "https://data.worldbank.org/indicator/SM.POP.RHCR.EO"
+        },
+        "pays": [
+          {
+            "code": "AFG",
+            "nom": "Afghanistan",
+            "secours": 2671560,
+            "valeurInitiale": "—"
+          },
+          {
+            "code": "MMR",
+            "nom": "Myanmar",
+            "secours": 1524378,
+            "valeurInitiale": "—"
+          },
+          {
+            "code": "SDN",
+            "nom": "Soudan",
+            "secours": 2820737,
+            "valeurInitiale": "—"
+          },
+          {
+            "code": "UKR",
+            "nom": "Ukraine",
+            "secours": 5224131,
+            "valeurInitiale": "—"
+          }
+        ],
+        "statutAttente": "Données en attente.",
+        "statutChargement": "Chargement…",
+        "statutHorsLigne": "Hors ligne."
+      }
     }
   }
 ]
