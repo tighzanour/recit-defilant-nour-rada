@@ -1,5 +1,109 @@
 // chapitre 2
-export function animate(section) {
+export function createMedia(chapter) {
+  return `
+        <!-- ch-02, scene A -->
+        <div id="ch02-scene-a" class="scene">
+          <div id="${chapter.contenu.a1.id}" class="${chapter.contenu.a1.classe}">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="${chapter.contenu.a1.fond.classe}" src="${chapter.contenu.a1.fond.src}" width="${chapter.contenu.a1.fond.width}" height="${chapter.contenu.a1.fond.height}" alt="${chapter.contenu.a1.fond.alt}" />
+            </div>
+            <div class="scene__elements">
+              <img
+                class="${chapter.contenu.a1.duel.classe}"
+                src="${chapter.contenu.a1.duel.src}"
+                width="${chapter.contenu.a1.duel.width}"
+                height="${chapter.contenu.a1.duel.height}"
+                alt="${chapter.contenu.a1.duel.alt}"
+              />
+              <img
+                class="${chapter.contenu.a1.duelMobile.classe}"
+                src="${chapter.contenu.a1.duelMobile.src}"
+                width="${chapter.contenu.a1.duelMobile.width}"
+                height="${chapter.contenu.a1.duelMobile.height}"
+                alt="${chapter.contenu.a1.duelMobile.alt}"
+              />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.a1.indexTexte]}</p>
+            </div>
+          </div>
+
+          <div id="${chapter.contenu.a2.id}" class="${chapter.contenu.a2.classe}">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="${chapter.contenu.a2.fond.classe}" src="${chapter.contenu.a2.fond.src}" width="${chapter.contenu.a2.fond.width}" height="${chapter.contenu.a2.fond.height}" alt="${chapter.contenu.a2.fond.alt}" />
+            </div>
+            <div class="scene__elements">
+              <img
+                class="${chapter.contenu.a2.demon.classe}"
+                src="${chapter.contenu.a2.demon.src}"
+                width="${chapter.contenu.a2.demon.width}"
+                height="${chapter.contenu.a2.demon.height}"
+                alt="${chapter.contenu.a2.demon.alt}"
+              />
+              <img
+                class="${chapter.contenu.a2.villageois.classe}"
+                src="${chapter.contenu.a2.villageois.src}"
+                width="${chapter.contenu.a2.villageois.width}"
+                height="${chapter.contenu.a2.villageois.height}"
+                alt="${chapter.contenu.a2.villageois.alt}"
+              />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.a2.indexTexte]}</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ch-02, scene B -->
+        <div id="ch02-scene-b" class="scene">
+          <div id="${chapter.contenu.b1.id}" class="${chapter.contenu.b1.classe}">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="${chapter.contenu.b1.fond.classe}" src="${chapter.contenu.b1.fond.src}" width="${chapter.contenu.b1.fond.width}" height="${chapter.contenu.b1.fond.height}" alt="${chapter.contenu.b1.fond.alt}" />
+            </div>
+            <div class="scene__elements">
+              <img
+                class="${chapter.contenu.b1.villageois.classe}"
+                src="${chapter.contenu.b1.villageois.src}"
+                width="${chapter.contenu.b1.villageois.width}"
+                height="${chapter.contenu.b1.villageois.height}"
+                alt="${chapter.contenu.b1.villageois.alt}"
+              />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.b1.indexTexte]}</p>
+            </div>
+          </div>
+
+          <div id="${chapter.contenu.b2.id}" class="${chapter.contenu.b2.classe}">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="${chapter.contenu.b2.fumeeHaut.classe}" src="${chapter.contenu.b2.fumeeHaut.src}" width="${chapter.contenu.b2.fumeeHaut.width}" height="${chapter.contenu.b2.fumeeHaut.height}" alt="${chapter.contenu.b2.fumeeHaut.alt}" />
+              <img class="${chapter.contenu.b2.fumeeBas.classe}" src="${chapter.contenu.b2.fumeeBas.src}" width="${chapter.contenu.b2.fumeeBas.width}" height="${chapter.contenu.b2.fumeeBas.height}" alt="${chapter.contenu.b2.fumeeBas.alt}" />
+            </div>
+            <div class="scene__elements">
+              <img
+                class="${chapter.contenu.b2.elfe.classe}"
+                src="${chapter.contenu.b2.elfe.src}"
+                width="${chapter.contenu.b2.elfe.width}"
+                height="${chapter.contenu.b2.elfe.height}"
+                alt="${chapter.contenu.b2.elfe.alt}"
+              />
+              <img
+                class="${chapter.contenu.b2.demon.classe}"
+                src="${chapter.contenu.b2.demon.src}"
+                width="${chapter.contenu.b2.demon.width}"
+                height="${chapter.contenu.b2.demon.height}"
+                alt="${chapter.contenu.b2.demon.alt}"
+              />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.b2.indexTexte]}</p>
+            </div>
+          </div>
+        </div>
+      `;
+}
+
+export function animate(section, chapter) {
   // ch-02, scene A
   const sceneA = section.querySelector("#ch02-scene-a");
   const etapeA1 = sceneA.querySelector("#ch02-scene-a1");

@@ -10,21 +10,52 @@ import { createProgressBar } from "./progression.js";
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 const chapterModules = [ch01, ch02, ch03];
-const sections = document.querySelectorAll(".chapitre");
 
-sections.forEach((section, index) => {
-  const chapterModule = chapterModules[index];
+async function loadChapters() {
+  const response = await fetch("data/data.json");
 
-  if (chapterModule) {
-    chapterModule.animate(section);
+  if (!response.ok) {
+    throw new Error("Impossible de charger les chapitres.");
   }
+
+  return await response.json();
+}
+
+function createChapter(chapter, chapterModule) {
+  return `
+    <section id="${chapter.id}" class="chapitre ${chapter.contenu.camp}" data-chapitre="${chapter.numero}">
+      <h2 class="titre" hidden>${chapter.titre}</h2>
+      ${chapterModule.createMedia(chapter)}
+    </section>
+  `;
+}
+
+async function init() {
+  const chapters = await loadChapters();
+  const recit = document.querySelector("#chapitres-nour");
+
+  recit.innerHTML = chapterModules
+    .map((chapterModule, index) => createChapter(chapters[index], chapterModule))
+    .join("");
+
+  await document.fonts.ready;
+
+  chapterModules.forEach((chapterModule, index) => {
+    const chapter = chapters[index];
+    const section = document.getElementById(chapter.id);
+    chapterModule.animate(section, chapter);
+  });
+
+  ch04.animerTexte(document.querySelector("#chapitre-4"));
+  ch05.animerTexte(document.querySelector("#chapitre-5"));
+  ch06.animerTexte(document.querySelector("#chapitre-6"));
+
+  ch06.initDataviz(document.querySelector("#dataviz"));
+
+  ScrollTrigger.refresh();
+  createProgressBar();
+}
+
+init().catch((erreur) => {
+  console.error(erreur);
 });
-
-ch04.animerTexte(document.querySelector("#chapitre-4"));
-ch05.animerTexte(document.querySelector("#chapitre-5"));
-ch06.animerTexte(document.querySelector("#chapitre-6"));
-
-ch06.initDataviz(document.querySelector("#dataviz"));
-
-ScrollTrigger.refresh();
-createProgressBar();
