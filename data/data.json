@@ -428,7 +428,9 @@
         "indexTexte": 0,
         "fond": {
           "src": "./assets/images/ch-04/village-rouge-a1-fond.webp",
-          "alt": "fond_village_rouge"
+          "alt": "fond_village_rouge",
+          "width": 1672,
+          "height": 941
         },
         "habitants": {
           "src": "./assets/images/ch-04/personnages-rouge-a1.webp",

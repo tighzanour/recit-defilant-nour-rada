@@ -10,7 +10,7 @@ import { createProgressBar } from "./progression.js";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
-const chapterModules = [ch01, ch02, ch03];
+const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
 async function loadChapters() {
   const response = await fetch("data/data.json");
@@ -33,7 +33,7 @@ function createChapter(chapter, chapterModule) {
 
 async function init() {
   const chapters = await loadChapters();
-  const recit = document.querySelector("#chapitres-nour");
+  const recit = document.querySelector("#chapitres");
 
   recit.innerHTML = chapterModules
     .map((chapterModule, index) => createChapter(chapters[index], chapterModule))
@@ -46,10 +46,6 @@ async function init() {
     const section = document.getElementById(chapter.id);
     chapterModule.animate(section, chapter);
   });
-
-  ch04.animerTexte(document.querySelector("#chapitre-4"));
-  ch05.animerTexte(document.querySelector("#chapitre-5"));
-  ch06.animerTexte(document.querySelector("#chapitre-6"));
 
   ch06.initDataviz(document.querySelector("#dataviz"));
 
