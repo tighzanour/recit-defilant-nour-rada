@@ -1,18 +1,30 @@
-const navigation = Vue.createApp({
+export function createNavigation(chapters) {
+  return Vue.createApp({
+    data() {
+      return {
+        chapitreActif: chapters[0].id,
+        chapitres: chapters.map((chapter) => ({
+          id: chapter.id,
+          nom: "Chapitre " + chapter.numero,
+        })),
+      };
+    },
+    mounted() {
+      const options = {
+        rootMargin: "-40% 0px -40% 0px",
+      };
 
-  data() {
-    return {
-      chapitres: [
-        { id: "chapitre-1", nom: "Chapitre 1" },
-        { id: "chapitre-2", nom: "Chapitre 2" },
-        { id: "chapitre-3", nom: "Chapitre 3" },
-        { id: "chapitre-4", nom: "Chapitre 4" },
-        { id: "chapitre-5", nom: "Chapitre 5" },
-        { id: "chapitre-6", nom: "Chapitre 6" }
-      ]
-    };
-  }
+      const observateur = new IntersectionObserver((elements) => {
+        elements.forEach((element) => {
+          if (element.isIntersecting) {
+            this.chapitreActif = element.target.id;
+          }
+        });
+      }, options);
 
-});
-
-navigation.mount("#navigation-chapitres");
+      document.querySelectorAll(".chapitre").forEach((chapitre) => {
+        observateur.observe(chapitre);
+      });
+    },
+  }).mount("#navigation-chapitres");
+}

@@ -13,14 +13,17 @@
   </head>
 
   <body>
-    <nav id="navigation-chapitres" aria-label="Navigation des chapitres">
+    <nav id="navigation-chapitres" aria-label="Navigation des chapitres" v-cloak>
       <div class="navigation-titre">HISTOIRE</div>
-      <a href="#chapitre-1" class="navigation-lien">Chapitre 1</a>
-      <a href="#chapitre-2" class="navigation-lien">Chapitre 2</a>
-      <a href="#chapitre-3" class="navigation-lien">Chapitre 3</a>
-      <a href="#chapitre-4" class="navigation-lien">Chapitre 4</a>
-      <a href="#chapitre-5" class="navigation-lien">Chapitre 5</a>
-      <a href="#chapitre-6" class="navigation-lien">Chapitre 6</a>
+      <a
+        v-for="chapitre in chapitres"
+        :key="chapitre.id"
+        :href="'#' + chapitre.id"
+        class="navigation-lien"
+        :class="{ actif: chapitreActif === chapitre.id }"
+      >
+        {{ chapitre.nom }}
+      </a>
     </nav>
     <main id="recit">
       <section id="hero" class="hero">
