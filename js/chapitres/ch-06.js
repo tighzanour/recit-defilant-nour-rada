@@ -1,4 +1,86 @@
-export function animerTexte(section) {
+export function createMedia(chapter) {
+  return `
+        <!-- SCÈNE A1 -->
+        <div id="${chapter.contenu.a1.id}" class="${chapter.contenu.a1.classe}">
+          <div class="scene-a1-pin">
+            <div class="scene-a1-camera">
+              <div class="scene__fond" aria-hidden="true">
+                <img src="${chapter.contenu.a1.fond.src}" alt="${chapter.contenu.a1.fond.alt}" width="${chapter.contenu.a1.fond.width}" height="${chapter.contenu.a1.fond.height}" />
+              </div>
+
+              <div class="scene__foule">
+                <img src="${chapter.contenu.a1.foule.src}" alt="${chapter.contenu.a1.foule.alt}" width="${chapter.contenu.a1.foule.width}" height="${chapter.contenu.a1.foule.height}" />
+              </div>
+
+              <div class="scene__ennemi-rouge">
+                <img src="${chapter.contenu.a1.ennemiRouge.src}" alt="${chapter.contenu.a1.ennemiRouge.alt}" width="${chapter.contenu.a1.ennemiRouge.width}" height="${chapter.contenu.a1.ennemiRouge.height}" />
+              </div>
+
+              <div class="scene__ennemi-bleu">
+                <img src="${chapter.contenu.a1.ennemiBleu.src}" alt="${chapter.contenu.a1.ennemiBleu.alt}" width="${chapter.contenu.a1.ennemiBleu.width}" height="${chapter.contenu.a1.ennemiBleu.height}" />
+              </div>
+            </div>
+
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.a1.indexTexte]}</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCÈNE A2 -->
+        <div id="${chapter.contenu.a2.id}" class="${chapter.contenu.a2.classe}">
+          <div class="scene-a2-pin">
+            <div class="scene-a2-camera">
+              <div class="scene__fond" aria-hidden="true">
+                <img src="${chapter.contenu.a2.fond.src}" alt="${chapter.contenu.a2.fond.alt}" width="${chapter.contenu.a2.fond.width}" height="${chapter.contenu.a2.fond.height}" />
+              </div>
+
+              <div class="scene__elements">
+                <img src="${chapter.contenu.a2.silhouettes.src}" alt="${chapter.contenu.a2.silhouettes.alt}" width="${chapter.contenu.a2.silhouettes.width}" height="${chapter.contenu.a2.silhouettes.height}" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCÈNE A3 -->
+        <div id="${chapter.contenu.a3.id}" class="${chapter.contenu.a3.classe}">
+          <div class="scene-a3-pin">
+            <div class="scene-a3-camera">
+              <div class="scene__fond" aria-hidden="true">
+                <img src="${chapter.contenu.a3.fond.src}" alt="${chapter.contenu.a3.fond.alt}" width="${chapter.contenu.a3.fond.width}" height="${chapter.contenu.a3.fond.height}" />
+              </div>
+
+              <div class="scene__elements">
+                <img src="${chapter.contenu.a3.silhouettes.src}" alt="${chapter.contenu.a3.silhouettes.alt}" width="${chapter.contenu.a3.silhouettes.width}" height="${chapter.contenu.a3.silhouettes.height}" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCÈNE A4 -->
+        <div id="${chapter.contenu.a4.id}" class="${chapter.contenu.a4.classe}">
+          <div class="scene-a4-pin">
+            <div class="scene__decor" aria-hidden="true">
+              <img src="${chapter.contenu.a4.fond.src}" alt="${chapter.contenu.a4.fond.alt}" width="${chapter.contenu.a4.fond.width}" height="${chapter.contenu.a4.fond.height}" />
+            </div>
+
+            <div class="scene__ombre" aria-hidden="true">
+              <img src="${chapter.contenu.a4.ombre.src}" alt="${chapter.contenu.a4.ombre.alt}" width="${chapter.contenu.a4.ombre.width}" height="${chapter.contenu.a4.ombre.height}" />
+            </div>
+
+            <div class="scene__elements">
+              <img src="${chapter.contenu.a4.silhouettes.src}" alt="${chapter.contenu.a4.silhouettes.alt}" width="${chapter.contenu.a4.silhouettes.width}" height="${chapter.contenu.a4.silhouettes.height}" />
+            </div>
+
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.a4.indexTexte]}</p>
+            </div>
+          </div>
+        </div>
+      `;
+}
+
+export function animate(section, chapter) {
   if (!section) return;
 
   const mm = gsap.matchMedia();
