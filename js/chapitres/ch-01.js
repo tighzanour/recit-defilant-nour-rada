@@ -4,7 +4,7 @@ export function createMedia(chapter) {
         <!-- ch-01, scene A -->
         <div id="ch01-scene-a" class="scene">
           <div id="${chapter.contenu.a1.id}" class="${chapter.contenu.a1.classe}">
-            <div class="scene__decor" aria-hidden="true">
+            <div class="scene__decor">
               <img class="${chapter.contenu.a1.fond.classe}" src="${chapter.contenu.a1.fond.src}" width="${chapter.contenu.a1.fond.width}" height="${chapter.contenu.a1.fond.height}" alt="${chapter.contenu.a1.fond.alt}" />
             </div>
 
@@ -14,7 +14,7 @@ export function createMedia(chapter) {
           </div>
 
           <div id="${chapter.contenu.a2.id}" class="${chapter.contenu.a2.classe}">
-            <div class="scene__decor" aria-hidden="true">
+            <div class="scene__decor">
               <img class="${chapter.contenu.a2.fond.classe}" src="${chapter.contenu.a2.fond.src}" width="${chapter.contenu.a2.fond.width}" height="${chapter.contenu.a2.fond.height}" alt="${chapter.contenu.a2.fond.alt}" />
               <div class="scene__neige">
                 <img class="${chapter.contenu.a2.neige.classe}" src="${chapter.contenu.a2.neige.src}" width="${chapter.contenu.a2.neige.width}" height="${chapter.contenu.a2.neige.height}" alt="${chapter.contenu.a2.neige.alt}" />
@@ -30,7 +30,7 @@ export function createMedia(chapter) {
         <!-- ch-01, scene B -->
         <div id="ch01-scene-b" class="scene">
           <div id="${chapter.contenu.b1.id}" class="${chapter.contenu.b1.classe}">
-            <div class="scene__decor" aria-hidden="true">
+            <div class="scene__decor">
               <img class="${chapter.contenu.b1.fondLointain.classe}" src="${chapter.contenu.b1.fondLointain.src}" width="${chapter.contenu.b1.fondLointain.width}" height="${chapter.contenu.b1.fondLointain.height}" alt="${chapter.contenu.b1.fondLointain.alt}" />
               <img class="${chapter.contenu.b1.fond.classe}" src="${chapter.contenu.b1.fond.src}" width="${chapter.contenu.b1.fond.width}" height="${chapter.contenu.b1.fond.height}" alt="${chapter.contenu.b1.fond.alt}" />
             </div>
@@ -54,7 +54,7 @@ export function createMedia(chapter) {
             </div>
             <div class="scene__elements">
               <img class="${chapter.contenu.b2.pere.classe}" src="${chapter.contenu.b2.pere.src}" width="${chapter.contenu.b2.pere.width}" height="${chapter.contenu.b2.pere.height}" alt="${chapter.contenu.b2.pere.alt}" />
-              <div class="scene-b2__enfant">
+              <div class="scene-b2__enfant" role="img" aria-label="${chapter.contenu.b2.enfantDescription}">
                 <img
                   class="${chapter.contenu.b2.enfantPomme.classe}"
                   src="${chapter.contenu.b2.enfantPomme.src}"
@@ -75,14 +75,14 @@ export function createMedia(chapter) {
         <!-- ch-01, scene C -->
         <div id="ch01-scene-c" class="scene">
           <div id="${chapter.contenu.c1.id}" class="${chapter.contenu.c1.classe}">
-            <div class="scene__decor" aria-hidden="true">
+            <div class="scene__decor">
               <img class="${chapter.contenu.c1.fond.classe}" src="${chapter.contenu.c1.fond.src}" width="${chapter.contenu.c1.fond.width}" height="${chapter.contenu.c1.fond.height}" alt="${chapter.contenu.c1.fond.alt}" />
             </div>
             <div class="scene__elements" aria-hidden="true"></div>
           </div>
 
           <div id="${chapter.contenu.c2.id}" class="${chapter.contenu.c2.classe}">
-            <div class="scene__decor" aria-hidden="true">
+            <div class="scene__decor">
               <img class="${chapter.contenu.c2.fond.classe}" src="${chapter.contenu.c2.fond.src}" width="${chapter.contenu.c2.fond.width}" height="${chapter.contenu.c2.fond.height}" alt="${chapter.contenu.c2.fond.alt}" />
             </div>
             <div class="scene__elements">
@@ -133,7 +133,7 @@ export function animate(section, chapter) {
 
   const mm = gsap.matchMedia();
 
-  mm.add("(prefers-reduced-motion: no-preference)", () => {
+  mm.add("(min-width: 769px) and (prefers-reduced-motion: no-preference)", () => {
     gsap.set([etapeA2, etapeB2, etapeC2], {
       position: "absolute",
       top: 0,
