@@ -1,5 +1,103 @@
 // chapitre 3
-export function animate(section) {
+export function createMedia(chapter) {
+  return `
+        <!-- ch-03, scene A -->
+        <div id="ch03-scene-a" class="scene">
+          <div id="${chapter.contenu.a1.id}" class="${chapter.contenu.a1.classe}">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="${chapter.contenu.a1.fond.classe}" src="${chapter.contenu.a1.fond.src}" width="${chapter.contenu.a1.fond.width}" height="${chapter.contenu.a1.fond.height}" alt="${chapter.contenu.a1.fond.alt}" />
+            </div>
+            <div class="scene__elements">
+              <img
+                class="${chapter.contenu.a1.demon.classe}"
+                src="${chapter.contenu.a1.demon.src}"
+                width="${chapter.contenu.a1.demon.width}"
+                height="${chapter.contenu.a1.demon.height}"
+                alt="${chapter.contenu.a1.demon.alt}"
+              />
+              <img class="${chapter.contenu.a1.elfe.classe}" src="${chapter.contenu.a1.elfe.src}" width="${chapter.contenu.a1.elfe.width}" height="${chapter.contenu.a1.elfe.height}" alt="${chapter.contenu.a1.elfe.alt}" />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.a1.indexTexte]}</p>
+            </div>
+          </div>
+
+          <div id="${chapter.contenu.a2.id}" class="${chapter.contenu.a2.classe}">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="${chapter.contenu.a2.fond.classe}" src="${chapter.contenu.a2.fond.src}" width="${chapter.contenu.a2.fond.width}" height="${chapter.contenu.a2.fond.height}" alt="${chapter.contenu.a2.fond.alt}" />
+            </div>
+            <div class="scene__elements">
+              <img
+                class="${chapter.contenu.a2.prisonniers.classe}"
+                src="${chapter.contenu.a2.prisonniers.src}"
+                width="${chapter.contenu.a2.prisonniers.width}"
+                height="${chapter.contenu.a2.prisonniers.height}"
+                alt="${chapter.contenu.a2.prisonniers.alt}"
+              />
+              <div class="scene-a2__elfe" role="img" aria-label="L’elfe bleu indique la gauche aux prisonniers.">
+                <img class="${chapter.contenu.a2.elfeGeste.classe}" src="${chapter.contenu.a2.elfeGeste.src}" width="${chapter.contenu.a2.elfeGeste.width}" height="${chapter.contenu.a2.elfeGeste.height}" alt="${chapter.contenu.a2.elfeGeste.alt}" />
+                <img class="${chapter.contenu.a2.elfeAttente.classe}" src="${chapter.contenu.a2.elfeAttente.src}" width="${chapter.contenu.a2.elfeAttente.width}" height="${chapter.contenu.a2.elfeAttente.height}" alt="${chapter.contenu.a2.elfeAttente.alt}" />
+              </div>
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.a2.indexTexte]}</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ch-03, scene B -->
+        <div id="ch03-scene-b" class="scene">
+          <div id="${chapter.contenu.b1.id}" class="${chapter.contenu.b1.classe}">
+            <div class="scene-b1__plan">
+              <div class="scene__decor" aria-hidden="true">
+                <img class="${chapter.contenu.b1.fond.classe}" src="${chapter.contenu.b1.fond.src}" width="${chapter.contenu.b1.fond.width}" height="${chapter.contenu.b1.fond.height}" alt="${chapter.contenu.b1.fond.alt}" />
+                <img class="${chapter.contenu.b1.flammes.classe}" src="${chapter.contenu.b1.flammes.src}" width="${chapter.contenu.b1.flammes.width}" height="${chapter.contenu.b1.flammes.height}" alt="${chapter.contenu.b1.flammes.alt}" />
+                <img class="${chapter.contenu.b1.lune.classe}" src="${chapter.contenu.b1.lune.src}" width="${chapter.contenu.b1.lune.width}" height="${chapter.contenu.b1.lune.height}" alt="${chapter.contenu.b1.lune.alt}" />
+              </div>
+              <div class="scene__elements">
+                <img
+                  class="${chapter.contenu.b1.foule.classe}"
+                  src="${chapter.contenu.b1.foule.src}"
+                  width="${chapter.contenu.b1.foule.width}"
+                  height="${chapter.contenu.b1.foule.height}"
+                  alt="${chapter.contenu.b1.foule.alt}"
+                />
+              </div>
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.b1.indexTexte]}</p>
+            </div>
+          </div>
+
+          <div id="${chapter.contenu.b2.id}" class="${chapter.contenu.b2.classe}">
+            <div class="scene__decor" aria-hidden="true">
+              <img class="${chapter.contenu.b2.fond.classe}" src="${chapter.contenu.b2.fond.src}" width="${chapter.contenu.b2.fond.width}" height="${chapter.contenu.b2.fond.height}" alt="${chapter.contenu.b2.fond.alt}" />
+            </div>
+            <div class="scene__elements">
+              <img
+                class="${chapter.contenu.b2.foule.classe}"
+                src="${chapter.contenu.b2.foule.src}"
+                width="${chapter.contenu.b2.foule.width}"
+                height="${chapter.contenu.b2.foule.height}"
+                alt="${chapter.contenu.b2.foule.alt}"
+              />
+              <img
+                class="${chapter.contenu.b2.fouleMobile.classe}"
+                src="${chapter.contenu.b2.fouleMobile.src}"
+                width="${chapter.contenu.b2.fouleMobile.width}"
+                height="${chapter.contenu.b2.fouleMobile.height}"
+                alt="${chapter.contenu.b2.fouleMobile.alt}"
+              />
+            </div>
+            <div class="scene__contenu chapitre-contenu">
+              <p class="texte">${chapter.texte[chapter.contenu.b2.indexTexte]}</p>
+            </div>
+          </div>
+        </div>
+      `;
+}
+
+export function animate(section, chapter) {
   // ch-03, scene A
   const sceneA = section.querySelector("#ch03-scene-a");
   const etapeA1 = sceneA.querySelector("#ch03-scene-a1");
