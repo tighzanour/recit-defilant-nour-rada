@@ -65,6 +65,15 @@
   }
 }
 
+@media (max-width: 768px) {
+
+  .scene--rencontre-finale .scene__rouge_guerrier_a1 img {
+    width: 50vh;
+  }
+
+}
+
+
 
 
 @supports (animation-timeline: view()) {
@@ -188,7 +197,7 @@
 @media (max-width: 768px) {
 
   .scene--blessure .scene__guerrier-feu {
-    width: 70%;
+    width: 100%;
   }
 
 }
@@ -233,7 +242,7 @@
   position: absolute;
   width: 100vh;
   height: 100vh;
-  left: 75%;
+  left: 85%;
   top: 50%;
   transform: translate(-50%, -50%);
   z-index: 1;
@@ -249,7 +258,7 @@
 
 .scene--sang-sur-epee .scene__lutin {
   position: absolute;
-  left: 82%;
+  left: 62%;
   top: 76%;
   width: 60vh;
   z-index: 3;
@@ -274,7 +283,7 @@
 @keyframes deplacement-lutin-epee {
 
   0% {
-    left: 92%;
+    left: 95%;
     top: 76%;
     opacity: 0;
     transform: translate(-50%, -50%) scale(1);
@@ -285,7 +294,7 @@
   }
 
   100% {
-    left: 70%;
+    left: 83%;
     top: 40%;
     opacity: 1;
     transform: translate(-50%, -50%) scale(1.5);
@@ -313,12 +322,14 @@
 @media (max-width: 768px) {
 
   .scene--sang-sur-epee .scene__epee {
-    width: 100vw;
+    width: 130vw;
     height: 100vw;
+    bottom: 60px;
   }
 
   .scene--sang-sur-epee .scene__lutin {
     width: 75vw;
+    top: 10px;
   }
 
 }
@@ -450,7 +461,7 @@
   }
 
   .scene--mort-du-fils .scene__lutin-fuie {
-    width: 85%;
+    width: 105%;
     left: 25%;
   }
 
@@ -569,12 +580,13 @@
 
 @media (max-width: 768px) {
   #ch05-scene-b1 .chapitre-contenu {
-    right: 0;
-    padding: 0 8%;
+    text-align: justify;
+    text-align-last: left;
   }
 
   #ch05-scene-b1 .texte {
     padding: 8px 12px;
     background: rgba(12, 10, 32, 0.84);
+    font-size: 20px;
   }
 }
