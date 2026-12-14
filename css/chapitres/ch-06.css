@@ -160,13 +160,13 @@
   }
 
   .scene--bataille-finale .scene__ennemi-bleu {
-    width: 32vw;
-    left: 8%;
+    width: 92vw;
+    left: 10%;
   }
 
   .scene--bataille-finale .scene__ennemi-rouge {
-    width: 32vw;
-    right: 8%;
+    width: 92vw;
+    right: 10%;
   }
 }
 
@@ -224,8 +224,8 @@
   height: 330px;
   object-fit: cover;
   object-position: right;
-  margin-left: 600px;
-  margin-top: 144px;
+  margin-left: 800px;
+  margin-top: 110px;
   transform: rotate(-14deg);
 }
 
@@ -306,9 +306,33 @@
   height: 230px;
   object-fit: cover;
   object-position: right;
-  margin-left: 600px;
-  margin-top: 149px;
+  margin-left: 790px;
+  margin-top: 119px;
   transform: rotate(-14deg);
+}
+
+@media (max-width: 768px) {
+
+  .scene--montagnes-mauves .scene__elements img {
+  display: block;
+  width: 330px;
+  height: 330px;
+  object-fit: cover;
+  object-position: right;
+  margin-left: 100px;
+  margin-top: 250px;
+  transform: rotate(-14deg);
+}
+  #ch06-scene-a3 .scene__elements img {
+  display: block;
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  object-position: right;
+  margin-left: 150px;
+  margin-top: 260px;
+  transform: rotate(-14deg);
+}
 }
 
 @keyframes zoom-plan-a3 {
@@ -402,7 +426,7 @@
   height: 700px;
   object-fit: cover;
   object-position: center;
-  margin-left: 340px;
+  margin-left: 540px;
 }
 
 .scene--revelation-mauve .chapitre-contenu {
@@ -508,9 +532,13 @@
 @media (max-width: 768px) {
   .scene--revelation-mauve .scene__ombre img,
   .scene--revelation-mauve .scene__elements img {
-    object-fit: cover;
-    object-position: center;
+   display: block;
+  width: 500px;
+  height: 900px;
+
+  
   }
+ 
 }
 
 /* ==================================

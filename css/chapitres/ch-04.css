@@ -275,7 +275,7 @@
   position: absolute;
 
   right: 18%;
-  bottom: 3%;
+  top: 6%;
 
   width: 50%;
 
@@ -359,10 +359,16 @@
 @media (max-width: 768px) {
 
   .scene--depart-du-fils .scene__famille {
-    right: 5%;
-    bottom: 30%;
-    width: 100vw;
-  }
+  position: absolute;
+
+  top: 28%;
+
+  bottom: 30%;
+
+  width: 120%;
+
+  z-index: 2;
+}
 
   .scene--depart-du-fils .scene__hero {
     left: 24%;
