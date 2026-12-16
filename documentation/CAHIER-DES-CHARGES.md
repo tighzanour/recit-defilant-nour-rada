@@ -16,7 +16,7 @@ Notre réçit parle de la guerre, précisemment des similarités chez deux camps
 
 ## 2. Le storyboard
 
-[Le lien Figma]
+[storyboard](https://www.figma.com/design/ukPbzcwneeAA41fdFMrGVJ/Storyboard)
 
 Le récit commence en présentant le point de vue du premier camp, montrant des moments chaleureux et joyeux. Le point culminant est lorsque les personnages principaux des deux camps ennemis se rencontrent et se battent. La fin montre un troisième individu, issu d'un mélange des deux camps.
 
