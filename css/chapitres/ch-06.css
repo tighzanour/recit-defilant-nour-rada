@@ -1,14 +1,25 @@
-/*A1*/
+
+/* Je garde les placements originaux des éléments.
+   GSAP gère seulement le pin et les animations liées au défilement. */
+
+/* 
+   A1 
+ */
+
+/* A1 : la caméra et les deux ennemis avancent pendant le pin. */
+
+/* La scène contient l'espace nécessaire au pin GSAP. */
 .scene--bataille-finale {
   position: relative;
   display: block;
-  height: 300vh;
-  min-height: 300vh;
+  height: auto;
+  min-height: 100vh;
   overflow: visible;
 }
 
+/* Cadre de la scène A1. GSAP le garde à l'écran pendant l'animation. */
 .scene--bataille-finale .scene-a1-pin {
-  position: sticky;
+  position: relative;
   top: 0;
   width: 100%;
   height: 100vh;
@@ -16,6 +27,8 @@
   overflow: hidden;
 }
 
+/* Toute la scène de bataille est dans ce cadre.
+   GSAP gère le zoom et l'apparition de la caméra. */
 .scene--bataille-finale .scene-a1-camera {
   position: absolute;
   inset: 0;
@@ -27,12 +40,14 @@
   z-index: 0;
 }
 
+/* Fond de la bataille. */
 .scene--bataille-finale .scene__fond {
   position: absolute;
   inset: 0;
   z-index: 0;
 }
 
+/* L'image de fond remplit toute la scène. */
 .scene--bataille-finale .scene__fond img {
   display: block;
   width: 100%;
@@ -41,6 +56,7 @@
   object-position: center;
 }
 
+/* La foule reste au centre de l'image. */
 .scene--bataille-finale .scene__foule {
   position: absolute;
   left: 50%;
@@ -51,6 +67,7 @@
   z-index: 1;
 }
 
+/* L'image de la foule conserve ses proportions. */
 .scene--bataille-finale .scene__foule img {
   display: block;
   width: 100%;
@@ -58,6 +75,7 @@
   object-fit: contain;
 }
 
+/* Placement original de l’ennemi bleu. GSAP gère son déplacement. */
 .scene--bataille-finale .scene__ennemi-bleu {
   position: absolute;
   left: 17%;
@@ -66,12 +84,14 @@
   z-index: 2;
 }
 
+/* L'image de l'ennemi bleu garde ses proportions. */
 .scene--bataille-finale .scene__ennemi-bleu img {
   display: block;
   width: 100%;
   height: auto;
 }
 
+/* Placement original de l’ennemi rouge. GSAP gère son déplacement. */
 .scene--bataille-finale .scene__ennemi-rouge {
   position: absolute;
   right: 17%;
@@ -80,79 +100,20 @@
   z-index: 2;
 }
 
+/* L'image de l'ennemi rouge garde ses proportions. */
 .scene--bataille-finale .scene__ennemi-rouge img {
   display: block;
   width: 100%;
   height: auto;
 }
 
+/* Le texte reste devant les éléments de la bataille. */
 .scene--bataille-finale .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-@keyframes camera-bataille-a1 {
-  0% {
-    opacity: 0;
-    transform: scale(1);
-  }
-
-  12% {
-    opacity: 1;
-    transform: scale(1.03);
-  }
-
-  100% {
-    opacity: 1;
-    transform: scale(1.45);
-  }
-}
-
-@keyframes approche-bleu-a1 {
-  from {
-    left: 17%;
-  }
-
-  to {
-    left: 35%;
-  }
-}
-
-@keyframes approche-rouge-a1 {
-  from {
-    right: 17%;
-  }
-
-  to {
-    right: 35%;
-  }
-}
-
-@supports (animation-timeline: view()) {
-  .scene--bataille-finale {
-    view-timeline-name: --scene-a1-ch06;
-    view-timeline-axis: block;
-  }
-
-  .scene--bataille-finale .scene-a1-camera {
-    animation: camera-bataille-a1 linear both;
-    animation-timeline: --scene-a1-ch06;
-    animation-range: contain 0% contain 100%;
-  }
-
-  .scene--bataille-finale .scene__ennemi-bleu {
-    animation: approche-bleu-a1 linear both;
-    animation-timeline: --scene-a1-ch06;
-    animation-range: contain 0% contain 100%;
-  }
-
-  .scene--bataille-finale .scene__ennemi-rouge {
-    animation: approche-rouge-a1 linear both;
-    animation-timeline: --scene-a1-ch06;
-    animation-range: contain 0% contain 100%;
-  }
-}
-
+/* Ajustements de la foule et des ennemis sur mobile. */
 @media (max-width: 768px) {
   .scene--bataille-finale .scene__foule {
     width: 85vw;
@@ -170,18 +131,25 @@
   }
 }
 
-/*A2*/
 
+/*
+   A2 
+  */
+
+/* A2 : zoom sur les points mauves. */
+
+/* La scène contient l'espace nécessaire au pin GSAP. */
 .scene--montagnes-mauves {
   position: relative;
   display: block;
-  height: 300vh;
-  min-height: 300vh;
+  height: auto;
+  min-height: 100vh;
   overflow: visible;
 }
 
+/* Cadre de la scène A2 pendant le pin GSAP. */
 .scene--montagnes-mauves .scene-a2-pin {
-  position: sticky;
+  position: relative;
   top: 0;
   width: 100%;
   height: 100vh;
@@ -189,6 +157,8 @@
   overflow: hidden;
 }
 
+/* La caméra garde son point de zoom original.
+   GSAP gère le zoom pendant le défilement. */
 .scene--montagnes-mauves .scene-a2-camera {
   position: absolute;
   inset: 0;
@@ -198,12 +168,14 @@
   transform-origin: 66% 36%;
 }
 
+/* Fond de la scène A2. */
 .scene--montagnes-mauves .scene__fond {
   position: absolute;
   inset: 0;
   z-index: 0;
 }
 
+/* L'image de fond remplit toute la scène. */
 .scene--montagnes-mauves .scene__fond img {
   display: block;
   width: 100%;
@@ -212,12 +184,14 @@
   object-position: center;
 }
 
+/* Les points mauves sont placés au-dessus du fond. */
 .scene--montagnes-mauves .scene__elements {
   position: absolute;
   inset: 0;
   z-index: 1;
 }
 
+/* Placement original des points mauves. */
 .scene--montagnes-mauves .scene__elements img {
   display: block;
   width: 330px;
@@ -229,41 +203,25 @@
   transform: rotate(-14deg);
 }
 
-@keyframes zoom-points-mauves-a2 {
-  from {
-    transform: scale(1);
-  }
 
-  to {
-    transform: scale(1.2);
-  }
-}
+/*
+   A3 
+   */
 
-@supports (animation-timeline: view()) {
-  .scene--montagnes-mauves {
-    view-timeline-name: --scene-a2-ch06;
-    view-timeline-axis: block;
-  }
+/* A3 : zoom plus rapproché sur le plan. */
 
-  .scene--montagnes-mauves .scene-a2-camera {
-    animation: zoom-points-mauves-a2 linear both;
-    animation-timeline: --scene-a2-ch06;
-    animation-range: cover 25% cover 75%;
-  }
-}
-
-/*A3*/
-
+/* La scène contient l'espace nécessaire au pin GSAP. */
 #ch06-scene-a3 {
   position: relative;
   display: block;
-  height: 300vh;
-  min-height: 300vh;
+  height: auto;
+  min-height: 100vh;
   overflow: visible;
 }
 
+/* Cadre de la scène A3 pendant le pin GSAP. */
 #ch06-scene-a3 .scene-a3-pin {
-  position: sticky;
+  position: relative;
   top: 0;
   width: 100%;
   height: 100vh;
@@ -271,6 +229,8 @@
   overflow: hidden;
 }
 
+/* Caméra de la scène A3 : son point de zoom original est conservé.
+   GSAP gère le zoom pendant le défilement. */
 #ch06-scene-a3 .scene-a3-camera {
   position: absolute;
   inset: 0;
@@ -280,12 +240,14 @@
   transform-origin: 66% 36%;
 }
 
+/* Fond de la scène A3. */
 #ch06-scene-a3 .scene__fond {
   position: absolute;
   inset: 0;
   z-index: 0;
 }
 
+/* L'image de fond remplit toute la scène. */
 #ch06-scene-a3 .scene__fond img {
   display: block;
   width: 100%;
@@ -294,12 +256,14 @@
   object-position: center;
 }
 
+/* Les éléments du plan sont placés au-dessus du fond. */
 #ch06-scene-a3 .scene__elements {
   position: absolute;
   inset: 0;
   z-index: 1;
 }
 
+/* Placement original des silhouettes sur le plan. */
 #ch06-scene-a3 .scene__elements img {
   display: block;
   width: 230px;
@@ -311,8 +275,10 @@
   transform: rotate(-14deg);
 }
 
+/* Ajustements des points et des silhouettes sur mobile. */
 @media (max-width: 768px) {
 
+  /* Placement des points mauves sur mobile. */
   .scene--montagnes-mauves .scene__elements img {
   display: block;
   width: 330px;
@@ -323,6 +289,8 @@
   margin-top: 250px;
   transform: rotate(-14deg);
 }
+
+  /* Placement des silhouettes du plan sur mobile. */
   #ch06-scene-a3 .scene__elements img {
   display: block;
   width: 230px;
@@ -335,42 +303,26 @@
 }
 }
 
-@keyframes zoom-plan-a3 {
-  from {
-    transform: scale(1.2);
-  }
 
-  to {
-    transform: scale(2.5);
-  }
-}
+/* 
+   A4 
+  */
 
-@supports (animation-timeline: view()) {
-  #ch06-scene-a3 {
-    view-timeline-name: --scene-a3-ch06;
-    view-timeline-axis: block;
-  }
+/* A4 : révélation des silhouettes et de leur ombre. */
 
-  #ch06-scene-a3 .scene-a3-camera {
-    animation: zoom-plan-a3 linear both;
-    animation-timeline: --scene-a3-ch06;
-    animation-range: cover 25% cover 75%;
-  }
-}
-
-/*A4*/
-
+/* Fond noir derrière toute la scène. */
 .scene--revelation-mauve {
   position: relative;
   display: block;
-  height: 350vh;
-  min-height: 350vh;
+  height: auto;
+  min-height: 100vh;
   overflow: visible;
   background: #000000;
 }
 
+/* Cadre qui reste à l'écran pendant le pin GSAP. */
 .scene--revelation-mauve .scene-a4-pin {
-  position: sticky;
+  position: relative;
   top: 0;
   width: 100%;
   height: 100vh;
@@ -379,12 +331,14 @@
   background: #000000;
 }
 
+/* Fond bleu de la révélation. */
 .scene--revelation-mauve .scene__decor {
   position: absolute;
   inset: 0;
   z-index: 0;
 }
 
+/* L'image de fond remplit le cadre. */
 .scene--revelation-mauve .scene__decor img {
   display: block;
   width: 100%;
@@ -393,6 +347,7 @@
   object-position: center;
 }
 
+/* L’ombre commence en bas et remonte avec GSAP. */
 .scene--revelation-mauve .scene__ombre {
   position: absolute;
   inset: 0;
@@ -402,6 +357,7 @@
   pointer-events: none;
 }
 
+/* L'image de l'ombre est assombrie et floutée. */
 .scene--revelation-mauve .scene__ombre img {
   display: block;
   width: 100%;
@@ -411,6 +367,7 @@
   filter: brightness(0) blur(12px);
 }
 
+/* Les silhouettes commencent en bas et remontent avec GSAP. */
 .scene--revelation-mauve .scene__elements {
   position: absolute;
   inset: 0;
@@ -420,6 +377,7 @@
   pointer-events: none;
 }
 
+/* Placement original des silhouettes. */
 .scene--revelation-mauve .scene__elements img {
   display: block;
   width: 600px;
@@ -429,106 +387,13 @@
   margin-left: 540px;
 }
 
+/* Le texte reste devant les silhouettes et le décor. */
 .scene--revelation-mauve .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-@keyframes apparition-mauves-a4 {
-  0% {
-    opacity: 0;
-    transform: translateY(100%);
-  }
-
-  15% {
-    opacity: 1;
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes apparition-ombre-a4 {
-  0% {
-    opacity: 0;
-    transform: translateY(100%);
-  }
-
-  15% {
-    opacity: 0;
-  }
-
-  100% {
-    opacity: 0.9;
-    transform: translateY(0);
-  }
-}
-
-@keyframes fond-noir-a4 {
-  0% {
-    opacity: 1;
-  }
-
-  65% {
-    opacity: 1;
-  }
-
-  85% {
-    opacity: 0;
-  }
-
-  100% {
-    opacity: 0;
-  }
-}
-
-@keyframes fade-out-a4 {
-  0% {
-    opacity: 1;
-  }
-
-  88% {
-    opacity: 1;
-  }
-
-  100% {
-    opacity: 0;
-  }
-}
-
-@supports (animation-timeline: view()) {
-  .scene--revelation-mauve {
-    view-timeline-name: --scene-a4-ch06;
-    view-timeline-axis: block;
-  }
-
-  .scene--revelation-mauve .scene__elements {
-    animation: apparition-mauves-a4 linear both;
-    animation-timeline: --scene-a4-ch06;
-    animation-range: cover 20% cover 75%;
-  }
-
-  .scene--revelation-mauve .scene__ombre {
-    animation: apparition-ombre-a4 linear both;
-    animation-timeline: --scene-a4-ch06;
-    animation-range: cover 20% cover 75%;
-  }
-
-  .scene--revelation-mauve .scene__decor {
-    animation: fond-noir-a4 linear both;
-    animation-timeline: --scene-a4-ch06;
-    animation-range: cover 20% cover 85%;
-  }
-
-  .scene--revelation-mauve .scene-a4-pin {
-    animation: fade-out-a4 linear both;
-    animation-timeline: --scene-a4-ch06;
-    animation-range: cover 85% cover 100%;
-  }
-}
-
+/* Ajustement de la taille des silhouettes et de l'ombre sur mobile. */
 @media (max-width: 768px) {
   .scene--revelation-mauve .scene__ombre img,
   .scene--revelation-mauve .scene__elements img {
@@ -541,11 +406,12 @@
  
 }
 
-/* ==================================
-   CHAPITRE 6 — A1
-   TEXTE DE NARRATION
-   ================================== */
 
+/* 
+  A1
+   */
+
+/* Position du texte dans la scène A1. */
 #ch06-scene-a1 .chapitre-contenu {
   position: absolute;
   top: 15%;
@@ -557,6 +423,7 @@
   z-index: 10;
 }
 
+/* Style du paragraphe de narration. */
 #ch06-scene-a1 .texte {
   color: #ffffff;
   font-size: 4vh;
@@ -568,11 +435,12 @@
   text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.65);
 }
 
-/* ==================================
-   CHAPITRE 6 — A4
-   TEXTE DE NARRATION
-   ================================== */
 
+/*
+   A4
+   */
+
+/* Position du texte dans la scène A4. */
 #ch06-scene-a4 .chapitre-contenu {
   position: absolute;
   top: 6%;
@@ -584,6 +452,7 @@
   z-index: 10;
 }
 
+/* Style du paragraphe de narration. */
 #ch06-scene-a4 .texte {
   color: #ffffff;
   font-size: 4vh;
@@ -595,6 +464,12 @@
   text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.65);
 }
 
+
+/*
+   DATAVIZ
+   */
+
+/* Mise en page de la dataviz à la fin du chapitre. */
 .dataviz {
   padding: 80px 175px 80px 40px;
   overflow: visible;
@@ -603,6 +478,7 @@
   text-align: left;
 }
 
+/* Le contenu garde une largeur maximale pour faciliter la lecture. */
 .dataviz__contenu {
   width: 100%;
   max-width: 840px;
@@ -610,6 +486,7 @@
   text-shadow: none;
 }
 
+/* Titre principal de la dataviz. */
 .dataviz h2 {
   margin: 0 0 20px;
   font-size: clamp(28px, 4vw, 48px);
@@ -617,6 +494,7 @@
   letter-spacing: 1px;
 }
 
+/* Texte d'introduction de la dataviz. */
 .dataviz__intro {
   max-width: 540px;
   margin: 0 0 36px;
@@ -625,6 +503,7 @@
   line-height: 1.6;
 }
 
+/* Les statistiques sont affichées sur deux colonnes. */
 .dataviz__donnees {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -632,11 +511,13 @@
   margin: 0;
 }
 
+/* Présentation de chaque pays. */
 .dataviz__pays {
   padding: 20px 0;
   border-top: 1px solid #4b405c;
 }
 
+/* Nom du pays. */
 .dataviz__pays dt {
   margin-bottom: 12px;
   color: #e0d9e9;
@@ -644,6 +525,7 @@
   font-size: 16px;
 }
 
+/* Valeur principale de la statistique. */
 .dataviz__pays dd {
   margin: 0;
   color: #b3bdff;
@@ -651,10 +533,12 @@
   line-height: 1.1;
 }
 
+/* Couleur différente pour les statistiques paires. */
 .dataviz__pays:nth-child(even) dd {
   color: #efa5bc;
 }
 
+/* Texte du statut et des sources. */
 .dataviz__statut,
 .dataviz__source {
   margin: 20px 0 0;
@@ -663,25 +547,30 @@
   line-height: 1.6;
 }
 
+/* Cache le statut lorsqu'il est vide. */
 .dataviz__statut:empty {
   display: none;
 }
 
+/* Style des liens vers les sources. */
 .dataviz__source a {
   color: #d0c5ee;
   text-underline-offset: 4px;
 }
 
+/* Adaptation de la dataviz sur mobile. */
 @media (max-width: 768px) {
   .dataviz {
     padding: 56px 120px 56px 20px;
   }
 
+  /* Les statistiques passent sur une seule colonne. */
   .dataviz__donnees {
     grid-template-columns: 1fr;
     gap: 8px;
   }
 
+  /* Le texte est légèrement réduit sur petit écran. */
   .dataviz__intro,
   .dataviz__pays dt {
     font-size: 14px;

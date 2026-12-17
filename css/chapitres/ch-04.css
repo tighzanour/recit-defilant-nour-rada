@@ -1,12 +1,20 @@
-/* CHAPITRE 4 — A1 */
+/* 
+   CHAPITRE 4
+   */
 
 
+/* 
+   A1 
+  */
+
+/* Taille et affichage de la scène A1. */
 .scene--village-rouge {
   min-height: 100vh;
   overflow: clip;
 }
 
 
+/* Le fond remplit toute la scène sans se déformer. */
 .scene--village-rouge .scene__decor img {
   width: 100%;
   height: 100%;
@@ -15,10 +23,13 @@
 }
 
 
+/* Les éléments sont placés devant le fond. */
 .scene--village-rouge .scene__elements {
   z-index: 1;
 }
 
+
+/* Position originale des habitants. */
 .personnages-rouge {
   position: absolute;
 
@@ -32,6 +43,7 @@
 }
 
 
+/* Les personnages apparaissent en remontant légèrement. */
 @keyframes apparition-personnages {
   from {
     opacity: 0;
@@ -45,13 +57,16 @@
 }
 
 
+/* Animation des personnages sur les petits écrans. */
 @supports (animation-timeline: scroll()) {
   @media (max-width: 768px) {
 
+    /* La scène sert de référence pour l'animation au scroll. */
     .scene--village-rouge {
       view-timeline-name: --scene-rouge;
     }
 
+    /* Les personnages apparaissent pendant le défilement. */
     .personnages-rouge {
       animation: apparition-personnages linear both;
       animation-timeline: --scene-rouge;
@@ -63,6 +78,8 @@
   }
 }
 
+
+/* Fondu d'entrée du village. */
 @keyframes fade-in-a1 {
   from {
     opacity: 0;
@@ -73,6 +90,8 @@
   }
 }
 
+
+/* L'animation suit le défilement de la scène. */
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
 
@@ -86,20 +105,25 @@
 }
 
 
-/*A2*/
+/*
+   A2
+   */
+
+/* Conteneur de la scène. GSAP gère le pin dans le JavaScript. */
 .scene--attaque-village {
   position: relative;
   display: block;
 
-  height: 500vh;
-  min-height: 500vh;
+  height: auto;
+  min-height: 100vh;
 
   overflow: visible;
 }
 
 
+/* Cadre de la scène A2 pendant le pin GSAP. */
 .scene-a2-pin {
-  position: sticky;
+  position: relative;
   top: 0;
 
   width: 100%;
@@ -113,12 +137,15 @@
 }
 
 
+/* Le décor prend toute la surface du cadre. */
 .scene-a2-pin .scene__decor {
   position: absolute;
   inset: 0;
   z-index: 0;
 }
 
+
+/* L'image de fond remplit le cadre. */
 .scene-a2-pin .scene__decor img {
   display: block;
 
@@ -130,6 +157,7 @@
 }
 
 
+/* Position originale de la mère. */
 .scene-a2-pin .scene__mere {
   position: absolute;
 
@@ -143,6 +171,8 @@
   z-index: 2;
 }
 
+
+/* Ajustement de l'image de la mère. */
 .scene-a2-pin .scene__mere img {
   display: block;
   width: 150%;
@@ -150,6 +180,7 @@
 }
 
 
+/* Position originale de l’enfant. GSAP anime seulement son déplacement. */
 .scene-a2-pin .scene__enfant {
   position: absolute;
 
@@ -163,6 +194,8 @@
   z-index: 3;
 }
 
+
+/* Ajustement de l'image de l'enfant. */
 .scene-a2-pin .scene__enfant img {
   display: block;
   width: 140%;
@@ -170,69 +203,17 @@
 }
 
 
+/* Le texte reste devant les personnages et le décor. */
 .scene-a2-pin .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
 
-/* déplacement de l'enfant */
-
-@keyframes enfant-rejoint-mere {
-
-  
-  0% {
-    transform: translateX(0) translateY(0);
-  }
-
-  
-  25% {
-    transform: translateX(-11.25vw) translateY(-1vh);
-  }
-
-  
-  50% {
-    transform: translateX(-22.5vw) translateY(0);
-  }
-
-  
-  75% {
-    transform: translateX(-33.75vw) translateY(-1vh);
-  }
-
-  
-  100% {
-    transform: translateX(-45vw) translateY(0);
-  }
-}
+/* Le déplacement de l'enfant est maintenant géré par GSAP dans le JS. */
 
 
-/* Animation de scroll */
-
-@supports (animation-timeline: view()) {
-
-  @media (prefers-reduced-motion: no-preference) {
-
-    
-    .scene--attaque-village {
-      view-timeline-name: --scene-a2;
-      view-timeline-axis: block;
-    }
-
-    
-    .scene--attaque-village .scene__enfant {
-      animation: enfant-rejoint-mere linear both;
-
-      animation-timeline: --scene-a2;
-
-      animation-range: cover 16.6667% cover 83.3333%;
-    }
-
-  }
-}
-
-
-/*mobile*/
+/* Ajustements des personnages sur les écrans mobiles. */
 @media (max-width: 768px) {
 
   .scene-a2-pin .scene__mere {
@@ -248,7 +229,11 @@
 }
 
 
-/* A3 */
+/* 
+   A3 
+  */
+
+/* A3 : le fils passe devant sa famille. Je garde le placement original. */
 .scene--depart-du-fils {
   position: relative;
   min-height: 100vh;
@@ -256,10 +241,13 @@
 }
 
 
+/* Les éléments de la scène sont placés derrière les personnages. */
 .scene--depart-du-fils .scene__elements {
   z-index: 0;
 }
 
+
+/* Image de fond de la scène A3. */
 .scene--depart-du-fils .scene__elements img {
   display: block;
 
@@ -271,6 +259,7 @@
 }
 
 
+/* Position originale de la famille. */
 .scene--depart-du-fils .scene__famille {
   position: absolute;
 
@@ -282,6 +271,8 @@
   z-index: 2;
 }
 
+
+/* L'image de la famille garde ses proportions. */
 .scene--depart-du-fils .scene__famille img {
   display: block;
   width: 100%;
@@ -289,6 +280,7 @@
 }
 
 
+/* Position originale du guerrier. */
 .scene--depart-du-fils .scene__hero {
   position: absolute;
 
@@ -300,6 +292,8 @@
   z-index: 3;
 }
 
+
+/* L'image du guerrier garde ses proportions. */
 .scene--depart-du-fils .scene__hero img {
   display: block;
   width: 100%;
@@ -307,13 +301,14 @@
 }
 
 
+/* Le texte reste devant les images. */
 .scene--depart-du-fils .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
 
-/* animation guerrier */
+/* Déplacement horizontal du guerrier. */
 @keyframes deplacement-guerrier {
   from {
     transform: translateX(0);
@@ -324,19 +319,20 @@
   }
 }
 
-/*Animation au scroll*/
 
+/* Animation au scroll de la scène A3. */
 @supports (animation-timeline: scroll()) {
 
   @media (prefers-reduced-motion: no-preference) {
 
-    
+    /* La scène sert de référence aux animations. */
     .scene--depart-du-fils {
       view-timeline-name: --scene-a3;
       view-timeline-axis: block;
     }
 
-    
+
+    /* Le guerrier se déplace pendant le défilement. */
     .scene--depart-du-fils .scene__hero {
       animation: deplacement-guerrier linear both;
       animation-timeline: --scene-a3;
@@ -344,6 +340,7 @@
     }
 
 
+    /* La famille apparaît en suivant le défilement. */
     .scene--depart-du-fils .scene__famille {
       animation: apparition-famille linear both;
       animation-timeline: --scene-a3;
@@ -354,21 +351,20 @@
 }
 
 
-/* Mobile */
-
+/* Ajustements de la scène A3 sur mobile. */
 @media (max-width: 768px) {
 
   .scene--depart-du-fils .scene__famille {
-  position: absolute;
+    position: absolute;
 
-  top: 28%;
+    top: 28%;
 
-  bottom: 30%;
+    bottom: 30%;
 
-  width: 120%;
+    width: 120%;
 
-  z-index: 2;
-}
+    z-index: 2;
+  }
 
   .scene--depart-du-fils .scene__hero {
     left: 24%;
@@ -378,8 +374,12 @@
 
 }
 
-/* A4 */
 
+/* 
+   A4 
+   */
+
+/* A4 : le fils hésite. Cette scène n’est pas épinglée. */
 .scene--doute-du-fils {
   position: relative;
 
@@ -392,6 +392,7 @@
 }
 
 
+/* Le fond prend toute la surface de la scène. */
 .scene--doute-du-fils .scene__elements {
   position: absolute;
   inset: 0;
@@ -404,6 +405,8 @@
   pointer-events: none;
 }
 
+
+/* L'image de fond remplit la scène. */
 .scene--doute-du-fils .scene__elements img {
   display: block;
 
@@ -415,6 +418,7 @@
 }
 
 
+/* Le personnage est placé devant le fond. */
 .scene--doute-du-fils .scene__decor {
   position: absolute;
   inset: 0;
@@ -432,6 +436,8 @@
   pointer-events: none;
 }
 
+
+/* Ajustement de l'image du personnage. */
 .scene--doute-du-fils .scene__decor img {
   display: block;
 
@@ -443,6 +449,7 @@
 }
 
 
+/* Le texte reste devant le décor. */
 .scene--doute-du-fils .chapitre-contenu {
   position: relative;
 
@@ -451,10 +458,9 @@
 }
 
 
-
+/* Fondu d'entrée et de sortie de la scène A4. */
 @keyframes fade-a4 {
 
-  
   0% {
     opacity: 0;
   }
@@ -476,8 +482,7 @@
 }
 
 
-
-
+/* L'opacité change selon la progression du défilement. */
 @supports (animation-timeline: view()) {
 
   @media (prefers-reduced-motion: no-preference) {
@@ -498,7 +503,7 @@
 }
 
 
-
+/* Ajustement de la taille du personnage sur mobile. */
 @media (max-width: 768px) {
 
   .scene--doute-du-fils .scene__decor img {
@@ -509,22 +514,25 @@
 }
 
 
-/*B1*/
+/* 
+   B1
+  */
 
+/* B1 : les adieux. GSAP garde la scène à l’écran. */
 .scene--adieux {
   position: relative;
   display: block;
 
-  height: 500vh;
-  min-height: 500vh;
+  height: auto;
+  min-height: 100vh;
 
   overflow: visible;
 }
 
 
-
+/* Le décor et les personnages de B1 restent dans ce cadre épinglé. */
 .scene-b1-pin {
-  position: sticky;
+  position: relative;
   top: 0;
 
   width: 100%;
@@ -535,7 +543,7 @@
 }
 
 
-
+/* Le décor remplit toute la scène. */
 .scene-b1-pin .scene__decor {
   position: absolute;
   inset: 0;
@@ -548,6 +556,8 @@
   pointer-events: none;
 }
 
+
+/* L'image de fond conserve ses proportions. */
 .scene-b1-pin .scene__decor img {
   display: block;
 
@@ -559,7 +569,7 @@
 }
 
 
-
+/* Position originale de la mère. */
 .scene-b1-pin .scene__mere-pleure {
   position: absolute;
 
@@ -575,6 +585,8 @@
   pointer-events: none;
 }
 
+
+/* L'image de la mère garde ses proportions. */
 .scene-b1-pin .scene__mere-pleure img {
   display: block;
 
@@ -582,6 +594,8 @@
   height: auto;
 }
 
+
+/* Position originale du fils. GSAP anime son départ vers la gauche. */
 .scene-b1-pin .scene__fils-quitte {
   position: absolute;
 
@@ -597,6 +611,8 @@
   pointer-events: none;
 }
 
+
+/* L'image du fils garde ses proportions. */
 .scene-b1-pin .scene__fils-quitte img {
   display: block;
 
@@ -605,93 +621,14 @@
 }
 
 
-
+/* Le texte reste au-dessus des personnages. */
 .scene-b1-pin .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
-@keyframes fils-quitte-mere {
 
- 
-  0% {
-    transform: translateX(0);
-  }
-
- 
-  25% {
-    transform: translateX(-11vw);
-  }
-
- 
-  50% {
-    transform: translateX(-22vw);
-  }
-
-  
-  75% {
-    transform: translateX(-33vw);
-  }
-
-  
-  100% {
-    transform: translateX(-44vw);
-  }
-
-}
-
-
-
-@keyframes fade-in-b1 {
-
-  from {
-    opacity: 0;
-  }
-
-  to {
-    opacity: 1;
-  }
-
-}
-
-
-
-@supports (animation-timeline: view()) {
-
-  @media (prefers-reduced-motion: no-preference) {
-
-    
-    .scene--adieux {
-      view-timeline-name: --scene-b1;
-      view-timeline-axis: block;
-    }
-
-
-    
-    .scene-b1-pin {
-      animation: fade-in-b1 linear both;
-
-      animation-timeline: --scene-b1;
-
-      animation-range: cover 0% cover 16.6667%;
-    }
-
-
-  
-    .scene-b1-pin .scene__fils-quitte {
-      animation: fils-quitte-mere linear both;
-
-      animation-timeline: --scene-b1;
-
-      animation-range: cover 16.6667% cover 83.3333%;
-    }
-
-  }
-
-}
-
-
-
+/* Ajustements de la mère et du fils sur mobile. */
 @media (max-width: 768px) {
 
   .scene-b1-pin .scene__mere-pleure {
@@ -706,21 +643,26 @@
 
 }
 
-/* B3 */
 
+/*
+   B3 
+    */
+
+/* B3 : la lettre monte pendant le pin GSAP. */
 .scene--lettre-armee {
   position: relative;
   display: block;
 
-  height: 500vh;
-  min-height: 500vh;
+  height: auto;
+  min-height: 100vh;
 
   overflow: visible;
 }
 
 
+/* Cadre de la lettre pendant son animation. */
 .scene-b3-pin {
-  position: sticky;
+  position: relative;
   top: 0;
 
   width: 100%;
@@ -731,6 +673,7 @@
 }
 
 
+/* Le fond remplit toute la scène. */
 .scene-b3-pin .scene__fond {
   position: absolute;
   inset: 0;
@@ -743,6 +686,8 @@
   pointer-events: none;
 }
 
+
+/* L'image de fond conserve ses proportions. */
 .scene-b3-pin .scene__fond img {
   display: block;
 
@@ -754,6 +699,7 @@
 }
 
 
+/* Position originale de la lettre. GSAP gère sa montée dans le JS. */
 .scene-b3-pin .scene__lettre {
   position: absolute;
 
@@ -773,6 +719,8 @@
   );
 }
 
+
+/* La lettre garde ses proportions pendant son déplacement. */
 .scene-b3-pin .scene__lettre img {
   display: block;
 
@@ -784,78 +732,14 @@
 }
 
 
+/* Le texte reste devant la lettre et le fond. */
 .scene-b3-pin .chapitre-contenu {
   position: relative;
   z-index: 5;
 }
 
 
-
-@keyframes montee-lettre-b3 {
-
-
-  0% {
-    transform: translate(
-      -50%,
-      calc(-50% + 90vh)
-    );
-  }
-
-  
-  100% {
-    transform: translate(-50%, -50%);
-  }
-
-}
-
-
-
-@keyframes fade-out-b3 {
-
- 
-  0% {
-    opacity: 1;
-  }
-
-  100% {
-    opacity: 0;
-  }
-
-}
-
-
-
-@supports (animation-timeline: view()) {
-
-  @media (prefers-reduced-motion: no-preference) {
-
-    .scene--lettre-armee {
-      view-timeline-name: --scene-b3;
-      view-timeline-axis: block;
-    }
-
-    
-    .scene-b3-pin .scene__lettre {
-      animation: montee-lettre-b3 linear both;
-
-      animation-timeline: --scene-b3;
-
-      animation-range: cover 16.6667% cover 64.6667%;
-    }
-
-    .scene-b3-pin {
-      animation: fade-out-b3 linear both;
-
-      animation-timeline: --scene-b3;
-
-      animation-range: cover 66.6667% cover 83.3333%;
-    }
-
-  }
-
-}
-
-
+/* Ajustement de la taille de la lettre sur mobile. */
 @media (max-width: 768px) {
 
   .scene-b3-pin .scene__lettre {
@@ -865,11 +749,11 @@
 }
 
 
-/* ==================================
-   CHAPITRE 4 — A1
-   TEXTE DE NARRATION
-   ================================== */
+/* 
+   A1
+  */
 
+/* Placement du texte dans la scène A1. */
 #ch04-scene-a1 .chapitre-contenu {
   position: absolute;
   top: 8%;
@@ -878,8 +762,8 @@
   z-index: 10;
 }
 
-/* PARAGRAPHE */
 
+/* Style du paragraphe de narration. */
 #ch04-scene-a1 .texte {
   color: #ffffff;
   font-size: 3vh;
@@ -891,10 +775,12 @@
   text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.65);
 }
 
-/* ==================================
-   FADE IN DU TEXTE
-   ================================== */
 
+/* 
+   FADE IN DU TEXTE
+    */
+
+/* Le texte apparaît en remontant légèrement. */
 @keyframes texte-apparition-a1 {
   from {
     opacity: 0;
@@ -907,6 +793,8 @@
   }
 }
 
+
+/* L'apparition du texte suit son entrée dans l'écran. */
 @supports (animation-timeline: view()) {
 
   #ch04-scene-a1 {
@@ -923,11 +811,11 @@
 }
 
 
-/* ==================================
-   CHAPITRE 4 — A2
-   TEXTE DE NARRATION
-   ================================== */
+/* 
+   A2
+ */
 
+/* Position du texte dans la scène A2. */
 #ch04-scene-a2 .chapitre-contenu {
   position: absolute;
   top: 25%;
@@ -939,6 +827,8 @@
   z-index: 10;
 }
 
+
+/* Style du paragraphe de narration. */
 #ch04-scene-a2 .texte {
    color: #ffffff;
   font-size: 4vh;
@@ -951,12 +841,11 @@
 }
 
 
+/*
+  A3
+  */
 
-/* ==================================
-   CHAPITRE 4 — A3
-   TEXTE DE NARRATION
-   ================================== */
-
+/* Position du texte dans la scène A3. */
 #ch04-scene-a3 .chapitre-contenu {
   position: absolute;
   top: 8%;
@@ -965,6 +854,8 @@
   z-index: 10;
 }
 
+
+/* Style du paragraphe de narration. */
 #ch04-scene-a3 .texte {
     color: #ffffff;
   font-size: 3vh;
@@ -977,11 +868,11 @@
 }
 
 
-/* ==================================
-   CHAPITRE 4 — A4
-   TEXTE DE NARRATION
-   ================================== */
+/* 
+   A4
+   */
 
+/* Position du texte dans la scène A4. */
 #ch04-scene-a4 .chapitre-contenu {
   position: absolute;
   top: 25%;
@@ -993,6 +884,8 @@
   z-index: 10;
 }
 
+
+/* Style du paragraphe de narration. */
 #ch04-scene-a4 .texte {
   color: #ffffff;
   font-size: 4vh;
@@ -1005,11 +898,11 @@
 }
 
 
-/* ==================================
-   CHAPITRE 4 — B1
-   TEXTE DE NARRATION
-   ================================== */
+/* 
+   B1
+ */
 
+/* Position du texte dans la scène B1. */
 #ch04-scene-b1 .chapitre-contenu {
   position: absolute;
   top: 25%;
@@ -1021,6 +914,8 @@
   z-index: 10;
 }
 
+
+/* Style du paragraphe de narration. */
 #ch04-scene-b1 .texte {
    color: #ffffff;
   font-size: 4vh;
@@ -1032,11 +927,12 @@
   text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.65);
 }
 
-/* ==================================
-   CHAPITRE 4 — B3
-   TEXTE DE NARRATION
-   ================================== */
 
+/* 
+   B3
+*/
+
+/* Position du texte dans la scène B3. */
 #ch04-scene-b3 .chapitre-contenu {
   position: absolute;
   top: 12%;
@@ -1048,6 +944,8 @@
   z-index: 10;
 }
 
+
+/* Style du paragraphe de narration. */
 #ch04-scene-b3 .texte {
    color: #ffffff;
   font-size: 4vh;
