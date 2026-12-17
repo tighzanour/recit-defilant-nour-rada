@@ -1,4 +1,4 @@
-# Cahier de charges : L'autre côté
+# Cahier des charges — De l’autre côté
 
 **Équipe** : Nour Tighza, Rada Ben Maiz
 
@@ -6,143 +6,87 @@
 
 **Brainstorm FigJam** : [brainstorm](https://www.figma.com/board/nTFqfUiqsIPuZoVTESW0tV/brainstorming)
 
-**Storyboard Figma** : [storyboard](https://www.figma.com/design/ukPbzcwneeAA41fdFMrGVJ/Storyboard)
+**Storyboard Figma** : [storyboard](https://www.figma.com/design/4ZoK9RsyJBkwHoGmFtEzKt/tighza_ben-maiz_storyboard?node-id=0-1)
 
 ## 1. Le concept
 
-Notre réçit parle de la guerre, précisemment des similarités chez deux camps qui sont en conflit. Le visiteur est poussé à retenir qu'il n'y a pas vraiment de gentil ou de méchant dans une guerre, mais que c'est plus complexe. La majorité des personnes impliqués dans une guerre cherchent surtout à survivre. L'idée s'adresse à toute personne qui ne connait pas la philosophie des conflits humains.
+Notre récit parle de la guerre, précisément des différences chez deux camps qui sont en conflit. Le visiteur est amené à retenir qu'il n'y a pas vraiment de gentil ou de méchant dans une guerre, mais que c'est plus complexe que ça. La majorité des personnes impliquées dans une guerre cherchent surtout à survivre. L'idée s'adresse à toute personne qui ne connait pas la philosophie des conflits humains.
 
-**En une phrase** : Deux camps sont en guerre et se battent pour défendre ce qui leur est chère pendant qu'un 3ème camp issu d'un mélange de ces camps surgit, montrant la complexité emotionnelle des conflits.
+**En une phrase** : Deux camps sont en guerre et se battent pour défendre ce qui leur est cher tandis que des silhouettes mauves observent les affrontements depuis une crête.
 
 ## 2. Le storyboard
 
-[storyboard](https://www.figma.com/design/ukPbzcwneeAA41fdFMrGVJ/Storyboard)
+- [Storyboard final (PDF)](storyboard.pdf)
+- [Storyboard sur Figma](https://www.figma.com/design/4ZoK9RsyJBkwHoGmFtEzKt/tighza_ben-maiz_storyboard?node-id=0-1)
 
-Le récit commence en présentant le point de vue du premier camp, montrant des moments chaleureux et joyeux. Le point culminant est lorsque les personnages principaux des deux camps ennemis se rencontrent et se battent. La fin montre un troisième individu, issu d'un mélange des deux camps.
+Le récit commence du point de vue du camp bleu, puis se poursuit du côté rouge. Le duel dans la grotte rapproche les deux points de vue. Depuis la crête, les silhouettes mauves observent la bataille dans la vallée.
 
 ## 3. Les chapitres
 
-| #   | Titre                | Ce que le chapitre raconte                                                                                                                                                                                                                 | Animation signature                                                                  | Technique            | Médias                                                                           | Responsable |
-| --- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | -------------------- | -------------------------------------------------------------------------------- | ----------- |
-| 1   | Un moment de paix    | On découvre le village BLEU et ses habitants. Un père et son enfant partagent un moment affectueux, puis on découvre leur quotidien familial autour d'un repas. Le spectateur s'attache aux personnages.                                   | Zoom progressif vers le village BLEU, passant d'un plan éloigné à un plan rapproché. | CSS au défilement    | Village en pixel art, tentes, neige, père, enfant et famille en calques          | Nour        |
-| 2   | L'ennemi approche    | Le conflit entre les deux camps est présenté. Les personnages ROUGES apparaissent comme une menace pour les BLEUS. Un personnage bleu se retrouve confronté à un ennemi armé.                                                              | Deux calques du décor glissent en directions opposées pour révéler la confrontation. | GSAP + ScrollTrigger | Personnages bleus et rouges, armes, décor de combat en calques                   | Nour        |
-| 3   | Le héros             | Un personnage BLEU affronte et blesse mortellement un adversaire ROUGE. Il poursuit son combat, tandis que le village est en flammes. Les habitants bleus célèbrent leur victoire et le personnage devient un héros à leurs yeux.          | Le personnage bleu lève son arme progressivement pendant le défilement.              | GSAP + ScrollTrigger | Personnages, épée, foule, village en flammes et lune                             | Nour        |
-| 4   | De l'autre côté      | Retour dans le passé, du point de vue ROUGE. On découvre une famille de démons vivant paisiblement. Un enfant doit quitter sa mère pour rejoindre l'armée. Sa mère est bouleversée par son départ.                                         | Zoom lent sur le visage attristé de la mère, accentuant son émotion.                 | CSS au défilement    | Village rouge, famille, mère, enfant et lettre de l'armée                        | Rada        |
-| 5   | Le prix de la guerre | On revient au combat. On découvre un personnage ROUGE grièvement blessé, puis les conséquences de l'affrontement. Une goutte de sang tombe sur une épée. Le personnage BLEU découvre la violence de ses propres actions.                   | Une goutte de sang tombe progressivement du personnage blessé vers l'épée.           | IntersectionObserver | Personnages bleus et rouges, blessure, goutte de sang, épée et champ de bataille | Rada        |
-| 6   | Le troisième regard  | Le champ de bataille est montré après les affrontements. La caméra s'éloigne et révèle un groupe de mystérieux personnages MAUVES qui observe le conflit depuis une montagne. Leur rôle reste inconnu et la scène se termine dans le noir. | Zoom progressif vers les silhouettes MAUVES au loin, avant un fondu au noir.         | GSAP + ScrollTrigger | Champ de bataille, flammes, montagne, silhouettes mauves et décor en calques     | Rada        |
-
-**Vérification :**
-
-- 6 chapitres, 3 par personne.
-- Les trois techniques sont utilisées : CSS au défilement, GSAP + ScrollTrigger et IntersectionObserver.
-- Une animation signature principale par chapitre.
-- Maximum de 2 sections épinglées, si nécessaires.
-- Chaque membre réalise les animations et l'intégration de ses chapitres.
-- Les animations secondaires (neige, apparitions de texte, fondus) servent à accompagner les scènes sans devenir des animations signatures supplémentaires.
-
-**Vérification :**
-
-- 8 chapitres, 4 par personne.
-- Les trois techniques sont utilisées : CSS au défilement, GSAP + ScrollTrigger et IntersectionObserver.
-- Une seule animation signature par chapitre.
-- Une seule section épinglée : chapitre 4.
-- Chaque membre réalise des animations et des scènes qui lui sont propres.
-- Les médias restent principalement des images en calques, sans nécessiter de 3D complexe.
-
-**Intention narrative :** Amener le spectateur à s'attacher au camp BLEU, puis lui montrer les conséquences de ses actions du point de vue ROUGE. La dernière scène avec le personnage MAUVE laisse planer un doute sur le conflit et sur la notion de héros ou d'ennemi.
+| #   | Titre                | Contenu                                                                                                                               | Animation signature                                                                       | Technique            | Médias principaux                           | Responsable |
+| --- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | -------------------- | ------------------------------------------- | ----------- |
+| 1   | Un moment de paix    | Un père garde une pomme pour son fils dans le village bleu enneigé. La famille se retrouve autour de la table.                        | Le zoom rapproche le lecteur du village enneigé.                                          | GSAP + ScrollTrigger | Village, neige et famille                   | Nour        |
+| 2   | L’ennemi approche    | Un soldat rouge menace un elfe bleu. Les villageois se rassemblent autour du soldat.                                                  | Deux calques glissent en sens opposés pendant la confrontation.                           | GSAP + ScrollTrigger | Villageois, soldats et décor du duel        | Nour        |
+| 3   | Le héros             | Un elfe bleu libère des prisonniers. Les Bleus incendient le village rouge et célèbrent leur victoire.                                | Le plan s’élargit sur le village en flammes après l’apparition de la lune et de la foule. | GSAP + ScrollTrigger | Prisonniers, ruines, lune, flammes et foule | Nour        |
+| 4   | De l’autre côté      | Le récit suit les familles rouges après l’incendie. Une mère retrouve son fils, puis découvre une lettre de l’armée après son départ. | La lettre de l’armée monte à l’écran.                                                     | CSS au défilement    | Village rouge, mère, fils et lettre         | Rada        |
+| 5   | Le prix de la guerre | Les deux combattants se retrouvent dans la grotte. Le soldat rouge est blessé et l’elfe bleu repart seul.                             | Le plan s’élargit autour du guerrier blessé dans la grotte.                               | CSS au défilement    | Grotte, guerriers, épée et plancher         | Rada        |
+| 6   | Le troisième regard  | La bataille se poursuit dans la vallée pendant que des silhouettes mauves l’observent depuis la crête.                                | Le zoom rapproche le regard des silhouettes mauves.                                       | CSS au défilement    | Bataille, forêt et silhouettes mauves       | Rada        |
 
 ## 4. La matrice de responsabilités
 
-| Élément                                             | Responsable | Ce que ça comprend                                                                                           |
-| --------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------ |
-| Chapitres 1, 2 et 3                                 | Nour        | Contenu, intégration HTML/CSS et animations du camp BLEU, du village et des combats                          |
-| Chapitres 4, 5 et 6                                 | Rada        | Contenu, intégration HTML/CSS et animations du camp ROUGE, des conséquences de la guerre et de la conclusion |
-| Média animable 1 : SVG en calques                   | Nour        | Préparation et animation des décors, personnages et éléments du camp BLEU                                    |
-| Média animable 2 : SVG en calques                   | Rada        | Préparation et animation des personnages du camp ROUGE et des décors de la conclusion                        |
-| Composant Vue : barre de progression                | Nour        | Barre indiquant la progression du défilement et le chapitre actuel                                           |
-| _Fetch_ externe et dataviz                          | Rada        | Récupération de données depuis une API externe et création d'une visualisation simple liée à la guerre       |
-| Chargement des chapitres (JSON)                     | Nour        | Organisation des données JSON et chargement du contenu des six chapitres                                     |
-| Structure commune (HTML, CSS de base, mise en page) | Ensemble    | Structure HTML principale, styles communs, responsive et intégration finale                                  |
-
-### Extension GSAP : SplitText, chapitre [numéro] [Prénom] Permettre au texte d'apparaitre de façon fluide.
-
-**Répartition :** 3 chapitres par personne, un média animable individuel et des fonctionnalités JavaScript distinctes. La structure commune et les tests finaux seront réalisés ensemble.
+| Élément                                          | Responsable                                       | Réalisation                                                                                                     |
+| ------------------------------------------------ | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Chapitres 1 à 3                                  | Nour                                              | Contenu, médias et animations du camp bleu                                                                      |
+| Chapitres 4 à 6                                  | Rada                                              | Contenu, médias et animations du camp rouge et de la conclusion                                                 |
+| Média animable du camp bleu                      | Nour                                              | à voir                                                                                                          |
+| Média animable du camp rouge ou de la conclusion | Rada                                              | à voir                                                                                                          |
+| Barre de progression Vue                         | Nour                                              | [progression.js](../js/progression.js)                                                                          |
+| Navigateur de chapitres Vue                      | Rada                                              | [navigation.js](../js/navigation.js)                                                                            |
+| Dataviz et API externe                           | Nour pour l’intégration de l’API et des compteurs | [ch-06.js](../js/chapitres/ch-06.js), commit d0675d0. La contribution de conception reste à préciser en équipe. |
+| Extension GSAP SplitText                         | Nour pour l’exemple présenté au chapitre 1        | Texte de la scène A1 séparé et animé mot par mot dans [ch-01.js](../js/chapitres/ch-01.js)                      |
+| Chargement des chapitres depuis JSON             | Nour et Rada                                      | Nour pour les chapitres 1 à 3, Rada pour les chapitres 4 à 6                                                    |
+| Structure commune et intégration finale          | Nour et Rada                                      | HTML principal, styles communs et mise en commun des chapitres                                                  |
 
 ## 5. Le modèle de données
 
-Un exemple d'objet chapitre, tel qu'il sera dans notre fichier JSON :
-
-```json
-{
-  "id": 1,
-  "titre": "Un moment de paix",
-  "camp": "bleu",
-  "texte": "Dans un village paisible, une famille du camp BLEU partage un repas chaleureux.",
-  "medias": [
-    {
-      "type": "image",
-      "src": "assets/images/bleu/maison.webp",
-      "alt": "Maison familiale du camp bleu"
-    },
-    {
-      "type": "image",
-      "src": "assets/images/bleu/famille.webp",
-      "alt": "Famille réunie autour de la table"
-    }
-  ],
-  "animation": "zoom"
-}
-```
-
-**Explication :**
-
-Nous avons ajouté la propriété `camp` pour identifier le point de vue (bleu, rouge ou mauve) et `animation` pour associer chaque chapitre à son animation principale. Les autres propriétés permettent d'organiser le texte et les médias afin de faciliter leur chargement et leur intégration dans le site.
+Le fichier [data.json](../data/data.json) contient les 6 chapitres. Chaque chapitre porte un identifiant comme `chapitre-1`, un numéro, un titre, un responsable, un tableau `texte` et un objet `contenu`.
 
 ## 6. La dataviz
 
-L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
+- **Emplacement** : À la toute fin de la page.
+- **Données** : Nombre de réfugiés en 2025 (en millions) par pays (Afghanistan, Myanmar, Soudan et Ukraine).
+- **Source** : [Banque mondiale](https://data.worldbank.org/indicator/SM.POP.RHCR.EO).
+- **Interaction** : La page charge les données à l’approche de la section. Les quatre nombres montent jusqu’aux valeurs finales.
+- **Lien avec le récit** : Les familles qui fuient l’incendie dans la fiction introduisent la question du départ forcé. Les chiffres donnent un repère sur des situations réelles.
 
-- **Chapitre** : [numéro]
-- **Genre de données souhaitées** : [ex. la température heure par heure dans une ville]
-- **Ce qu'elles racontent dans le récit** : [1 ou 2 phrases]
-- **Pistes d'API, si vous en avez trouvé** : [facultatif]
+## 7. L’inventaire des médias
 
-## 7. L'inventaire des médias
+Les décors, les personnages et les calques devraient être en WebP.
 
-| Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
-| ----- | -------- | ---------------------------- | ------ | ----------- |
-|       |          |                              |        |             |
-
-Médias animables choisis :
-
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
+| Responsable | Média proposé pour la présentation            | Fichiers et animation                                                                                                                                                             |
+| ----------- | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nour        | Famille sous la neige, chapitre 1, scène B1   | `b1.webp`, `b1-famille.webp` et `b2-neige.webp`. Le décor, la famille et la neige sont intégrés comme éléments séparés. Dessins par Nour.                                         |
+| Rada        | Bataille dans la vallée, chapitre 6, scène A1 | `village-brulant-a1.webp`, `foule-guerre-a1.webp` et les deux calques des ennemis. Le décor, le groupe de personnages et les combattants sont animés séparément. Dessins par Rada |
 
 ## 8. Les choix technologiques
 
-- GSAP + ScrollTrigger : Pour synchroniser les animations avec le défilement, notamment le déplacement du tank, l'explosion et le dézoom final révélant le personnage mauve.
+- **Chargement des données** : `fetch()` récupère les chapitres dans le fichier JSON et les données externes à la fin du récit.
+- **Défilement** : GSAP et ScrollTrigger pilotent les scènes des premiers chapitres. Les animations CSS liées au défilement servent notamment au déplacement des personnages, à l’apparition de la lettre et aux zooms des derniers chapitres.
+- **Texte** : SplitText permet d’animer séparément les mots de certains paragraphes.
+- **Navigation** : Deux composants Vue chargés par CDN affichent le navigateur de chapitres et la barre de progression.
+- **Déploiement** : Le récit est publié sur [GitHub Pages](https://tighzanour.github.io/recit-defilant-nour-rada/).
 
-- Vue.js (CDN) : Pour créer une barre de progression indiquant où le spectateur se trouve dans les huit chapitres, sans installation complexe.
+## 9. Le calendrier de l’équipe
 
-- Hébergement : GitHub Pages, pour publier gratuitement le site directement depuis notre dépôt GitHub et faciliter le travail en équipe.
-
-- Autres : CSS au défilement pour les mouvements simples et les parallaxes, IntersectionObserver pour faire apparaître des éléments à l'écran, et fetch() pour charger les chapitres JSON et les données externes. Nous éviterons les bibliothèques supplémentaires non nécessaires.
-
-## 9. Le calendrier de l'équipe (jusqu'au prototype du 13 nov.)
-
-| Semaine | [Prénom] | [Prénom] |
-| ------- | -------- | -------- |
-| 23 oct. |          |          |
-| 28 oct. |          |          |
-| 4 nov.  |          |          |
-| 11 nov. |          |          |
+| Date              | Nour                                                      | Rada                                                            |
+| ----------------- | --------------------------------------------------------- | --------------------------------------------------------------- |
+| 28 au 30 octobre  | Structure de base et mise à jour du cahier                | Mise à jour du PDF du storyboard                                |
+| 20 au 27 novembre | Barre de progression Vue                                  | Navigateur de chapitres Vue                                     |
+| 4 décembre        | Intégration de l’API et animation des nombres/compteurs   |                                                                 |
+| 8 au 9 décembre   | Transfert des chapitres 1 à 3 vers les modules et le JSON | Intégration des chapitres 4 à 6 et fininalisation du chapitre 6 |
+| 16 décembre       | Ajustement des détails manquants et remise                |                                                                 |
 
 ## 10. Les risques et le plan B
 
-1. **Animations trop complexes :** Si les animations GSAP ou les transitions prennent trop de temps, nous simplifierons les mouvements avec des fondus (`opacity`) et des déplacements (`transform`) en CSS.
-
-2. **Création des médias trop longue :** Si la préparation des personnages et des décors en calques demande trop de travail, nous réduirons le nombre de calques et privilégierons les images fixes avec quelques éléments animés.
-
-3. **Problèmes d'intégration et de responsive :** Si certaines animations fonctionnent mal sur mobile ou provoquent des conflits entre nos fichiers, nous utiliserons des versions simplifiées des animations et conserverons une mise en page adaptée à tous les écrans.
-
-**Priorité :** Terminer les 6 chapitres et assurer une narration complète et fonctionnelle avant d'ajouter des animations secondaires ou des effets visuels supplémentaires.
+1. **Bug API** : La dataviz affichera une version récente des statistiques.
+2. **Manque de temps** : La longueur des chapitres et la quantité de médias sera réduite.
