@@ -1,7 +1,8 @@
 // chapitre 2
+// construit les scènes de la confrontation avec les images et les textes du json
 export function createMedia(chapter) {
   return `
-        <!-- ch-02, scene A -->
+        <!-- ch-02, scene a -->
         <div id="ch02-scene-a" class="scene">
           <div id="${chapter.contenu.a1.id}" class="${chapter.contenu.a1.classe}">
             <div class="scene__decor" aria-hidden="true">
@@ -54,7 +55,7 @@ export function createMedia(chapter) {
           </div>
         </div>
 
-        <!-- ch-02, scene B -->
+        <!-- ch-02, scene b -->
         <div id="ch02-scene-b" class="scene">
           <div id="${chapter.contenu.b1.id}" class="${chapter.contenu.b1.classe}">
             <div class="scene__decor" aria-hidden="true">
@@ -104,7 +105,7 @@ export function createMedia(chapter) {
 }
 
 export function animate(section, chapter) {
-  // ch-02, scene A
+  // ch-02, scene a
   const sceneA = section.querySelector("#ch02-scene-a");
   const etapeA1 = sceneA.querySelector("#ch02-scene-a1");
   const etapeA2 = sceneA.querySelector("#ch02-scene-a2");
@@ -116,7 +117,7 @@ export function animate(section, chapter) {
   const villageoisA2 = personnagesA2.querySelector(".scene-a2__villageois");
   const contenuA2 = etapeA2.querySelector(".scene__contenu");
 
-  // ch-02, scene B
+  // ch-02, scene b
   const sceneB = section.querySelector("#ch02-scene-b");
   const etapeB1 = sceneB.querySelector("#ch02-scene-b1");
   const etapeB2 = sceneB.querySelector("#ch02-scene-b2");
@@ -130,6 +131,7 @@ export function animate(section, chapter) {
   const contenuB2 = etapeB2.querySelector(".scene__contenu");
   const mm = gsap.matchMedia();
 
+  // garde les scènes à la suite sur mobile et en mouvement réduit
   mm.add("(min-width: 769px) and (prefers-reduced-motion: no-preference)", () => {
     gsap.set([etapeA2, etapeB2], {
       position: "absolute",
@@ -138,9 +140,10 @@ export function animate(section, chapter) {
       autoAlpha: 0,
     });
 
-    // ch-02, scene A
+    // ch-02, scene a
     gsap.set([fondA2, personnagesA2], { scale: 1.18 });
 
+    // fait arriver les mots un à un après l'apparition des personnages
     const texteA1 = SplitText.create(contenuA1.querySelector(".texte"), {
       type: "words",
       mask: "words",
@@ -150,6 +153,7 @@ export function animate(section, chapter) {
       mask: "words",
     });
 
+    // garde la scène en place pour montrer le duel, puis l'arrivée des villageois
     const timelineA = gsap.timeline({
       scrollTrigger: {
         trigger: sceneA,
@@ -184,7 +188,7 @@ export function animate(section, chapter) {
       }, 3.25)
       .to([fondA2, personnagesA2], { scale: 1, duration: 0.5, ease: "none" }, 3.5);
 
-    // ch-02, scene B
+    // ch-02, scene b
     const texteB1 = SplitText.create(contenuB1.querySelector(".texte"), {
       type: "words",
       mask: "words",
@@ -194,6 +198,7 @@ export function animate(section, chapter) {
       mask: "words",
     });
 
+    // fait glisser les calques en sens opposés avant de montrer les adversaires
     const timelineB = gsap.timeline({
       scrollTrigger: {
         trigger: sceneB,

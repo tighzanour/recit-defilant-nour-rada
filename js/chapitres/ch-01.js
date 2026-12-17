@@ -1,7 +1,8 @@
 // chapitre 1
+// construit les scènes du village avec les images et les textes du json
 export function createMedia(chapter) {
   return `
-        <!-- ch-01, scene A -->
+        <!-- ch-01, scene a -->
         <div id="ch01-scene-a" class="scene">
           <div id="${chapter.contenu.a1.id}" class="${chapter.contenu.a1.classe}">
             <div class="scene__decor">
@@ -27,7 +28,7 @@ export function createMedia(chapter) {
           </div>
         </div>
 
-        <!-- ch-01, scene B -->
+        <!-- ch-01, scene b -->
         <div id="ch01-scene-b" class="scene">
           <div id="${chapter.contenu.b1.id}" class="${chapter.contenu.b1.classe}">
             <div class="scene__decor">
@@ -72,7 +73,7 @@ export function createMedia(chapter) {
           </div>
         </div>
 
-        <!-- ch-01, scene C -->
+        <!-- ch-01, scene c -->
         <div id="ch01-scene-c" class="scene">
           <div id="${chapter.contenu.c1.id}" class="${chapter.contenu.c1.classe}">
             <div class="scene__decor">
@@ -104,7 +105,7 @@ export function createMedia(chapter) {
 }
 
 export function animate(section, chapter) {
-  // ch-01, scene A
+  // ch-01, scene a
   const sceneA = section.querySelector("#ch01-scene-a");
   const etapeA1 = sceneA.querySelector("#ch01-scene-a1");
   const etapeA2 = sceneA.querySelector("#ch01-scene-a2");
@@ -113,7 +114,7 @@ export function animate(section, chapter) {
   const neigeA2 = etapeA2.querySelector(".scene__neige");
   const contenuA2 = etapeA2.querySelector(".scene__contenu");
 
-  // ch-01, scene B
+  // ch-01, scene b
   const sceneB = section.querySelector("#ch01-scene-b");
   const etapeB1 = sceneB.querySelector("#ch01-scene-b1");
   const etapeB2 = sceneB.querySelector("#ch01-scene-b2");
@@ -124,7 +125,7 @@ export function animate(section, chapter) {
   const salutB2 = etapeB2.querySelector(".scene-b2__salut");
   const contenuB2 = etapeB2.querySelector(".scene__contenu");
 
-  // ch-01, scene C
+  // ch-01, scene c
   const sceneC = section.querySelector("#ch01-scene-c");
   const etapeC1 = sceneC.querySelector("#ch01-scene-c1");
   const etapeC2 = sceneC.querySelector("#ch01-scene-c2");
@@ -133,6 +134,7 @@ export function animate(section, chapter) {
 
   const mm = gsap.matchMedia();
 
+  // garde les scènes en ordre sur mobile et en mouvement réduit
   mm.add("(min-width: 769px) and (prefers-reduced-motion: no-preference)", () => {
     gsap.set([etapeA2, etapeB2, etapeC2], {
       position: "absolute",
@@ -143,12 +145,14 @@ export function animate(section, chapter) {
 
     gsap.set(salutB2, { autoAlpha: 0 });
 
-    // ch-01, scene A
+    // ch-01, scene a
+    // fait apparaître les mots pendant qu'on se rapproche du village
     const texteA1 = SplitText.create(contenuA1.querySelector(".texte"), {
       type: "words",
       mask: "words",
     });
 
+    // garde le village à l'écran le temps de passer de la vue de loin aux maisons
     const timelineA = gsap.timeline({
       scrollTrigger: {
         trigger: sceneA,
@@ -161,19 +165,24 @@ export function animate(section, chapter) {
 
     timelineA
       .to(fondA1, { scale: 1.12, duration: 0.55, ease: "none" }, 0)
-      .from(texteA1.words, {
-        yPercent: 100,
-        opacity: 0,
-        duration: 0.125,
-        stagger: 0.125 / texteA1.words.length,
-        ease: "none",
-      }, 0.18)
+      .from(
+        texteA1.words,
+        {
+          yPercent: 100,
+          opacity: 0,
+          duration: 0.125,
+          stagger: 0.125 / texteA1.words.length,
+          ease: "none",
+        },
+        0.18,
+      )
       .to(contenuA1, { autoAlpha: 0, duration: 0.15, ease: "none" }, 0.45)
       .to(etapeA2, { autoAlpha: 1, duration: 0.27, ease: "none" }, 0.55)
       .from(neigeA2, { opacity: 0, duration: 0.25, ease: "none" }, 0.66)
       .from(contenuA2.querySelector(".texte"), { opacity: 0, duration: 0.175, ease: "none" }, 0.84);
 
-    // ch-01, scene B
+    // ch-01, scene b
+    // laisse le temps de voir la famille avant que l'enfant fasse signe
     const timelineB = gsap.timeline({
       scrollTrigger: {
         trigger: sceneB,
@@ -195,7 +204,8 @@ export function animate(section, chapter) {
       .fromTo(salutB2, { rotation: -4 }, { rotation: 4, duration: 0.16 }, 1.9)
       .to(salutB2, { rotation: 0, duration: 0.18 }, 2.06);
 
-    // ch-01, scene C
+    // ch-01, scene c
+    // passe de la maison vue de dehors au repas pour finir sur un moment calme
     const timelineC = gsap.timeline({
       scrollTrigger: {
         trigger: sceneC,
